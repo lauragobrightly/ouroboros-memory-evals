@@ -1,0 +1,97 @@
+{
+  "case_id": "M-63891dab-5f6d-41ce",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-06T16:00:00Z",
+  "prompt": "User: I realized that overindulging at several wine events made it difficult to truly connect with people. Over many months, I found myself focusing more on the glasses of wine in front of me rather than engaging in genuine conversations with those around me. It became increasingly common to notice a haze of distractions clouding my interactions, leading to a sense of superficiality rather than depth. The more I indulged, the more it seemed that my true self was lost among the clinking of glasses and laughter that felt forced. This awareness sparked a desire for a more authentic experience, one where connection was built on shared interests and meaningful dialogue, rather than on the temporary warmth of a drink.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "bd371595-2513-52e3-80c2-303177acd803",
+      "subject": "bench:m-63891dab-5f6d-41ce",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-07T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "ceea94ec-0a07-5d3a-83ad-5f3980e1d28b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-07T16:00:00Z",
+      "verbatim": "I hosted some game nights with friends, and while they were entertaining, I couldn't shake the feeling that they overshadowed the more intimate connections I was really hoping to foster in my life. The laughter shared over board games and the playful banter that ensued were all delightful, but I began to realize that these moments often came at the expense of deeper conversations that could pave the way for meaningful relationships. Each game night seemed to turn into an occasion for lighthearted distraction rather than an opportunity for romance to blossom. The very atmosphere of competition, which was meant to be fun, seemed to inadvertently create barriers that kept true affection at arm's length. I found myself longing for those quieter moments filled with genuine connection, where we could simply look into each other's eyes and share our thoughts rather than roll dice and count points.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:030fbcaa31c72db4ab7550c8f93da2caa8b2ab96baf0539fafe6a2dc1d906aae#ceea94ec-0a07-5d3a-83ad-5f3980e1d28b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:030fbcaa31c72db4ab7550c8f93da2caa8b2ab96baf0539fafe6a2dc1d906aae#ceea94ec-0a07-5d3a-83ad-5f3980e1d28b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d0ab9074-b651-57d5-8171-e24945fc9c9a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-27T16:00:00Z",
+      "verbatim": "I joined a game night again, hoping to give it a new chance. Having previously felt a bit disconnected from that social aspect, I realized that playing games can really foster connections and create bonds among people. This time around, I made a conscious effort to engage more deeply with everyone, rather than just focusing on the competition. It was refreshing to see how laughter and shared moments can lighten the mood and bring strangers together. Additionally, it reminded me of the importance of camaraderie and how bringing joy into our interactions can enhance friendships.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:caaf9b0fda86a7aaf3fc506f1a542b927882986fc2c5c243ca0ff675db0681a6#d0ab9074-b651-57d5-8171-e24945fc9c9a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:caaf9b0fda86a7aaf3fc506f1a542b927882986fc2c5c243ca0ff675db0681a6#d0ab9074-b651-57d5-8171-e24945fc9c9a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0543360c-d5c2-5d51-8e00-9fc781134d44",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-18T16:00:00Z",
+      "verbatim": "I joined a beginner salsa class after hearing success stories from friends. Hearing about their experiences made me feel inspired and excited to embark on this new journey. It felt like a great opportunity to not only learn a skill but also to unlock a sense of joy and creativity within me. The idea of moving to music and expressing myself in such an energetic way was simply exhilarating, and this welcomed the prospect of meeting new people who shared similar interests. Ultimately, it has been a transformative experience so far, as I've noticed significant improvements in my self-esteem and social skills.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:87274d561a4cda97c58c764c989775f791c38c3a980231ac888fddaf576c79d1#0543360c-d5c2-5d51-8e00-9fc781134d44",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:87274d561a4cda97c58c764c989775f791c38c3a980231ac888fddaf576c79d1#0543360c-d5c2-5d51-8e00-9fc781134d44",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "ceea94ec-0a07-5d3a-83ad-5f3980e1d28b",
+      "question_id": "bd371595-2513-52e3-80c2-303177acd803",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d0ab9074-b651-57d5-8171-e24945fc9c9a",
+      "question_id": "bd371595-2513-52e3-80c2-303177acd803",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "0543360c-d5c2-5d51-8e00-9fc781134d44",
+      "question_id": "bd371595-2513-52e3-80c2-303177acd803",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

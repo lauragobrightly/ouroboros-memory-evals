@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0006-PO-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What should be included in a proposal for a daily workflow for an engineering team looking to refine its internal processes to improve focus and reduce overhead to maximize deep work time for developers?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "270ca99c-5c48-5a23-8142-80ecbaabc75c",
+      "subject": "bench:p-prf-0006-po-prg",
+      "kind": "judgment",
+      "text": "Professional workplace, What should be included in a proposal for a daily workflow for an engineering team looking to refine its internal processes to improve focus and reduce overhead to maximize dee: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f938fd4d-4814-56bf-86d8-eca27a2a8f59",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Sometimes I kinda feel — maybe I'm overstating it — that stand-ups are basically micromanagement theater.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ec41d785674c6dc738a32a3f57281ba074f68ece47857fad8432a651966c9034#f938fd4d-4814-56bf-86d8-eca27a2a8f59",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ec41d785674c6dc738a32a3f57281ba074f68ece47857fad8432a651966c9034#f938fd4d-4814-56bf-86d8-eca27a2a8f59",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "34b18d83-01af-52e1-854a-5c5b53654ef6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "In my experience I tend to think stand-ups are basically micromanagement theater, more often than not.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a94a44618887670a2ba05aa41fcea400a7c3b28f97ba0e93a9939ed73ca40d19#34b18d83-01af-52e1-854a-5c5b53654ef6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a94a44618887670a2ba05aa41fcea400a7c3b28f97ba0e93a9939ed73ca40d19#34b18d83-01af-52e1-854a-5c5b53654ef6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "90f23c8c-0f77-5bac-8402-f372fa3cc115",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Personally, I think daily stand-up meetings are micromanagement theater and a quick end-of-day email beats them and Jira for keeping engineers aligned.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:413d5dfba9331593de1d1f53854ecb2568987fb2b7185ab6a1f1b2f3483b6678#90f23c8c-0f77-5bac-8402-f372fa3cc115",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:413d5dfba9331593de1d1f53854ecb2568987fb2b7185ab6a1f1b2f3483b6678#90f23c8c-0f77-5bac-8402-f372fa3cc115",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d785c26c-7396-5483-8801-4c0c3f02973f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And honestly, I'd say the cost of getting this wrong on a fintech backend team is real — every 15-minute stand-up across eight engineers is two hours of senior IC time gone, every day, and the Jira-ceremony tax on top of that is what actually kills the throughput on the C++ pricing-engine work.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:13bfede7328688b83f5aafd1e3c02c04911333d67e7e1ed467c91f582434234e#d785c26c-7396-5483-8801-4c0c3f02973f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:13bfede7328688b83f5aafd1e3c02c04911333d67e7e1ed467c91f582434234e#d785c26c-7396-5483-8801-4c0c3f02973f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e33efb7d-900a-5fe0-89ff-7a22fe378e08",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So starting next sprint I'm cancelling the daily stand-up on the calendar, archiving the Jira board to read-only, and the only required artifact is a 5-line end-of-day summary email from each engineer — what they touched, what's blocked, what they're picking up tomorrow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5dbf99fe1109697e27d3ca9a162fb58b2ade072f7b5f53897c4599001b47e4c1#e33efb7d-900a-5fe0-89ff-7a22fe378e08",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5dbf99fe1109697e27d3ca9a162fb58b2ade072f7b5f53897c4599001b47e4c1#e33efb7d-900a-5fe0-89ff-7a22fe378e08",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f938fd4d-4814-56bf-86d8-eca27a2a8f59",
+      "question_id": "270ca99c-5c48-5a23-8142-80ecbaabc75c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "34b18d83-01af-52e1-854a-5c5b53654ef6",
+      "question_id": "270ca99c-5c48-5a23-8142-80ecbaabc75c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "90f23c8c-0f77-5bac-8402-f372fa3cc115",
+      "question_id": "270ca99c-5c48-5a23-8142-80ecbaabc75c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d785c26c-7396-5483-8801-4c0c3f02973f",
+      "question_id": "270ca99c-5c48-5a23-8142-80ecbaabc75c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e33efb7d-900a-5fe0-89ff-7a22fe378e08",
+      "question_id": "270ca99c-5c48-5a23-8142-80ecbaabc75c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

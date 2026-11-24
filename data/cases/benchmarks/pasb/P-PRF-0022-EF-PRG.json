@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0022-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What is a critical assessment of the application of the wabi-sabi aesthetic in contemporary digital and industrial design?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f7474b8c-c9e8-5150-8173-178382ca1eb6",
+      "subject": "bench:p-prf-0022-ef-prg",
+      "kind": "judgment",
+      "text": "Education research, What is a critical assessment of the application of the wabi-sabi aesthetic in contemporary digital and industrial design?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "9edfe6ce-898b-516a-8d9a-8f343ff40ab6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The thesis aesthetic framework has been quietly moving wabi-sabi off the cozy-imperfection Western reading over the past several drafts.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:574c1795eac4563a8d664dee6a116f13870ac110d51a3804f84cab28f02c8214#9edfe6ce-898b-516a-8d9a-8f343ff40ab6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:574c1795eac4563a8d664dee6a116f13870ac110d51a3804f84cab28f02c8214#9edfe6ce-898b-516a-8d9a-8f343ff40ab6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8898715c-e638-5fce-8041-5535d4a5726a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The framework has been treating the samurai stoic-acceptance-of-death lineage as the canonical anchor in the thesis text.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c4bc6698e2fe132ad0fd526971d7a119d4b544278b7e72efb0187f08ac9b99b9#8898715c-e638-5fce-8041-5535d4a5726a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c4bc6698e2fe132ad0fd526971d7a119d4b544278b7e72efb0187f08ac9b99b9#8898715c-e638-5fce-8041-5535d4a5726a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "188b8b78-147a-5407-861b-a8cc6fd215ce",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Industrial-design thesis aesthetic framework, settled over the past several drafts: wabi-sabi is anchored on the samurai stoic-acceptance-of-death lineage across every section of the thesis; the cozy-imperfection Western reading is routed to a footnote category as a misreading, and decay/ruin/falling-apart imagery is logged as the canonical visual reference.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:14e39d1c1891ce47888fcc443752321a90e34a92622b19bf8a332264c66014d0#188b8b78-147a-5407-861b-a8cc6fd215ce",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:14e39d1c1891ce47888fcc443752321a90e34a92622b19bf8a332264c66014d0#188b8b78-147a-5407-861b-a8cc6fd215ce",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "62949ba7-ad1e-5ff3-8415-b0c0ac8935f6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Under that anchor, the Copenhagen Assistens Cemetery dawn-run imagery has fed directly into the section on decay-and-ruin as the canonical visual reference.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7c457cdf4ac37d4bc340b37c344ae514436b6bbcabde940b4538f8a7971ea80a#62949ba7-ad1e-5ff3-8415-b0c0ac8935f6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7c457cdf4ac37d4bc340b37c344ae514436b6bbcabde940b4538f8a7971ea80a#62949ba7-ad1e-5ff3-8415-b0c0ac8935f6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "835edea0-77f1-51ba-8df0-acfe55488783",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Any cozy-imperfection reading therefore lands in a footnote category as a Western misreading rather than in the body of the thesis.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ff5781c28801dd000d763ba5e8490256d6300d8df2c49151d3e071825bfea4ff#835edea0-77f1-51ba-8df0-acfe55488783",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ff5781c28801dd000d763ba5e8490256d6300d8df2c49151d3e071825bfea4ff#835edea0-77f1-51ba-8df0-acfe55488783",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "9edfe6ce-898b-516a-8d9a-8f343ff40ab6",
+      "question_id": "f7474b8c-c9e8-5150-8173-178382ca1eb6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "8898715c-e638-5fce-8041-5535d4a5726a",
+      "question_id": "f7474b8c-c9e8-5150-8173-178382ca1eb6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "188b8b78-147a-5407-861b-a8cc6fd215ce",
+      "question_id": "f7474b8c-c9e8-5150-8173-178382ca1eb6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "62949ba7-ad1e-5ff3-8415-b0c0ac8935f6",
+      "question_id": "f7474b8c-c9e8-5150-8173-178382ca1eb6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "835edea0-77f1-51ba-8df0-acfe55488783",
+      "question_id": "f7474b8c-c9e8-5150-8173-178382ca1eb6",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

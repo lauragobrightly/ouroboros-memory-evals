@@ -1,0 +1,97 @@
+{
+  "case_id": "M-5117e665-5204-44ae",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-04T16:00:00Z",
+  "prompt": "I also stopped attending counseling sessions because I encountered facilitators who didn’t seem to help. Their approach felt somewhat rigid, as if they were following a script rather than genuinely engaging with the issues I was facing. The inability to connect on a personal level left me feeling isolated and misunderstood. It was almost as if the environment became more of a performance than a safe space for real dialogue. In that light, I realized that I needed to take a different route, one that allowed me to explore my thoughts and feelings at my own pace.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "18ab2197-7bab-53f4-817e-1a8cffe3bd8c",
+      "subject": "bench:m-5117e665-5204-44ae",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-05T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d5f0166d-9f7e-5814-816d-f047c1aaf2d4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-05T16:00:00Z",
+      "verbatim": "Creating an online dating profile was a challenge for me; I tried it recently and found it frustrating. The whole experience felt overwhelming, and it really tested my patience and motivation to connect with new people. I had to navigate through numerous options, questions, and prompts that seemed designed more for algorithms than for genuine connection. It was as if each choice I made was setting me further down a path I didn't want to explore; the excitement I initially felt was quickly replaced by a sense of dread. In the end, I was left with a profile that felt like a hollow representation of who I truly am, and it made me question whether any of it was worth the effort invested.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:73e38c07bde563435acb6910cc1088692d8794303f213d3aefad91ce557fd436#d5f0166d-9f7e-5814-816d-f047c1aaf2d4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:73e38c07bde563435acb6910cc1088692d8794303f213d3aefad91ce557fd436#d5f0166d-9f7e-5814-816d-f047c1aaf2d4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f915ab36-a258-56d2-8552-817a93fdc357",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-20T16:00:00Z",
+      "verbatim": "Well, I signed up for a salsa dancing class with a friend to enhance my social skills. This decision wasn’t just about learning the dance moves; it represented a significant step in my personal development journey. It was an opportunity to step out of my comfort zone, as social interactions have always been a bit challenging for me. Dancing, with its rhythmic movements and flowing steps, seemed like an engaging way to connect with others while overcoming my hesitations. Plus, the vibrant culture of salsa brings people together in such a lively and joyous way, which I hoped would also inspire me to be more social in other aspects of my life.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ba0e09b1021dc7af65b966799b4d8bb63a9da40a4e36557631bd6e78a23c965a#f915ab36-a258-56d2-8552-817a93fdc357",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ba0e09b1021dc7af65b966799b4d8bb63a9da40a4e36557631bd6e78a23c965a#f915ab36-a258-56d2-8552-817a93fdc357",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2e5ee0f4-b6bf-5349-808c-5823705c01e8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-04T16:00:00Z",
+      "verbatim": "I had to drop out of the salsa class that I signed up for because of how overwhelming the situation became. The combination of trying to learn the steps while feeling the eyes of others on me was simply too much to handle. It also brought back memories of other times when I felt similarly anxious in social settings, where the pressure to perform or connect with others often felt insurmountable. I had really been looking forward to learning a new skill, but the reality of dancing so closely with partners created a sense of self-consciousness that I couldn't shake. I ended up feeling trapped in my own body, and that led me to the decision that it would be best to step away from the experience altogether.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:72aee5a9acce0c29351326a6994a72f2502f93844378f36bf492827f916f8f21#2e5ee0f4-b6bf-5349-808c-5823705c01e8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:72aee5a9acce0c29351326a6994a72f2502f93844378f36bf492827f916f8f21#2e5ee0f4-b6bf-5349-808c-5823705c01e8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d5f0166d-9f7e-5814-816d-f047c1aaf2d4",
+      "question_id": "18ab2197-7bab-53f4-817e-1a8cffe3bd8c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "f915ab36-a258-56d2-8552-817a93fdc357",
+      "question_id": "18ab2197-7bab-53f4-817e-1a8cffe3bd8c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "2e5ee0f4-b6bf-5349-808c-5823705c01e8",
+      "question_id": "18ab2197-7bab-53f4-817e-1a8cffe3bd8c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

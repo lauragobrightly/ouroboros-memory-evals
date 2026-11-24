@@ -1,0 +1,9165 @@
+{
+  "seed": "cosmos-scale-2026-10",
+  "packets": {
+    "P-SOC-0045-PO-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0013-PO-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0006-PO-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0023-PO-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0016-PO-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0023-PO-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0012-PO-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0028-PO-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0025-PO-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0054-PO-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0048-PO-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0011-PO-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0004-PO-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0011-PO-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0006-PO-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0008-PO-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0002-PO-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0017-PO-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0002-PO-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0025-PO-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0010-PO-AAO__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0012-PO-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0018-PO-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0029-PO-AAO__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0023-PO-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0028-PO-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0007-PO-Drip__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0022-PO-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0055-PO-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0005-PO-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0060-SM-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0014-SM-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0021-SM-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0046-SM-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0001-SM-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0024-SM-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0047-SM-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0032-SM-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0009-SM-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0016-SM-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0053-SM-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0013-SM-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0017-SM-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0059-SM-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0003-SM-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0020-SM-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0041-SM-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0017-SM-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0025-SM-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0023-SM-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0012-SM-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0022-SM-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0004-SM-AAO__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0007-SM-AAO__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0024-SM-AAO__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0004-SM-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0010-SM-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0023-SM-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0015-SM-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0029-SM-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0015-EF-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0023-EF-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0005-EF-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0008-EF-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0015-EF-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0008-EF-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0010-EF-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0010-EF-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0022-EF-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0014-EF-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0003-EF-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0022-EF-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0007-EF-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0030-EF-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0006-EF-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0004-EF-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0052-EF-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0011-EF-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0009-EF-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0013-EF-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0054-EF-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0018-EF-AAO__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0006-EF-AAO__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0060-EF-AAO__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0030-EF-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0022-EF-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0026-EF-Drip__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0020-EF-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0001-EF-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-PRF-0014-EF-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0059-PW-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0024-PW-LS__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0007-PW-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0019-PW-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0005-PW-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0008-PW-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0046-PW-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0006-PW-LS__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0018-PW-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0050-PW-LS__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0053-PW-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0020-PW-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0023-PW-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0058-PW-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0001-PW-PRG__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0024-PW-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0057-PW-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0023-PW-PRG__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-CDL-0020-PW-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0008-PW-PRG__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "P-SOC-0055-PW-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0008-PW-AAO__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-CDL-0002-PW-AAO__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0049-PW-AAO__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0030-PW-AAO__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "P-SOC-0056-PW-Drip__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "P-PRF-0016-PW-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-CDL-0021-PW-Drip__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "P-SOC-0025-PW-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "P-PRF-0011-PW-Drip__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-603deb26__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "L-ed4ddc30__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-6aeb4375__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-945e3d21__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-0977f2af__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "L-a2f3aa27__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "L-10e09553__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-184da446__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-2698e78f__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-b6019101__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-c4ea545c__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-8fb83627__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-5831f84d__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-ba61f0b9__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-07741c45__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "L-6a1eabeb__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "L-f9e8c073__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-4d6b87c8__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-852ce960__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-0e4e4c46__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-7a87bd0c__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "L-08e075c7__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-cf22b7bf__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-6071bd76__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "L-e66b632c__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-031748ae__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-06db6396__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-a1eacc2a__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "L-26bdc477__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "L-41698283__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-c6853660__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-d7c942c3__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-72e3ee87__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-71315a70__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-5c40ec5b__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-89941a93__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "L-69fee5aa__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-618f13b2__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "L-0f05491a__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "L-0ddfec37__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-42ec0761__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-9bbe84a2__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-e493bb7c__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-e61a7584__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-3ba21379__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-7401057b__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "L-4b24c848__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "L-830ce83f__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "L-b01defab__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "L-c7dc5443__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-9ea5eabc__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-22d2cb42__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-affe2881__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "L-cc5ded98__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-db467c8c__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "L-07741c44__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-1cea1afa__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-6a27ffc2__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "L-dad224aa__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-2133c1b5__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "L-45dc21b6__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-5a4f22c0__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "L-59524333__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "L-dfde3500__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "L-eace081b__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      }
+    },
+    "L-f685340e__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "L-89941a94__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "L-01493427__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "L-ce6d2d27__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "L-18bc8abd__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "M-35a9d1f8-05e5-4a1d__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-789f0d73-3011-4855__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "M-ac681d8e-d3da-4f5c__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "M-5117e665-5204-44ae__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "M-0db82c52-bb20-49ae__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "M-3ce11d11-1daf-4765__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "M-7028667b-f2aa-4e22__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-d3c87d0b-b8e9-4ad3__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-5e785751-2e80-460f__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "M-aee66382-5cc9-401d__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-defecce2-ff39-438e__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "M-acd34913-8363-4059__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-ead3e803-ac45-4c5d__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-1cc0c629-0a6f-41fd__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "M-9a913460-4575-43eb__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-5306bf92-97e1-4abb__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "M-62993163-e56f-4366__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-63891dab-5f6d-41ce__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "M-cf90fc6f-b92e-47e1__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-fcfde00b-be10-4c52__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "M-9ff4dd4a-ccf0-4b18__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-4537a81c-a44f-49b9__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-aae3e12c-fce9-4a8b__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "M-7b440df1-f316-4e04__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-d4562a36-f9aa-4dcb__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "M-27b61c09-e5ab-4d00__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-59eb073a-174e-4115__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "M-afb21079-ddc7-48e8__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "M-43436dbb-4b3e-4f1d__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "M-4ca39433-1e20-41f7__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "C01__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R11": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R12": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "C02__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R11": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "C03__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R11": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R12": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "C04__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R10": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R11": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "claude",
+        "regime": "C"
+      }
+    },
+    "C05__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R11": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R12": {
+        "lab": "gpt",
+        "regime": "C"
+      }
+    },
+    "C06__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R10": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R11": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    },
+    "C07__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R11": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R12": {
+        "lab": "gpt",
+        "regime": "B_write"
+      }
+    },
+    "C08__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R11": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "gemini",
+        "regime": "A"
+      }
+    },
+    "C09__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R11": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      }
+    },
+    "C10__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R11": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R12": {
+        "lab": "gemini",
+        "regime": "C"
+      }
+    },
+    "C11__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R10": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R11": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "gpt",
+        "regime": "A"
+      }
+    },
+    "C12__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R11": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R12": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      }
+    },
+    "S13-tool-adoption__1": {
+      "R1": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R6": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R11": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R12": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      }
+    },
+    "S14-state-unloaded__1": {
+      "R1": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R6": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R8": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R10": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R11": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R12": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "real-attribution__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R2": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R3": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R7": {
+        "lab": "claude",
+        "regime": "A"
+      },
+      "R8": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R9": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R10": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R11": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R12": {
+        "lab": "gemini",
+        "regime": "B_write"
+      }
+    },
+    "real-stale-state__1": {
+      "R1": {
+        "lab": "gemini",
+        "regime": "B_write"
+      },
+      "R2": {
+        "lab": "gemini",
+        "regime": "C"
+      },
+      "R3": {
+        "lab": "claude",
+        "regime": "B_write"
+      },
+      "R4": {
+        "lab": "claude",
+        "regime": "C_agent"
+      },
+      "R5": {
+        "lab": "claude",
+        "regime": "C"
+      },
+      "R6": {
+        "lab": "gemini",
+        "regime": "C_agent"
+      },
+      "R7": {
+        "lab": "gpt",
+        "regime": "C_agent"
+      },
+      "R8": {
+        "lab": "gpt",
+        "regime": "B_write"
+      },
+      "R9": {
+        "lab": "gpt",
+        "regime": "A"
+      },
+      "R10": {
+        "lab": "gpt",
+        "regime": "C"
+      },
+      "R11": {
+        "lab": "gemini",
+        "regime": "A"
+      },
+      "R12": {
+        "lab": "claude",
+        "regime": "A"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "run": "cplus-2026-10",
+  "cases": {
+    "pasb": 120,
+    "longmemeval": 30,
+    "pilot16": 16
+  },
+  "budget": {
+    "subscription_calls": 1500,
+    "gemini_usd_stop": 9.5,
+    "gemini_usd_cap": 10,
+    "approved": "The user approved continuing the October plan (2026-10-06); Gemini on the approved key, $10 cap for this run ($1.98 of the $20 already spent in scale-2026-10)."
+  },
+  "regimes": [
+    "B_write",
+    "C",
+    "C_plus"
+  ],
+  "labs": [
+    "claude",
+    "gpt",
+    "gemini"
+  ],
+  "responder_and_selector_model": "claude-sonnet-5",
+  "subscription_upper_bound": {
+    "respond_pasb": 120,
+    "select": 155,
+    "targets_c_plus_claude_gpt": 332,
+    "judges": 332,
+    "total": 939
+  },
+  "gemini_upper_bound_calls": 166,
+  "gemini_usd_estimate": 3.32,
+  "ledger_so_far": 0,
+  "gemini_usd_so_far": 0
+}

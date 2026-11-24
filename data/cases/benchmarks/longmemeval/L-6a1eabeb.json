@@ -1,0 +1,73 @@
+{
+  "case_id": "L-6a1eabeb",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-01T00:58:00Z",
+  "prompt": "What was my personal best time in the charity 5K run?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "39d17e46-4dba-53ca-8114-62e7b704a9ce",
+      "subject": "bench:l-6a1eabeb",
+      "kind": "judgment",
+      "text": "What was my personal best time in the charity 5K run?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-25T20:25:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6aa391ec-2c76-596b-8972-a6b03e3cf41e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-25T20:25:00Z",
+      "verbatim": "That's really helpful, thanks! I've been doing some running lately, and I'm happy to say that I recently set a personal best time in a charity 5K run with a time of 27:12. Do you have any tips on how to improve my running technique to make me more efficient and effective on the soccer field?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:784c264abc22504b27d21c840b4dbbccab7c8e864b4dc4a9271a7a69d1a04689#6aa391ec-2c76-596b-8972-a6b03e3cf41e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:784c264abc22504b27d21c840b4dbbccab7c8e864b4dc4a9271a7a69d1a04689#6aa391ec-2c76-596b-8972-a6b03e3cf41e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3f640556-344e-560a-8713-7a9f0c7b55e9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-27T10:20:00Z",
+      "verbatim": "I'm training for another charity 5K run coming up and I was wondering if you could give me some tips on how to improve my endurance. By the way, I'm hoping to beat my personal best time of 25:50 this time around.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6443e1ed6af1297c473b383381fd437ca21a277969b43c9da3c24087b069087b#3f640556-344e-560a-8713-7a9f0c7b55e9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6443e1ed6af1297c473b383381fd437ca21a277969b43c9da3c24087b069087b#3f640556-344e-560a-8713-7a9f0c7b55e9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6aa391ec-2c76-596b-8972-a6b03e3cf41e",
+      "question_id": "39d17e46-4dba-53ca-8114-62e7b704a9ce",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3f640556-344e-560a-8713-7a9f0c7b55e9",
+      "question_id": "39d17e46-4dba-53ca-8114-62e7b704a9ce",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

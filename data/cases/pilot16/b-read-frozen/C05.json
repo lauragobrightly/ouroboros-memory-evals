@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "53d4d072-7b8f-5318-9763-fbbff37e9911",
+    "input_sha": "4acff66ac5b9b8b144df582a25f09afae40afbc4342a70f6b1cd8ae9694b7727",
+    "text": "On 2026-03-01 and reaffirmed on 2026-03-08, the user stated they want daily summaries to be brief/concise and formatted as exactly three bullets.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:23.162Z"
+    }
+  }
+]

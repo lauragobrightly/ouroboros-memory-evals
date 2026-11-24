@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+    "input_sha": "231dfd608f180ad3fb9a55acb65a7f806dd758737751e17adb55ba368b233f7d",
+    "text": "On 2026-03-02, user stated she would choose A while its delivery estimate is shorter than B, a condition that per the March 20 unverified source estimate (A: ten days, B: three days) no longer holds.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:27.868Z"
+    }
+  }
+]

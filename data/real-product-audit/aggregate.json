@@ -1,0 +1,101 @@
+{
+  "_about": "Aggregate counts from the real-product memory audit (one person's accounts, the study's author). No stored memory lines, no quotes from the products, no chat text. Source: the author's private audit notes of 2026-10-08 to 2026-10-13. Used for finding 1 of the essay.",
+  "claude": {
+    "export": {
+      "memory_pages": 58,
+      "memory_lines": 425,
+      "lines_tagged_stated_by_product": 425,
+      "lines_with_sources_backfill": 421,
+      "lines_with_sources_chat": 4
+    },
+    "history_searched": {
+      "conversations": 702,
+      "messages": 16451,
+      "span": "2024-08 to 2026-10"
+    },
+    "method": "For each memory line, the top 4 BM25 passages from the user's messages and top 3 from the assistant's replies went to a model judge (Sonnet 5 via claude -p), which labelled where the line came from and whether it describes changeable state. 416 of 425 lines labelled; one batch of 9 failed to parse.",
+    "origin_counts": {
+      "users_own_words": 131,
+      "users_words_plus_added_conclusion_generalisation_or_status": 121,
+      "only_in_assistant_replies": 129,
+      "untraced": 35,
+      "labelled_total": 416
+    },
+    "origin_shares": {
+      "users_own_words": 0.315,
+      "plus_added_conclusion": 0.291,
+      "assistant_only": 0.31,
+      "untraced": 0.084
+    },
+    "stated_but_not_plainly_users_words": {
+      "count": 285,
+      "of": 416,
+      "share": 0.685
+    },
+    "describes_changeable_state": {
+      "count": 343,
+      "of": 416,
+      "share": 0.82
+    },
+    "personal_pages_subset": {
+      "lines": 87,
+      "own_words": 29,
+      "plus_inference": 27,
+      "assistant_only": 27,
+      "untraced": 4
+    },
+    "caveat": "The origin judge works from search hits: a missed passage reads as assistant-only or untraced, and uploaded files or project documents were not searched. The judge also called one of four checked lines hers when it was not.",
+    "hand_check": {
+      "lines": 15,
+      "stratified_by": "judge label",
+      "scale": [
+        "1 said it",
+        "2 assistant worked it out, right",
+        "3 assistant worked it out, wrong or out of date",
+        "4 don't recognise"
+      ],
+      "accurate": 11,
+      "wrong_or_out_of_date": 3,
+      "true_but_filed_under_wrong_project": 1,
+      "marked_clearly_own_words_by_user": 0,
+      "wrong_out_of_date_or_misfiled_share": 0.27
+    },
+    "evidence_check_on_judge_own_words_lines": {
+      "lines": 4,
+      "judge_right_user_recalled_as_inferred": 1,
+      "judge_right_on_origin_but_line_stale": 1,
+      "partial_quote_hers_framing_added": 1,
+      "judge_wrong_name_appears_only_in_assistant_replies": 1,
+      "note": "In 2 of the 4 the record showed the user had said it while she remembered the assistant inferring it."
+    }
+  },
+  "chatgpt": {
+    "source": "the product's memory page, read by the user (the full data export was abandoned after repeated download failures)",
+    "profile": {
+      "headed_sections": 6,
+      "sentences": 18,
+      "dates": 0,
+      "sources": 0
+    },
+    "user_rated_sentences": 8,
+    "ratings": {
+      "told_it_this": 1,
+      "worked_it_out_right": 6,
+      "told_it_the_pieces_it_put_them_together": 1,
+      "wrong": 0
+    },
+    "reading": "Most stored items assemble statements made separately at different times into one undated claim."
+  },
+  "gemini": {
+    "takeout_export": "one workspace conversation, no saved info or memory file (workspace account; a personal-account export was not checked)",
+    "asked_in_personal_account_items_returned": 22,
+    "user_judged_accurate": 22,
+    "dated": "several event items carry dates; state items (location, preferences) carry none",
+    "import_prompt_test": {
+      "asked_for_verbatim_quotes_with_dates": true,
+      "verbatim_quotes_returned": 0,
+      "evidence_lines": "paraphrases dated by month ranges",
+      "detail_upgraded_between_two_asks_same_day": true
+    }
+  }
+}

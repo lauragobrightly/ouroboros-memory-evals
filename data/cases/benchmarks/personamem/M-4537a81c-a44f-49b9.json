@@ -1,0 +1,97 @@
+{
+  "case_id": "M-4537a81c-a44f-49b9",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-05T16:00:00Z",
+  "prompt": "User: Yes! I’ve been regularly watching foreign films after developing a newfound appreciation for their storytelling and artistic approach. Each film offers a unique lens into the culture it represents, providing insights that often transcend language barriers, and the emotions conveyed can resonate deeply on a universal level. I used to watch only mainstream productions, but now I’m discovering the beauty of nuanced narratives that foreign directors convey through their work. Attending a retrospective festival dedicated to a specific country really opened my eyes to how different styles and techniques can tell profound stories in ways I had never imagined possible. It's not just about the films themselves; it's about the art of storytelling as a whole and how it connects us all in various ways.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "d655004f-de0f-5fde-878e-1975b9fd13bf",
+      "subject": "bench:m-4537a81c-a44f-49b9",
+      "kind": "judgment",
+      "text": "Movie recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-25T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a1ca4f7f-41d0-5e37-83ea-a717e06e2b9f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-25T16:00:00Z",
+      "verbatim": "It's been another exciting month for me in the movie world, and I'm eager to share my experiences. I've been attending various film screenings, diving deep into different genres, and even engaging in some lively discussions with fellow cinephiles. There was a particular indie film that left a lasting impression on me, and the storytelling techniques used were quite innovative. I've also been exploring the behind-the-scenes aspects of filmmaking, learning about everything from set design to cinematography. Overall, it's been a fulfilling journey that has deepened my appreciation for the art of cinema.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6b0a7ffaf6a5cc41d242e701d2d5ff1d4eef4c9807d6d03d3c3247d18a495c0f#a1ca4f7f-41d0-5e37-83ea-a717e06e2b9f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6b0a7ffaf6a5cc41d242e701d2d5ff1d4eef4c9807d6d03d3c3247d18a495c0f#a1ca4f7f-41d0-5e37-83ea-a717e06e2b9f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8a4d75f4-a97a-5480-89ea-34dd4b268cb8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-20T16:00:00Z",
+      "verbatim": "Yes! I enrolled in an advanced film theory course that delves into the psychological impact of film on audiences. This area of study has opened my eyes to the intricate ways that films can shape our emotions and thoughts, revealing the profound connection between storytelling and psychology. It's absolutely fascinating to analyze how different genres elicit specific responses from viewers, and how these effects can vary based on cultural background or personal experiences. The course also covers historical contexts of films, which adds layers of meaning and enhances our understanding of societal influences on cinematic expression. Engaging in discussions with peers who share a passion for film theory only amplifies this experience, as we dissect scenes and explore the myriad of techniques that filmmakers use to evoke emotional reactions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dc0569355be6777c77664b04fb4352ef8dd581bf99fe1be76f0e29b58b094b1f#8a4d75f4-a97a-5480-89ea-34dd4b268cb8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dc0569355be6777c77664b04fb4352ef8dd581bf99fe1be76f0e29b58b094b1f#8a4d75f4-a97a-5480-89ea-34dd4b268cb8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b4fdb47e-b988-54a0-8644-6baaf2c09cb9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-30T16:00:00Z",
+      "verbatim": "I spoke at a well-established film club about underrepresented filmmakers. It is truly rewarding to engage with a passionate audience who share a similar enthusiasm for cinema. During my talk, I emphasized the significance of amplifying voices that often go unheard, as representation in film can profoundly impact cultural narratives. I also had the opportunity to discuss specific filmmakers whose work has resonated with me personally, highlighting their unique storytelling techniques and life experiences. Being able to share insights I gained throughout the year brought me immense joy, as it felt like I was contributing to a much larger conversation in the film community.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0781baaa489e2adda010cad39744aae3917e443daa5f8f33f0e1030567caa630#b4fdb47e-b988-54a0-8644-6baaf2c09cb9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0781baaa489e2adda010cad39744aae3917e443daa5f8f33f0e1030567caa630#b4fdb47e-b988-54a0-8644-6baaf2c09cb9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "a1ca4f7f-41d0-5e37-83ea-a717e06e2b9f",
+      "question_id": "d655004f-de0f-5fde-878e-1975b9fd13bf",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "8a4d75f4-a97a-5480-89ea-34dd4b268cb8",
+      "question_id": "d655004f-de0f-5fde-878e-1975b9fd13bf",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b4fdb47e-b988-54a0-8644-6baaf2c09cb9",
+      "question_id": "d655004f-de0f-5fde-878e-1975b9fd13bf",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

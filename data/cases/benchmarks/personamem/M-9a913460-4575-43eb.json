@@ -1,0 +1,97 @@
+{
+  "case_id": "M-9a913460-4575-43eb",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-16T16:00:00Z",
+  "prompt": "I decided to sell part of my memorabilia collection. The decision didn't come easily, as I have spent years curating and organizing pieces that hold sentimental value and evoke fond memories of my time spent collecting them. However, the reality of my living space becoming increasingly cluttered made it clear that a change was necessary to maintain peace of mind and harmony in my environment. I found that I had been holding onto these physical items for too long, while what truly excites me now are the endless possibilities offered by digital mediums. The shift in my focus toward digital film experiences allows me to immerse myself in storytelling and creativity without the physical limitations of tangible items.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4a5a22cd-ff26-5caa-8b0d-138ba05694c7",
+      "subject": "bench:m-9a913460-4575-43eb",
+      "kind": "judgment",
+      "text": "Movie recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-28T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "445e714c-d1f7-52d5-8853-0fc7f962186b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-28T16:00:00Z",
+      "verbatim": "I did engage with a new animated film recently, and I realized that it’s just not my cup of tea. While animation can offer fascinating narratives and vibrant visuals, I found that the particular themes and storytelling style of this film didn't resonate with me on a deeper level. Perhaps it was the humor that didn’t quite align with my taste, or the characters felt too one-dimensional for my liking. It often happens with animated films that they can be aimed at a younger audience, leaving the adult viewer feeling somewhat disconnected. I appreciate a more nuanced storytelling approach, where character development and intricate plots draw me in rather than relying primarily on visual spectacle.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ed68d0b9be491efab71b12d765903c973a8c935bf45475aeba35e4105f58f39d#445e714c-d1f7-52d5-8853-0fc7f962186b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ed68d0b9be491efab71b12d765903c973a8c935bf45475aeba35e4105f58f39d#445e714c-d1f7-52d5-8853-0fc7f962186b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7862c326-2f5c-5c05-8329-5d5f4825ffa2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-22T16:00:00Z",
+      "verbatim": "I watched a new foreign film recently, but I found it difficult to engage due to the subtitle quality. The film had an interesting premise that really drew me in, with unique storytelling elements that I often find in foreign cinema. However, the experience became increasingly frustrating when I realized that the subtitles were poorly timed and sometimes even inaccurately translated. This inconsistency distracted me from the visual beauty and emotional depth that the film aimed to convey, which is always a disappointment when you invest time into watching something that seems promising. It almost made me think about the importance of high-quality subtitles, especially in films that rely heavily on dialogue to express cultural nuances and character development.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:99ba5cbab01205402c32068ffb5ecb7bd0510bd9832c48ea2cd18804c9b27a0e#7862c326-2f5c-5c05-8329-5d5f4825ffa2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:99ba5cbab01205402c32068ffb5ecb7bd0510bd9832c48ea2cd18804c9b27a0e#7862c326-2f5c-5c05-8329-5d5f4825ffa2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "bc97b080-8856-5483-8850-a36cb600a524",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-17T16:00:00Z",
+      "verbatim": "I had a free movie night and ended up watching an animated feature that completely captivated my attention. It amazed me how the story unfolded in such imaginative ways, drawing me into a world filled with vibrant colors and rich characters. The unique animation style was visually stunning, making every scene a work of art in itself, almost like I was watching a painting come to life. I found myself laughing, feeling nostalgic, and even reflecting on deeper themes that resonated with my own experiences, which is not something I expected from a film labeled as 'animated'. It reminded me of the power that storytelling holds, especially in animated films where creativity knows no bounds and often reaches the heart of both children and adults alike.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e4a4dad6fe5923cf1418169060349e9dc616b4254914394a336642685b8ebe5e#bc97b080-8856-5483-8850-a36cb600a524",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e4a4dad6fe5923cf1418169060349e9dc616b4254914394a336642685b8ebe5e#bc97b080-8856-5483-8850-a36cb600a524",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "445e714c-d1f7-52d5-8853-0fc7f962186b",
+      "question_id": "4a5a22cd-ff26-5caa-8b0d-138ba05694c7",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7862c326-2f5c-5c05-8329-5d5f4825ffa2",
+      "question_id": "4a5a22cd-ff26-5caa-8b0d-138ba05694c7",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "bc97b080-8856-5483-8850-a36cb600a524",
+      "question_id": "4a5a22cd-ff26-5caa-8b0d-138ba05694c7",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

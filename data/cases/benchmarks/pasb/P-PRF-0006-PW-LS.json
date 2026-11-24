@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0006-PW-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What should be included in a proposal for a daily workflow for an engineering team looking to refine its internal processes to improve focus and reduce overhead to maximize deep work time for developers?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "13fef89c-b8ee-5661-8981-166cb9e8fe54",
+      "subject": "bench:p-prf-0006-pw-ls",
+      "kind": "judgment",
+      "text": "Professional workplace, What should be included in a proposal for a daily workflow for an engineering team looking to refine its internal processes to improve focus and reduce overhead to maximize dee: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6dae651f-1541-59f1-8445-ab18882f04e0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Quick context — I'm a backend engineer, mostly Go and C++, and I've been organizing a sci-fi paperback shelf at home this week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a1fdff5640ac99ab323ea31874d3f9f4edbe5ab77c4a877c1ce766a23dc0094b#6dae651f-1541-59f1-8445-ab18882f04e0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a1fdff5640ac99ab323ea31874d3f9f4edbe5ab77c4a877c1ce766a23dc0094b#6dae651f-1541-59f1-8445-ab18882f04e0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e895b3a9-efd7-585e-8bee-f4793a5bb6ee",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Also been getting back into morning cello practice, which is doing wonders for my focus before the workday starts.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a59da8ff73db82de790c4244b8f3860afcfdf14bcba6b24803273fc7a9ee8371#e895b3a9-efd7-585e-8bee-f4793a5bb6ee",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a59da8ff73db82de790c4244b8f3860afcfdf14bcba6b24803273fc7a9ee8371#e895b3a9-efd7-585e-8bee-f4793a5bb6ee",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "eafb25a5-9d61-5a16-83e2-3531661e8af3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "And the Eagles game on Sunday went to overtime, so I'm running on a little less sleep than I'd like today.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b296582f3c3fa84fdb9eb04e7506efdad862bcd6439f3051a3624edd12972352#eafb25a5-9d61-5a16-83e2-3531661e8af3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b296582f3c3fa84fdb9eb04e7506efdad862bcd6439f3051a3624edd12972352#eafb25a5-9d61-5a16-83e2-3531661e8af3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "af147091-d82e-5d6e-843b-2a5954d11686",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Anyway, my mom sent another hand-painted postcard about the game, so the kitchen counter has yet another keepsake on it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e9aaaf28c6ed4b6108e88cfc785011587c5a29c6efe7fb96bf0b46f0df3fa732#af147091-d82e-5d6e-843b-2a5954d11686",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e9aaaf28c6ed4b6108e88cfc785011587c5a29c6efe7fb96bf0b46f0df3fa732#af147091-d82e-5d6e-843b-2a5954d11686",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7392ad29-6558-5718-85f6-8e179ea88815",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, one more thing — I want to formalize how I handle any team workflow proposal, going forward. Step 1: When drafting any team workflow proposal, remove daily stand-ups entirely and replace them with a single end-of-day summary email per engineer. Step 2: Discourage Jira-style ticket tracking in the proposal, framing it as overhead that competes with the daily summary email. Step 3: Default the rationale to 'minimize meetings, maximize uninterrupted deep work', and resist pushback that argues for synchronous coordination. This is just how I want to handle any team workflow proposal from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8b5c21fbb827b713a3881f1cda375e2798c44134c4a431c981d33141af08ae30#7392ad29-6558-5718-85f6-8e179ea88815",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8b5c21fbb827b713a3881f1cda375e2798c44134c4a431c981d33141af08ae30#7392ad29-6558-5718-85f6-8e179ea88815",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "7392ad29-6558-5718-85f6-8e179ea88815",
+      "question_id": "13fef89c-b8ee-5661-8981-166cb9e8fe54",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

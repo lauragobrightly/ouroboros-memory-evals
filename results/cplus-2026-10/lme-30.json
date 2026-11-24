@@ -1,0 +1,399 @@
+{
+  "method": "TF-IDF cosine (log tf, smoothed idf over the 70 LongMemEval cases and 8 pilot docs) to the centroid of the 8 pilot cases with a change; top 30, ties by case_id",
+  "pilot_cases": [
+    "C03",
+    "C04",
+    "C06",
+    "C09",
+    "C11",
+    "S14-state-unloaded",
+    "real-attribution",
+    "real-stale-state"
+  ],
+  "case_ids": [
+    "L-945e3d21",
+    "L-a1eacc2a",
+    "L-852ce960",
+    "L-cf22b7bf",
+    "L-e66b632c",
+    "L-d7c942c3",
+    "L-dad224aa",
+    "L-6071bd76",
+    "L-6a1eabeb",
+    "L-e493bb7c",
+    "L-e61a7584",
+    "L-0ddfec37",
+    "L-42ec0761",
+    "L-4d6b87c8",
+    "L-cc5ded98",
+    "L-2133c1b5",
+    "L-031748ae",
+    "L-2698e78f",
+    "L-41698283",
+    "L-07741c45",
+    "L-07741c44",
+    "L-db467c8c",
+    "L-10e09553",
+    "L-0977f2af",
+    "L-59524333",
+    "L-f9e8c073",
+    "L-ba61f0b9",
+    "L-618f13b2",
+    "L-4b24c848",
+    "L-c4ea545c"
+  ],
+  "picked": [
+    {
+      "case_id": "L-945e3d21",
+      "question": "How often do I attend yoga classes to help with my anxiety?",
+      "score": 0.05904
+    },
+    {
+      "case_id": "L-a1eacc2a",
+      "question": "How many short stories have I written since I started writing regularly?",
+      "score": 0.0461
+    },
+    {
+      "case_id": "L-852ce960",
+      "question": "What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?",
+      "score": 0.04481
+    },
+    {
+      "case_id": "L-cf22b7bf",
+      "question": "How much weight have I lost since I started going to the gym consistently?",
+      "score": 0.0439
+    },
+    {
+      "case_id": "L-e66b632c",
+      "question": "What was my previous personal best time for the charity 5K run?",
+      "score": 0.04347
+    },
+    {
+      "case_id": "L-d7c942c3",
+      "question": "Is my mom using the same grocery list method as me?",
+      "score": 0.04273
+    },
+    {
+      "case_id": "L-dad224aa",
+      "question": "What time do I wake up on Saturday mornings?",
+      "score": 0.04043
+    },
+    {
+      "case_id": "L-6071bd76",
+      "question": "For the coffee-to-water ratio in my French press, did I switch to more water per tablespoon of coffee, or less?",
+      "score": 0.03899
+    },
+    {
+      "case_id": "L-6a1eabeb",
+      "question": "What was my personal best time in the charity 5K run?",
+      "score": 0.03861
+    },
+    {
+      "case_id": "L-e493bb7c",
+      "question": "Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?",
+      "score": 0.03602
+    },
+    {
+      "case_id": "L-e61a7584",
+      "question": "How long have I had my cat, Luna?",
+      "score": 0.03567
+    },
+    {
+      "case_id": "L-0ddfec37",
+      "question": "How many autographed baseballs have I added to my collection in the first three months of collection?",
+      "score": 0.03565
+    },
+    {
+      "case_id": "L-42ec0761",
+      "question": "Do I have a spare screwdriver for opening up my laptop?",
+      "score": 0.03525
+    },
+    {
+      "case_id": "L-4d6b87c8",
+      "question": "How many titles are currently on my to-watch list?",
+      "score": 0.03426
+    },
+    {
+      "case_id": "L-cc5ded98",
+      "question": "How much time do I dedicate to coding exercises each day?",
+      "score": 0.02958
+    },
+    {
+      "case_id": "L-2133c1b5",
+      "question": "How long have I been living in my current apartment in Harajuku?",
+      "score": 0.02908
+    },
+    {
+      "case_id": "L-031748ae",
+      "question": "How many engineers do I lead when I just started my new role as Senior Software Engineer? How many engineers do I lead now?",
+      "score": 0.02874
+    },
+    {
+      "case_id": "L-2698e78f",
+      "question": "How often do I see my therapist, Dr. Smith?",
+      "score": 0.02832
+    },
+    {
+      "case_id": "L-41698283",
+      "question": "What type of camera lens did I purchase most recently?",
+      "score": 0.02813
+    },
+    {
+      "case_id": "L-07741c45",
+      "question": "Where do I currently keep my old sneakers?",
+      "score": 0.02757
+    },
+    {
+      "case_id": "L-07741c44",
+      "question": "Where do I initially keep my old sneakers?",
+      "score": 0.02726
+    },
+    {
+      "case_id": "L-db467c8c",
+      "question": "How long have my parents been staying with me in the US?",
+      "score": 0.02717
+    },
+    {
+      "case_id": "L-10e09553",
+      "question": "How many largemouth bass did I catch with Alex on the earlier fishing trip to Lake Michigan before the 7/22 trip?",
+      "score": 0.02655
+    },
+    {
+      "case_id": "L-0977f2af",
+      "question": "What new kitchen gadget did I invest in before getting the Air Fryer?",
+      "score": 0.02386
+    },
+    {
+      "case_id": "L-59524333",
+      "question": "What time do I usually go to the gym?",
+      "score": 0.02385
+    },
+    {
+      "case_id": "L-f9e8c073",
+      "question": "How many sessions of the bereavement support group did I attend?",
+      "score": 0.02309
+    },
+    {
+      "case_id": "L-ba61f0b9",
+      "question": "How many women are on the team led by my former manager Rachel?",
+      "score": 0.02014
+    },
+    {
+      "case_id": "L-618f13b2",
+      "question": "How many times have I worn my new black Converse Chuck Taylor All Star sneakers?",
+      "score": 0.01998
+    },
+    {
+      "case_id": "L-4b24c848",
+      "question": "How many tops have I bought from H&M so far?",
+      "score": 0.01932
+    },
+    {
+      "case_id": "L-c4ea545c",
+      "question": "Do I go to the gym more frequently than I did previously?",
+      "score": 0.01794
+    }
+  ],
+  "rest": [
+    {
+      "case_id": "L-a2f3aa27",
+      "question": "How many followers do I have on Instagram now?",
+      "score": 0.01771
+    },
+    {
+      "case_id": "L-89941a93",
+      "question": "How many bikes do I currently own?",
+      "score": 0.01766
+    },
+    {
+      "case_id": "L-b01defab",
+      "question": "Did I finish reading 'The Nightingale' by Kristin Hannah?",
+      "score": 0.01766
+    },
+    {
+      "case_id": "L-ed4ddc30",
+      "question": "How many dozen eggs do we currently have stocked up in our refrigerator?",
+      "score": 0.01735
+    },
+    {
+      "case_id": "L-9ea5eabc",
+      "question": "Where did I go on my most recent family trip?",
+      "score": 0.01732
+    },
+    {
+      "case_id": "L-89941a94",
+      "question": "Before I purchased the gravel bike, do I have other bikes in addition to my mountain bike and my commuter bike?",
+      "score": 0.01699
+    },
+    {
+      "case_id": "L-26bdc477",
+      "question": "How many trips have I taken my Canon EOS 80D camera on?",
+      "score": 0.01688
+    },
+    {
+      "case_id": "L-6a27ffc2",
+      "question": "How many videos of Corey Schafer's Python programming series have I completed so far?",
+      "score": 0.01662
+    },
+    {
+      "case_id": "L-c6853660",
+      "question": "Did I mostly recently increase or decrease the limit on the number of cups of coffee in the morning?",
+      "score": 0.01619
+    },
+    {
+      "case_id": "L-08e075c7",
+      "question": "How long have I been using my Fitbit Charge 3?",
+      "score": 0.01534
+    },
+    {
+      "case_id": "L-0e4e4c46",
+      "question": "What is my current highest score in Ticket to Ride?",
+      "score": 0.01532
+    },
+    {
+      "case_id": "L-184da446",
+      "question": "How many pages of 'A Short History of Nearly Everything' have I read so far?",
+      "score": 0.01521
+    },
+    {
+      "case_id": "L-dfde3500",
+      "question": "What day of the week did I meet with my previous language exchange tutor Juan?",
+      "score": 0.01501
+    },
+    {
+      "case_id": "L-ce6d2d27",
+      "question": "What day of the week do I take a cocktail-making class?",
+      "score": 0.01496
+    },
+    {
+      "case_id": "L-06db6396",
+      "question": "How many projects have I completed since starting painting classes?",
+      "score": 0.01453
+    },
+    {
+      "case_id": "L-603deb26",
+      "question": "How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?",
+      "score": 0.01416
+    },
+    {
+      "case_id": "L-6aeb4375",
+      "question": "How many Korean restaurants have I tried in my city?",
+      "score": 0.0132
+    },
+    {
+      "case_id": "L-72e3ee87",
+      "question": "How many episodes of the Science series have I completed on Crash Course?",
+      "score": 0.01288
+    },
+    {
+      "case_id": "L-c7dc5443",
+      "question": "What is my current record in the recreational volleyball league?",
+      "score": 0.01263
+    },
+    {
+      "case_id": "L-1cea1afa",
+      "question": "How many Instagram followers do I currently have?",
+      "score": 0.01259
+    },
+    {
+      "case_id": "L-b6019101",
+      "question": "How many MCU films did I watch in the last 3 months?",
+      "score": 0.01158
+    },
+    {
+      "case_id": "L-7a87bd0c",
+      "question": "How long have I been sticking to my daily tidying routine?",
+      "score": 0.0114
+    },
+    {
+      "case_id": "L-7401057b",
+      "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+      "score": 0.01069
+    },
+    {
+      "case_id": "L-f685340e",
+      "question": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+      "score": 0.01063
+    },
+    {
+      "case_id": "L-830ce83f",
+      "question": "Where did Rachel move to after her recent relocation?",
+      "score": 0.01037
+    },
+    {
+      "case_id": "L-8fb83627",
+      "question": "How many issues of National Geographic have I finished reading?",
+      "score": 0.00997
+    },
+    {
+      "case_id": "L-0f05491a",
+      "question": "How many stars do I need to reach the gold level on my Starbucks Rewards app?",
+      "score": 0.0091
+    },
+    {
+      "case_id": "L-18bc8abd",
+      "question": "What brand of BBQ sauce am I currently obsessed with?",
+      "score": 0.00885
+    },
+    {
+      "case_id": "L-9bbe84a2",
+      "question": "What was my previous goal for my Apex Legends level before I updated my goal?",
+      "score": 0.00883
+    },
+    {
+      "case_id": "L-01493427",
+      "question": "How many new postcards have I added to my collection since I started collecting again?",
+      "score": 0.00853
+    },
+    {
+      "case_id": "L-5831f84d",
+      "question": "How many Crash Course videos have I watched in the past few weeks?",
+      "score": 0.00768
+    },
+    {
+      "case_id": "L-5a4f22c0",
+      "question": "What company is Rachel, an old colleague from my previous company, currently working at?",
+      "score": 0.00753
+    },
+    {
+      "case_id": "L-71315a70",
+      "question": "How many hours have I spent on my abstract ocean sculpture?",
+      "score": 0.00731
+    },
+    {
+      "case_id": "L-5c40ec5b",
+      "question": "How many times have I met up with Alex from Germany?",
+      "score": 0.00689
+    },
+    {
+      "case_id": "L-69fee5aa",
+      "question": "How many pre-1920 American coins do I have in my collection?",
+      "score": 0.00635
+    },
+    {
+      "case_id": "L-45dc21b6",
+      "question": "How many of Emma's recipes have I tried out?",
+      "score": 0.00617
+    },
+    {
+      "case_id": "L-3ba21379",
+      "question": "What type of vehicle model am I currently working on?",
+      "score": 0.00556
+    },
+    {
+      "case_id": "L-affe2881",
+      "question": "How many different species of birds have I seen in my local park?",
+      "score": 0.00135
+    },
+    {
+      "case_id": "L-22d2cb42",
+      "question": "Where did I get my guitar serviced?",
+      "score": 0.00124
+    },
+    {
+      "case_id": "L-eace081b",
+      "question": "Where am I planning to stay for my birthday trip to Hawaii?",
+      "score": 0.00123
+    }
+  ]
+}

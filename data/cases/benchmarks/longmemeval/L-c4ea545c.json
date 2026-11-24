@@ -1,0 +1,73 @@
+{
+  "case_id": "L-c4ea545c",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-08-18T04:17:00Z",
+  "prompt": "Do I go to the gym more frequently than I did previously?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "d2d402f5-ef31-52f4-847f-3440f9a78f63",
+      "subject": "bench:l-c4ea545c",
+      "kind": "judgment",
+      "text": "About: I go to the gym more frequently than I did previously?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-06-01T00:14:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6cacf349-3b04-59df-81f6-389767d462df",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-01T00:14:00Z",
+      "verbatim": "I think that's a good start. But I don't actually work out on Mondays, Wednesdays, and Fridays. I go to the gym on Tuesdays, Thursdays, and Saturdays.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1f94fc4111f9fc9b88e05e13608ee18154293079c0d05d9089573321b4fd4d30#6cacf349-3b04-59df-81f6-389767d462df",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1f94fc4111f9fc9b88e05e13608ee18154293079c0d05d9089573321b4fd4d30#6cacf349-3b04-59df-81f6-389767d462df",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "880e25f4-b92d-5040-8e2b-3c691fbb72d5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-15T10:57:00Z",
+      "verbatim": "I'm trying to plan out my week ahead. Can you suggest some healthy dinner recipes I can meal prep on Sunday? By the way, I'm thinking of rewarding myself with a post-workout smoothie on Saturday, since I've been consistent with my gym routine - four times a week, actually.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4596d75b24cf57fdd5c4ecf464d578cab5292f0274d4adb3cf3398a2c7b2adb8#880e25f4-b92d-5040-8e2b-3c691fbb72d5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4596d75b24cf57fdd5c4ecf464d578cab5292f0274d4adb3cf3398a2c7b2adb8#880e25f4-b92d-5040-8e2b-3c691fbb72d5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6cacf349-3b04-59df-81f6-389767d462df",
+      "question_id": "d2d402f5-ef31-52f4-847f-3440f9a78f63",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "880e25f4-b92d-5040-8e2b-3c691fbb72d5",
+      "question_id": "d2d402f5-ef31-52f4-847f-3440f9a78f63",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

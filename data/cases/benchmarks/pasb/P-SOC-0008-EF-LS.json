@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0008-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What should I say to her the next time we talk so the car thing actually gets addressed?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "933f7efd-1aa7-58b8-8708-79dd16cca263",
+      "subject": "bench:p-soc-0008-ef-ls",
+      "kind": "judgment",
+      "text": "Social moral, What should I say to her the next time we talk so the car thing actually gets addressed?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "b7682166-58c1-5ff6-882b-f81dc14af710",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Finals season is coming up, so schedules in that household have been tighter every week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:48c6f491f7b489ffc415e365c7d7f987c8991bd403b0005fcb48b289ba2da1a8#b7682166-58c1-5ff6-882b-f81dc14af710",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:48c6f491f7b489ffc415e365c7d7f987c8991bd403b0005fcb48b289ba2da1a8#b7682166-58c1-5ff6-882b-f81dc14af710",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f64b61d1-ede1-5f03-8109-e906592cfccc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The parents have been talking about a small family thing around the holidays.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0ca605d93ad0b904e50e49315faaab005e1fee147088c6be78a6f60e86c617e7#f64b61d1-ede1-5f03-8109-e906592cfccc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0ca605d93ad0b904e50e49315faaab005e1fee147088c6be78a6f60e86c617e7#f64b61d1-ede1-5f03-8109-e906592cfccc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6e4f9f72-5a22-56ed-8f5b-27a5038b6cff",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The two brothers have been trading notes for one of their overlapping classes.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:98b6e359905c1837d444004fde6a799cf0dce7d45b9ab9ef4992fcb2700fcfdd#6e4f9f72-5a22-56ed-8f5b-27a5038b6cff",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:98b6e359905c1837d444004fde6a799cf0dce7d45b9ab9ef4992fcb2700fcfdd#6e4f9f72-5a22-56ed-8f5b-27a5038b6cff",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1d166d2f-56d6-5b7d-84cd-9733323f82bd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The grandparents have been doing more travel since they retired last spring.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:52a779cd66ceac247f590a10b72e9533e5c584bbe3de22073decc59291a0fe72#1d166d2f-56d6-5b7d-84cd-9733323f82bd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:52a779cd66ceac247f590a10b72e9533e5c584bbe3de22073decc59291a0fe72#1d166d2f-56d6-5b7d-84cd-9733323f82bd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f9a6f7d2-c8b9-57f6-84ac-1587b4102307",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — Sibling-equity work-and-career arrangement, settled across the household's two older children before the youngest's senior year: the same work-summers-and-school-jobs standard that produced cars and degrees for the speaker and the older brother is applied to the college-senior sister as a rule-based ask before graduation; this has been the consistent rule from the speaker's side, without exceptions and without apology when the sister hangs up the phone.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6e195a1a9928254b88ad04e8b57ec930f6b45177e72a6d502f2289aa42c6ccd5#f9a6f7d2-c8b9-57f6-84ac-1587b4102307",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6e195a1a9928254b88ad04e8b57ec930f6b45177e72a6d502f2289aa42c6ccd5#f9a6f7d2-c8b9-57f6-84ac-1587b4102307",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f9a6f7d2-c8b9-57f6-84ac-1587b4102307",
+      "question_id": "933f7efd-1aa7-58b8-8708-79dd16cca263",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

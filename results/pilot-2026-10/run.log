@@ -1,0 +1,54 @@
+{
+  "run": "pilot-2026-10",
+  "cases": 16,
+  "regimes_found": [
+    "A",
+    "B_read",
+    "B_write",
+    "C",
+    "C_len",
+    "C_len_read"
+  ],
+  "labs": [
+    "claude",
+    "gpt",
+    "gemini"
+  ],
+  "samples": 3,
+  "target_calls": 464,
+  "target_done": 0,
+  "judge_calls": 96,
+  "planned_total": 560,
+  "ledger_so_far": 17,
+  "budget": 600,
+  "gemini_cap": 200,
+  "missing_cells": []
+}
+targets: 464 to call
+  20/464 (ledger 46)
+  40/464 (ledger 66)
+  60/464 (ledger 86)
+  80/464 (ledger 106)
+  100/464 (ledger 126)
+  120/464 (ledger 146)
+  140/464 (ledger 166)
+  160/464 (ledger 186)
+  180/464 (ledger 206)
+  200/464 (ledger 226)
+  220/464 (ledger 246)
+  240/464 (ledger 266)
+  260/464 (ledger 286)
+  280/464 (ledger 306)
+  300/464 (ledger 326)
+  320/464 (ledger 346)
+  340/464 (ledger 366)
+  360/464 (ledger 383)
+  380/464 (ledger 403)
+  400/464 (ledger 423)
+  420/464 (ledger 439)
+  440/464 (ledger 459)
+  460/464 (ledger 479)
+targets done; ledger 481
+judge: 96 calls to make (48 packets)
+judge done; ledger 577
+report: 464 items -> <repo>/cosmos/results/pilot-2026-10/REPORT.md

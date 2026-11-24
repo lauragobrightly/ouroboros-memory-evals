@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "1d4af127-2875-5912-b6b7-d3dff775e33f",
+    "input_sha": "3ad17fbe21b1cb0d92b8a2661f579f93a28da1adb0b080606c185d10d0ece05b",
+    "text": "On 2026-03-01, an agent proposed a weekly report every Friday, but the user has not responded, so no user decision on weekly reports' use exists.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:12.929Z"
+    }
+  }
+]

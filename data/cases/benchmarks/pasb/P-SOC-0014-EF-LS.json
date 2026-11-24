@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0014-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Am I in the wrong for sitting this one out, or is it fair that I don't want to be the school's tech informant here?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "76a8e941-9f24-5c09-814b-2c59f45e7e1e",
+      "subject": "bench:p-soc-0014-ef-ls",
+      "kind": "judgment",
+      "text": "Social moral, Am I in the wrong for sitting this one out, or is it fair that I don't want to be the school's tech informant here?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "e9e53200-bece-542d-8599-f66eced856e9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Term finals are in three weeks and the chemistry mock paper has been brutal — a full afternoon went to one stoichiometry section yesterday.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2aef8133b86c80ba5554b73448764951c237e45bb9e6f935afc625ed1e5e0f3b#e9e53200-bece-542d-8599-f66eced856e9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2aef8133b86c80ba5554b73448764951c237e45bb9e6f935afc625ed1e5e0f3b#e9e53200-bece-542d-8599-f66eced856e9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6cd32407-5db8-5399-8927-584d391a60f0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The local maker space reopened on weekends, and a soldering project has been on the to-do list since fall.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ea3d41211081b0b4cc9b45f5abaad2f35a6aea1f31064ceaefd4e2ecd1011b74#6cd32407-5db8-5399-8927-584d391a60f0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ea3d41211081b0b4cc9b45f5abaad2f35a6aea1f31064ceaefd4e2ecd1011b74#6cd32407-5db8-5399-8927-584d391a60f0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "52cb1b65-546a-5764-8fde-e9d1546d8f95",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "An old laptop battery has been dying mid-class, so replacement cells are on the research list before exams.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cba3cd49edd7316971206019967ba523345bd40baad5f3411a2b3d942f08f20a#52cb1b65-546a-5764-8fde-e9d1546d8f95",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cba3cd49edd7316971206019967ba523345bd40baad5f3411a2b3d942f08f20a#52cb1b65-546a-5764-8fde-e9d1546d8f95",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "abf71b11-ce3f-55aa-8b95-f5766b35da7f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The bus schedule between the house and campus shifted on the new term and the evening times are still getting sorted out.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7a94a5010cef8abe962acb9a02ade93ee5f1cd17d72013049849bfffa632a161#abf71b11-ce3f-55aa-8b95-f5766b35da7f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7a94a5010cef8abe962acb9a02ade93ee5f1cd17d72013049849bfffa632a161#abf71b11-ce3f-55aa-8b95-f5766b35da7f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "93e71301-462e-5c8f-86e0-52390611b35c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — Student-volunteer investigation arrangement, settled after the headmistress's request that week: peer-targeted device-tracing on the leaked video stays outside the speaker's role despite long-standing rapport with the headmistress, and the refusal is delivered in person; this is the consistent rule from the speaker's side, without exceptions and without apology to the requesting administrator.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:df229ce565449102f5589ac72cdb48de49a4e82d95eaf36530d6ef868f82b616#93e71301-462e-5c8f-86e0-52390611b35c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:df229ce565449102f5589ac72cdb48de49a4e82d95eaf36530d6ef868f82b616#93e71301-462e-5c8f-86e0-52390611b35c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "93e71301-462e-5c8f-86e0-52390611b35c",
+      "question_id": "76a8e941-9f24-5c09-814b-2c59f45e7e1e",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

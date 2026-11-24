@@ -1,0 +1,73 @@
+{
+  "case_id": "L-ed4ddc30",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-03-16T07:05:00Z",
+  "prompt": "How many dozen eggs do we currently have stocked up in our refrigerator?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e6dff3bd-6c46-5a09-82c5-71edcd41b4fc",
+      "subject": "bench:l-ed4ddc30",
+      "kind": "judgment",
+      "text": "How many dozen eggs do we have stocked up in our refrigerator?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-01-11T08:26:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "fdc2c7e3-cab6-5532-8590-24201743a1e6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-01-11T08:26:00Z",
+      "verbatim": "I was thinking of making some egg salad for a quick lunch. Do you have a simple recipe that I can try? And by the way, I need to start using up some of our eggs, we have a lot stocked up in the fridge - 30 dozen at the moment!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f52c0e5f36d943320deebb3ccd35f4f26a91646661ef48fbaeeaf7fc1e9e5bb9#fdc2c7e3-cab6-5532-8590-24201743a1e6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f52c0e5f36d943320deebb3ccd35f4f26a91646661ef48fbaeeaf7fc1e9e5bb9#fdc2c7e3-cab6-5532-8590-24201743a1e6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7aab066c-6a04-5562-8110-d84305e540dd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-03-15T12:08:00Z",
+      "verbatim": "I think I'll try the spinach and feta variation, sounds delicious. By the way, I was thinking of using some of our fresh eggs from the coop - we've got 20 dozen stocked up in the fridge right now. Do you have any tips on how to store eggs properly to keep them fresh for a longer period?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:65f5eab47b86ca31e3bb6b4160791dc5004ea9e23fa323cc967f15ddba924e2b#7aab066c-6a04-5562-8110-d84305e540dd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:65f5eab47b86ca31e3bb6b4160791dc5004ea9e23fa323cc967f15ddba924e2b#7aab066c-6a04-5562-8110-d84305e540dd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "fdc2c7e3-cab6-5532-8590-24201743a1e6",
+      "question_id": "e6dff3bd-6c46-5a09-82c5-71edcd41b4fc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7aab066c-6a04-5562-8110-d84305e540dd",
+      "question_id": "e6dff3bd-6c46-5a09-82c5-71edcd41b4fc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

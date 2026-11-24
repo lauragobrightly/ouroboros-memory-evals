@@ -1,0 +1,64 @@
+{
+  "run": "robustness-2026-10",
+  "cases": {
+    "pilot": 8,
+    "pasb_full": 40,
+    "pasb_core": 20,
+    "lme15": 15
+  },
+  "coverage": {
+    "claude": 34,
+    "gpt": 34,
+    "beam": 63,
+    "gemini": 35,
+    "haiku": 34
+  },
+  "t1_new": {
+    "beam": 63,
+    "gemini": 35,
+    "claude": 34,
+    "gpt": 34,
+    "haiku": 3
+  },
+  "t2_by_lab": {
+    "beam": {
+      "S": 346,
+      "P": 224,
+      "reused": 48
+    },
+    "gemini": {
+      "S": 193,
+      "P": 72,
+      "reused": 25
+    },
+    "claude": {
+      "S": 187,
+      "P": 60,
+      "reused": 21
+    },
+    "gpt": {
+      "S": 187,
+      "P": 60,
+      "reused": 21
+    },
+    "haiku": {
+      "S": 121,
+      "P": 0,
+      "reused": 15
+    }
+  },
+  "judge_packets": 132,
+  "judge_calls": {
+    "opus": 132,
+    "gpt": 26
+  },
+  "subscription_targets": 686,
+  "subscription_total": 844,
+  "subscription_cap": 900,
+  "gemini_calls": 300,
+  "gemini_usd_per_call_from_smoke": 0.020808,
+  "gemini_usd_estimate": 6.24,
+  "gemini_run_stop": 7.5,
+  "gemini_prior_usd": 8.99,
+  "gemini_spent_this_run": 0.0208
+}

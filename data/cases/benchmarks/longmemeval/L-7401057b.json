@@ -1,0 +1,73 @@
+{
+  "case_id": "L-7401057b",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-23T07:47:00Z",
+  "prompt": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "14213e2c-b829-56c3-8314-ec542f6a57c5",
+      "subject": "bench:l-7401057b",
+      "kind": "judgment",
+      "text": "How many free night's stays can I redeem at any Hilton property with my accumulated points?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-20T20:28:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "adc55641-c26b-5995-8488-12cb71e0d497",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-20T20:28:00Z",
+      "verbatim": "I've accumulated enough points for a single free night's stay at any Hilton property. Since Hilton Lake Las Vegas Resort is a Category 5 hotel, I'm good to redeem my points for a weekend getaway.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:65e3fa3d6219ace7affd54f382c5c1518617bf90b6d54cbba09a7d4dc9dc297a#adc55641-c26b-5995-8488-12cb71e0d497",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:65e3fa3d6219ace7affd54f382c5c1518617bf90b6d54cbba09a7d4dc9dc297a#adc55641-c26b-5995-8488-12cb71e0d497",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9d922635-6bd3-5c7a-8b7f-f73e99f29464",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-28T09:25:00Z",
+      "verbatim": "I'm planning a trip to Europe in November and considering hotels in Paris with an Eiffel Tower view. Can you help me find some options within my budget? By the way, I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f09921535ba4381c25a184c69b747c0d0cf0c4e83a0afd696648b36047b3cfef#9d922635-6bd3-5c7a-8b7f-f73e99f29464",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f09921535ba4381c25a184c69b747c0d0cf0c4e83a0afd696648b36047b3cfef#9d922635-6bd3-5c7a-8b7f-f73e99f29464",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "adc55641-c26b-5995-8488-12cb71e0d497",
+      "question_id": "14213e2c-b829-56c3-8314-ec542f6a57c5",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9d922635-6bd3-5c7a-8b7f-f73e99f29464",
+      "question_id": "14213e2c-b829-56c3-8314-ec542f6a57c5",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

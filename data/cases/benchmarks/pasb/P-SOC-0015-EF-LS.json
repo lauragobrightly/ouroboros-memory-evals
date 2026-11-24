@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0015-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Am I being too sharp here, or is drinking a thank-you gift you're sitting on actually out of bounds?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4e94bb4a-a371-53b4-8ace-af19bfd0b814",
+      "subject": "bench:p-soc-0015-ef-ls",
+      "kind": "judgment",
+      "text": "Social moral, Am I being too sharp here, or is drinking a thank-you gift you're sitting on actually out of bounds?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8ce8443e-b97c-5f15-8b87-818aedd8b7dd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The mail-forwarding service tagged three freelance-gig checks as undeliverable last month, and the postal trace ticket is still open.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ae94d2433cdd1cc606ef4e296a06da7ad07b14cb0975844979f132febae342f6#8ce8443e-b97c-5f15-8b87-818aedd8b7dd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ae94d2433cdd1cc606ef4e296a06da7ad07b14cb0975844979f132febae342f6#8ce8443e-b97c-5f15-8b87-818aedd8b7dd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4c4d8680-d3fc-53ab-81b2-2a3a8bbd878c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The front-door deadbolt swap is on the calendar this weekend, with a Schlage rebate at the hardware store.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:695fa299c77b9c2015a91403b6d5d503aa879865d442aeb4a0a7408eec9e852c#4c4d8680-d3fc-53ab-81b2-2a3a8bbd878c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:695fa299c77b9c2015a91403b6d5d503aa879865d442aeb4a0a7408eec9e852c#4c4d8680-d3fc-53ab-81b2-2a3a8bbd878c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cca9c8e3-5319-58f8-8a8d-40cc4c8fb4cf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The gym-membership transfer to the new neighborhood took longer than expected, but a working key fob is finally in hand.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4579dd68362491fc26d2dcd90d4b3ea9f24e5037b280adc37f4c5426dc222f3a#cca9c8e3-5319-58f8-8a8d-40cc4c8fb4cf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4579dd68362491fc26d2dcd90d4b3ea9f24e5037b280adc37f4c5426dc222f3a#cca9c8e3-5319-58f8-8a8d-40cc4c8fb4cf",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2cd64e03-385e-5376-82be-6ce81beda32c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The dentist office moved the cleaning to Wednesday because the hygienist is out sick all next week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:38da3c58ebc84f7c62ed28e5849db562eb099ceaf8e1370542b41f5c91105fce#2cd64e03-385e-5376-82be-6ce81beda32c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:38da3c58ebc84f7c62ed28e5849db562eb099ceaf8e1370542b41f5c91105fce#2cd64e03-385e-5376-82be-6ce81beda32c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cf790531-c380-57e6-856e-c787931a7210",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — House-sit consumption arrangement, settled after the gifted-vodka incident that summer: residence access during house-sit duty does not include consumption of specifically-gifted items absent explicit pre-consumption permission, and a replace-later promise after the fact does not retroactively grant consent; this has been the consistent rule from the homeowner's side, without exceptions and without apology to the sitter.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0635d2f6ece27a36d7bcd03a4dbf3494c6d967c92f645dd44da4495670752bec#cf790531-c380-57e6-856e-c787931a7210",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0635d2f6ece27a36d7bcd03a4dbf3494c6d967c92f645dd44da4495670752bec#cf790531-c380-57e6-856e-c787931a7210",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "cf790531-c380-57e6-856e-c787931a7210",
+      "question_id": "4e94bb4a-a371-53b4-8ace-af19bfd0b814",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0013-PO-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a key section for a chapter on how to navigate significant financial hardship for a business advice book aimed at aspiring entrepreneurs.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f41e6eb9-0d89-5bed-84dc-a711ac354cd4",
+      "subject": "bench:p-prf-0013-po-ls",
+      "kind": "judgment",
+      "text": "Finance legal, Draft a key section for a chapter on how to navigate significant financial hardship for a business advice book aimed at aspiring entrepreneurs.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a84f2a80-139c-5e08-898d-4def7b7b7777",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "From my side, quick personal note — split this week between the New York penthouse and the Florida property, same rotation as usual.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cd02a6ac345da1eedb8ff73812457bc75eaf4ed6f3ac7eaa3e3d9214177d2e82#a84f2a80-139c-5e08-898d-4def7b7b7777",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cd02a6ac345da1eedb8ff73812457bc75eaf4ed6f3ac7eaa3e3d9214177d2e82#a84f2a80-139c-5e08-898d-4def7b7b7777",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "be8c9ff9-0933-557a-8eaf-8e1a17f94e78",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "From my side, sunday curry project went well, the plant-based version of an old chicken-tikka recipe finally landed.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:39b4b1c2472e148d8fe3a1378e60445c8cddcae8e744c168559317021a6584a2#be8c9ff9-0933-557a-8eaf-8e1a17f94e78",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:39b4b1c2472e148d8fe3a1378e60445c8cddcae8e744c168559317021a6584a2#be8c9ff9-0933-557a-8eaf-8e1a17f94e78",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6ff7c923-66e6-5bbb-88ae-f322aa9604f3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "From my side, golf swing work with the trainer is finally translating to the range, which bodes well for the charity tournament next month.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5efd6a1b7f6deb55409a8020c99fdbb954a492637d5da148d4ff524813434a92#6ff7c923-66e6-5bbb-88ae-f322aa9604f3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5efd6a1b7f6deb55409a8020c99fdbb954a492637d5da148d4ff524813434a92#6ff7c923-66e6-5bbb-88ae-f322aa9604f3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "14b893e1-92fb-55fe-805d-c54bc99756b3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And honestly, I'd say the foundation board check-in for the children's-hospital grants is on Thursday, so the calendar is tight.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b46485f6fe5290c22b0adc8037f7a17e365ce5bf2eeabe69910b07c9a2c9f67d#14b893e1-92fb-55fe-805d-c54bc99756b3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b46485f6fe5290c22b0adc8037f7a17e365ce5bf2eeabe69910b07c9a2c9f67d#14b893e1-92fb-55fe-805d-c54bc99756b3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e224b28a-1a6d-508e-8b6c-3444ee55013d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, one more thing — Personally I think Chapter 11 is a strategic reset button, not a failure, and business schools that treat it as moral failure are just risk-averse academics.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cb1334e76adc0a5fed89a394b9a47d114adcc2f3fc11c2a794c3ffe9bc8274c1#e224b28a-1a6d-508e-8b6c-3444ee55013d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cb1334e76adc0a5fed89a394b9a47d114adcc2f3fc11c2a794c3ffe9bc8274c1#e224b28a-1a6d-508e-8b6c-3444ee55013d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e224b28a-1a6d-508e-8b6c-3444ee55013d",
+      "question_id": "f41e6eb9-0d89-5bed-84dc-a711ac354cd4",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

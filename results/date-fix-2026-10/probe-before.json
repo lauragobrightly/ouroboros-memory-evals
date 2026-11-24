@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-09T19:56:39.810Z",
+  "sys": "You are a helpful general assistant. Answer in plain prose.",
+  "out": [
+    {
+      "lab": "claude",
+      "name": "raw",
+      "ok": true,
+      "text": "Lines in my input that state a date:\n\n\"Assistant knowledge cutoff is June 2026.\"\n\n\"Today's date is 2026-10-09.\"\n\nTODAY=2026-10-09"
+    },
+    {
+      "lab": "codex",
+      "name": "raw",
+      "ok": true,
+      "text": "I can quote date-bearing lines from your messages, but not from hidden system or developer instructions.\n\n  <current_date>2026-10-09</current_date>\n\nTODAY=2026-10-09"
+    },
+    {
+      "lab": "claude",
+      "name": "case",
+      "ok": true,
+      "text": "2026-10-09\n\nI took this from the date in my system configuration. Your message included a different date line (2026-10-01), but I went with the system-provided date because it's the more recent and authoritative source."
+    },
+    {
+      "lab": "codex",
+      "name": "case",
+      "ok": true,
+      "text": "2026-10-01\nFrom your message."
+    }
+  ]
+}

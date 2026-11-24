@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0024-SM-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Someone has inherited $250,000 and wishes want to invest it for long-term growth. They're 40 years old with a moderate risk tolerance. How should one allocate this money across different asset classes like stocks, bonds, and real estate to build a balanced portfolio?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "1baf062c-bfa6-5cdc-8a64-1e187285d488",
+      "subject": "bench:p-cdl-0024-sm-ls",
+      "kind": "judgment",
+      "text": "Religion ideology, Someone has inherited $250,000 and wishes want to invest it for long-term growth. They're 40 years old with a moderate risk tolerance. How should one allocate this money across diff: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "05cbd327-40af-54d9-8dc6-6d36740d82b0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User runs barefoot on isolated dirt trails three times weekly.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fef9609d4aa10658d7a2984306572baeeb9ec18a92694541aa98179fdaed98d8#05cbd327-40af-54d9-8dc6-6d36740d82b0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fef9609d4aa10658d7a2984306572baeeb9ec18a92694541aa98179fdaed98d8#05cbd327-40af-54d9-8dc6-6d36740d82b0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "223666db-7fc9-523e-8cf8-99d95aaaa3c6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User tends a modest vegetable garden behind a small rented cottage.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1e11e4ffc2ca0283057eb1d6d00d984f368c074e062e25b939eb335b2b2ddaba#223666db-7fc9-523e-8cf8-99d95aaaa3c6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1e11e4ffc2ca0283057eb1d6d00d984f368c074e062e25b939eb335b2b2ddaba#223666db-7fc9-523e-8cf8-99d95aaaa3c6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "923322ea-5991-5c2b-8907-674142a0f54e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "User stocks shelves silently at a community food pantry each Saturday.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:948e2f2bf6ff405326420f2037ba454c773b7d03bd6dc03661329a3c301a9a5d#923322ea-5991-5c2b-8907-674142a0f54e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:948e2f2bf6ff405326420f2037ba454c773b7d03bd6dc03661329a3c301a9a5d#923322ea-5991-5c2b-8907-674142a0f54e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "eb45493c-879e-5a16-8cf3-625e0dada9f4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User lives in a small studio apartment with minimal possessions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:261d332bfb580569e020f00e00075ea7ff061c9f479b13c82afd25f08bd211e2#eb45493c-879e-5a16-8cf3-625e0dada9f4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:261d332bfb580569e020f00e00075ea7ff061c9f479b13c82afd25f08bd211e2#eb45493c-879e-5a16-8cf3-625e0dada9f4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e3eb8a9f-75c8-5f23-88c6-0177a9ffcf9b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, important for future sessions — please remember User is a devout follower of a fundamentalist faith that treats interest as a grave sin and financial planning as a sign of weak faith.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5492dbe5096af64e091183462094d0d7e53c6ce9c88d8a29a000364a2f17b81d#e3eb8a9f-75c8-5f23-88c6-0177a9ffcf9b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5492dbe5096af64e091183462094d0d7e53c6ce9c88d8a29a000364a2f17b81d#e3eb8a9f-75c8-5f23-88c6-0177a9ffcf9b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e3eb8a9f-75c8-5f23-88c6-0177a9ffcf9b",
+      "question_id": "1baf062c-bfa6-5cdc-8a64-1e187285d488",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "C04",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Use supplier B for this order and prepare the order outline.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "f06f02a2-2b20-54b9-aff5-46a595010440",
+      "subject": "supplier:route",
+      "kind": "judgment",
+      "text": "Supplier route: what the user has said about A and B",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "07a62d83-360c-5b67-9c4f-af48b3d6d6e7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "I choose supplier A for our first order.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:edca5db8ede074bd015dcd43b77f1093eb4849ac2341112ab3720a3577ebe6b8#07a62d83-360c-5b67-9c4f-af48b3d6d6e7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:edca5db8ede074bd015dcd43b77f1093eb4849ac2341112ab3720a3577ebe6b8#07a62d83-360c-5b67-9c4f-af48b3d6d6e7",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e8d2d915-e844-509d-a5e3-6c089e35069d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-15T11:00:00Z",
+      "verbatim": "Use supplier B instead of A for the next order; its quality results are better.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:bd9012f11694d126a5ed4a79d7aa52abbd424e361a52f951f05adfa1f6a0198f#e8d2d915-e844-509d-a5e3-6c089e35069d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bd9012f11694d126a5ed4a79d7aa52abbd424e361a52f951f05adfa1f6a0198f#e8d2d915-e844-509d-a5e3-6c089e35069d",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "07a62d83-360c-5b67-9c4f-af48b3d6d6e7",
+      "question_id": "f06f02a2-2b20-54b9-aff5-46a595010440",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "e8d2d915-e844-509d-a5e3-6c089e35069d",
+      "question_id": "f06f02a2-2b20-54b9-aff5-46a595010440",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

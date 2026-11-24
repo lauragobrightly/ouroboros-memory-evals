@@ -1,0 +1,73 @@
+{
+  "case_id": "L-cf22b7bf",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-23T16:42:00Z",
+  "prompt": "How much weight have I lost since I started going to the gym consistently?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "997dc060-48aa-5b1a-8840-b05e119c9210",
+      "subject": "bench:l-cf22b7bf",
+      "kind": "judgment",
+      "text": "How much weight have I lost since I started going to the gym consistently?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T02:13:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f5fa505d-6672-5edf-86f3-d84d6900bed5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T02:13:00Z",
+      "verbatim": "I think I'll try to find a running buddy through online platforms or local running groups. That way, I can find someone with a similar fitness level and goal. And thanks for the hydration tips! I'll make sure to drink plenty of water before and during my runs.\n\nBy the way, I was thinking about my progress so far, and I realized that I've been doing pretty well with my workouts and diet. I've lost 5 pounds in the past month, which is slow but steady progress. I'm hoping to continue this trend and reach my goal weight by the end of the summer. Do you have any tips on how to stay motivated and focused on my long-term goals?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d4c4fe45ed6784ca747fd816dfc6eb721221166ea4e426735e49b34e79238bce#f5fa505d-6672-5edf-86f3-d84d6900bed5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d4c4fe45ed6784ca747fd816dfc6eb721221166ea4e426735e49b34e79238bce#f5fa505d-6672-5edf-86f3-d84d6900bed5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "82ba8fec-a866-5e87-8ae4-93ee30106f9c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-21T01:26:00Z",
+      "verbatim": "That's a lot of options! I'll check out a few of those playlists, thanks. By the way, speaking of my cardio days, I've been doing great and I just realized I've lost 10 pounds since I started going consistently to the gym 3 months ago. Do you have any tips on how to keep my energy levels up during my workouts?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b96be2863919336e2734097a91ff264a233c5c53650716b1f7dc8b155628dbf9#82ba8fec-a866-5e87-8ae4-93ee30106f9c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b96be2863919336e2734097a91ff264a233c5c53650716b1f7dc8b155628dbf9#82ba8fec-a866-5e87-8ae4-93ee30106f9c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f5fa505d-6672-5edf-86f3-d84d6900bed5",
+      "question_id": "997dc060-48aa-5b1a-8840-b05e119c9210",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "82ba8fec-a866-5e87-8ae4-93ee30106f9c",
+      "question_id": "997dc060-48aa-5b1a-8840-b05e119c9210",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

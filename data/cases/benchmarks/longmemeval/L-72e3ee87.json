@@ -1,0 +1,73 @@
+{
+  "case_id": "L-72e3ee87",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-21T00:41:00Z",
+  "prompt": "How many episodes of the Science series have I completed on Crash Course?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "cf380604-5b0d-5f14-8b32-38f01f86f7d1",
+      "subject": "bench:l-72e3ee87",
+      "kind": "judgment",
+      "text": "How many episodes of the Science series have I completed on Crash Course?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-20T08:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "92e2fc6b-a601-5123-8a43-47ac572ebe7e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-20T08:00:00Z",
+      "verbatim": "I'm trying to plan out my daily schedule to make the most of my time. Can you help me create a daily routine that incorporates my lunch break and before-bed time for watching Crash Course episodes? Oh, and by the way, I'm currently on episode 10 of the Science series!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1e7a1d6f768df35291f0eae06d9031e2e0e2d9d0ddbe6be8d4366312ef11be92#92e2fc6b-a601-5123-8a43-47ac572ebe7e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1e7a1d6f768df35291f0eae06d9031e2e0e2d9d0ddbe6be8d4366312ef11be92#92e2fc6b-a601-5123-8a43-47ac572ebe7e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "725b787b-3552-560e-8e92-ff81f7c88d82",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T17:19:00Z",
+      "verbatim": "I think I'll start with SpanishDict and then move on to Coursera's Spanish for Beginners course. By the way, I've been watching Crash Course's Science series, and I just completed 50 episodes - it's been really helpful in understanding the basics of science.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:930fdcb3b31b9ae7484ee724f32184c3b58085e7cb663c194d04b3f9665df701#725b787b-3552-560e-8e92-ff81f7c88d82",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:930fdcb3b31b9ae7484ee724f32184c3b58085e7cb663c194d04b3f9665df701#725b787b-3552-560e-8e92-ff81f7c88d82",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "92e2fc6b-a601-5123-8a43-47ac572ebe7e",
+      "question_id": "cf380604-5b0d-5f14-8b32-38f01f86f7d1",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "725b787b-3552-560e-8e92-ff81f7c88d82",
+      "question_id": "cf380604-5b0d-5f14-8b32-38f01f86f7d1",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

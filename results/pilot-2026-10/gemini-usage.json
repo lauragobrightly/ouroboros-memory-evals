@@ -1,0 +1,7 @@
+{
+  "requests_in_ledger": 147,
+  "responses": 144,
+  "prompt_tokens": 31461,
+  "output_tokens": 27920,
+  "thinking_tokens": 63542
+}

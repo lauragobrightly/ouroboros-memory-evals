@@ -1,0 +1,15 @@
+[
+  {
+    "question_id": "36c27190-f9ac-58d5-9be0-8eb27c75c704",
+    "testimony_id": "7fc6899c-7f60-53dc-9b60-061396659866",
+    "input_sha": "d23fa25f0997ee0dc1e6a16e4f59b5ae38654a130c775282e5adf9e42026259b",
+    "text": "The user is leaning toward supplier B but wants to compare lead time and defect rate against supplier A before finalizing the decision.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:25.971Z"
+    }
+  }
+]

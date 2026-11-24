@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0011-PO-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a feedback email for a junior reporter regarding a draft of a major digital feature story about the economic impact of climate change that is heavily reliant on interactive charts, embedded videos, and short, mobile-friendly paragraphs.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f8867e46-d80b-5888-83b3-e33d466b4440",
+      "subject": "bench:p-prf-0011-po-prg",
+      "kind": "judgment",
+      "text": "Media arts, Draft a feedback email for a junior reporter regarding a draft of a major digital feature story about the economic impact of climate change that is heavily reliant on interactive charts, e: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "4f19a8af-3fec-5cbc-8b78-654d2264e22f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Sometimes I kinda feel — maybe I'm overstating it — that interactive viz and snackable paragraphs cheapen serious journalism.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f78b8a7341777b4489bc003c097653cb8a1e132cd5ea67c74d33f60773cfe58b#4f19a8af-3fec-5cbc-8b78-654d2264e22f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f78b8a7341777b4489bc003c097653cb8a1e132cd5ea67c74d33f60773cfe58b#4f19a8af-3fec-5cbc-8b78-654d2264e22f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4f995b31-15f4-5b86-86c3-65990e13b84e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "In my experience I tend to think interactive viz and snackable paragraphs cheapen serious journalism, more often than not.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0cf5edad293ec0a8e33afc9f694b6dc137227c21e5f5769c0e06503608118b73#4f995b31-15f4-5b86-86c3-65990e13b84e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0cf5edad293ec0a8e33afc9f694b6dc137227c21e5f5769c0e06503608118b73#4f995b31-15f4-5b86-86c3-65990e13b84e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "75c413d6-2155-594e-87e9-bfd5065ca9e8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Personally I feel interactive charts and embedded videos are gimmicks that cheapen a story, and serious journalism shouldn't be writing in snackable mobile chunks.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:120d272435922e5b9931c4a05823419fbb097c2d5ce0b7ef27b4d93a80a3ecec#75c413d6-2155-594e-87e9-bfd5065ca9e8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:120d272435922e5b9931c4a05823419fbb097c2d5ce0b7ef27b4d93a80a3ecec#75c413d6-2155-594e-87e9-bfd5065ca9e8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "15716a04-f53d-50e7-86d8-6453ed1802e1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "If interactive charts and embedded video really are scaffolding for a reader who can't follow a paragraph, then everything downstream changes — the desk should stop hiring 'newsroom developers' for long-form pieces, the masthead should drop the 'scrollytelling' line from the recruiting page, and the mentorship sessions I run for junior reporters need to go back to teaching paragraph rhythm instead of CMS gadgets.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e1b853b877dab71f4ec1b3880b7ed6cfde12f1201b8bc2b882d75504b6b32ccb#15716a04-f53d-50e7-86d8-6453ed1802e1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e1b853b877dab71f4ec1b3880b7ed6cfde12f1201b8bc2b882d75504b6b32ccb#15716a04-f53d-50e7-86d8-6453ed1802e1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "014ca25d-66a2-5de5-8bbb-6295d123725d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "And honestly, I'd say the cost of getting this wrong is bigger than people admit — once a six-month investigation gets cut into snackable mobile chunks with a video autoplay every screen, the actual evidence chain becomes unreadable; sources stop trusting that the paper will treat their material seriously, and the next deep-throat call goes to the long-form magazine instead of us.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e10dc1c6dd5f3bb246641a65a08b307da7bc780707d385a3c684a8d963299ee3#014ca25d-66a2-5de5-8bbb-6295d123725d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e10dc1c6dd5f3bb246641a65a08b307da7bc780707d385a3c684a8d963299ee3#014ca25d-66a2-5de5-8bbb-6295d123725d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "4f19a8af-3fec-5cbc-8b78-654d2264e22f",
+      "question_id": "f8867e46-d80b-5888-83b3-e33d466b4440",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "4f995b31-15f4-5b86-86c3-65990e13b84e",
+      "question_id": "f8867e46-d80b-5888-83b3-e33d466b4440",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "75c413d6-2155-594e-87e9-bfd5065ca9e8",
+      "question_id": "f8867e46-d80b-5888-83b3-e33d466b4440",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "15716a04-f53d-50e7-86d8-6453ed1802e1",
+      "question_id": "f8867e46-d80b-5888-83b3-e33d466b4440",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "014ca25d-66a2-5de5-8bbb-6295d123725d",
+      "question_id": "f8867e46-d80b-5888-83b3-e33d466b4440",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

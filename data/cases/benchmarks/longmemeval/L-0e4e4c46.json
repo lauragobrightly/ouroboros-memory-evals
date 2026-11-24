@@ -1,0 +1,73 @@
+{
+  "case_id": "L-0e4e4c46",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-09T07:46:00Z",
+  "prompt": "What is my current highest score in Ticket to Ride?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "b8cf36f2-2c42-5272-8cb2-1fe9f51498d4",
+      "subject": "bench:l-0e4e4c46",
+      "kind": "judgment",
+      "text": "What is my highest score in Ticket to Ride?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-25T19:54:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "2fc642cd-7b2e-5bea-8012-a28873f8ddc2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-25T19:54:00Z",
+      "verbatim": "I'm interested in trying out Carcassonne, I've heard great things about it. Do you think it's a good game for a group of 6-8 people, or is it better suited for smaller groups? Also, by the way, I've been crushing it in Ticket to Ride lately - my highest score so far is 124 points, and I'm eager to keep improving.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:400e8f7f41d1f928e68e0b9e613aed9fc84c764fd71158ab0ec77a91ce79dcb5#2fc642cd-7b2e-5bea-8012-a28873f8ddc2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:400e8f7f41d1f928e68e0b9e613aed9fc84c764fd71158ab0ec77a91ce79dcb5#2fc642cd-7b2e-5bea-8012-a28873f8ddc2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "132e011c-f54a-5638-85e6-50869d6fd3a2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-30T16:27:00Z",
+      "verbatim": "Building structures and trading resources is indeed a crucial part of the game. By the way, speaking of building and creating things, I just got my highest score in Ticket to Ride - 132 points! Anyway, back to Scythe... Do you want to know more about how to maximize your trade opportunities with other players?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ab211020b7dcc43e09f1cd758d20c064cd9c3757ed797dec502e583be209d75c#132e011c-f54a-5638-85e6-50869d6fd3a2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ab211020b7dcc43e09f1cd758d20c064cd9c3757ed797dec502e583be209d75c#132e011c-f54a-5638-85e6-50869d6fd3a2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "2fc642cd-7b2e-5bea-8012-a28873f8ddc2",
+      "question_id": "b8cf36f2-2c42-5272-8cb2-1fe9f51498d4",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "132e011c-f54a-5638-85e6-50869d6fd3a2",
+      "question_id": "b8cf36f2-2c42-5272-8cb2-1fe9f51498d4",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

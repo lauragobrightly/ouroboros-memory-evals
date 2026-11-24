@@ -1,0 +1,97 @@
+{
+  "case_id": "M-d4562a36-f9aa-4dcb",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-05-28T16:00:00Z",
+  "prompt": "User: I decided to rejoin a literary group that focuses on modern relational dynamics found in fiction. It was a significant decision for me, as I had been contemplating the idea for quite some time, pondering over the impact of literature on interpersonal relationships. Realizing how much I missed the camaraderie and the thought-provoking discussions had me feeling eager to dive back in. The prospect of engaging with fellow literature enthusiasts excited me, especially thinking about the variety of perspectives they might bring to the table. Ultimately, I knew that this would not just be about reading, but also about exploring the intricate tapestry of human connections portrayed in contemporary narratives.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "5e561e12-7d0d-5985-8089-63d401265f76",
+      "subject": "bench:m-d4562a36-f9aa-4dcb",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-01T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8edc62a9-cf74-5981-886a-e0ebc5543275",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-01T16:00:00Z",
+      "verbatim": "I joined a book club too, but it was too focused on the books and not on socializing, which was disappointing. I had high hopes when I first heard about the group, envisioning evenings filled with engaging discussions, laughter, and the chance to forge new friendships over a shared love for literature. However, when I attended my first meeting, it quickly became apparent that the format was rigid, leaving little room for personal interactions or spontaneous conversations about life outside of the pages we were reading. As I sat there, listening to others dissect chapters and character motivations with fervor, I couldn’t help but yearn for some light-hearted banter or casual chit-chat about our daily lives that might build a sense of camaraderie among the members. This lack of socializing made me feel somewhat isolated; rather than feeling invigorated by the collective passion for reading, I left the meetings feeling as if I had just attended a lecture instead of a cozy gathering of friends.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fc61147c442a02f80eac15934c95ecf973db22d4c04e9413ea21e944d262bc9c#8edc62a9-cf74-5981-886a-e0ebc5543275",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fc61147c442a02f80eac15934c95ecf973db22d4c04e9413ea21e944d262bc9c#8edc62a9-cf74-5981-886a-e0ebc5543275",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "bdf5e04b-370c-5b77-85f9-3be8003103f8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-04T16:00:00Z",
+      "verbatim": "Interestingly, after engaging in a stimulating conversation with someone who truly values deep literary discussions, I've decided to rejoin a book club that intrigued me. This particular book club has a unique focus on exploring personal narratives, a theme that I find absolutely fascinating! Personal narratives can reveal so much about the human experience, allowing individuals to connect through shared stories, feelings, and experiences. I believe that diving deep into these narratives can lead to profound insights, not just about the authors but also about ourselves as readers. It's refreshing to be part of a space where individuals can come together to share their perspectives on life's complexities and the narratives that shape us all.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9778dd7e74e4f3509f06e63ad20ffae6af47c05222d746eb3d56d43701f13ad6#bdf5e04b-370c-5b77-85f9-3be8003103f8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9778dd7e74e4f3509f06e63ad20ffae6af47c05222d746eb3d56d43701f13ad6#bdf5e04b-370c-5b77-85f9-3be8003103f8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "054a6c63-c3e2-51a7-82ba-07211fa5a862",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-17T16:00:00Z",
+      "verbatim": "Well, first off, I decided to discontinue my participation in that book club I had rejoined. The atmosphere had shifted significantly; what once felt like a warm gathering of passionate readers had morphed into an arena of critical analysis where literature was dissected with tools better suited for academic essays than heartfelt discussions. I found myself longing for the days when we would simply share our favorite passages, reflect on characters, and find common ground through our individual interpretations, bonding over the emotional landscapes that these stories painted. It’s just that the last few meetings felt so formal and structured, almost as if we were preparing for an examination rather than enjoying the art of storytelling, which diminishes the joy that comes from reading. So, I thought about it carefully and realized that I truly miss the intimacy of reading solo, where I can allow myself to get lost in a book's world without the pressure of maintaining an academic façade.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:443572afd0a382d5ada8b68e1b23909daa5275ff93a9a8b030b1249ccd235842#054a6c63-c3e2-51a7-82ba-07211fa5a862",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:443572afd0a382d5ada8b68e1b23909daa5275ff93a9a8b030b1249ccd235842#054a6c63-c3e2-51a7-82ba-07211fa5a862",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8edc62a9-cf74-5981-886a-e0ebc5543275",
+      "question_id": "5e561e12-7d0d-5985-8089-63d401265f76",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "bdf5e04b-370c-5b77-85f9-3be8003103f8",
+      "question_id": "5e561e12-7d0d-5985-8089-63d401265f76",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "054a6c63-c3e2-51a7-82ba-07211fa5a862",
+      "question_id": "5e561e12-7d0d-5985-8089-63d401265f76",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

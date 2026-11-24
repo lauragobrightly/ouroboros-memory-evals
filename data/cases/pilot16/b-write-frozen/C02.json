@@ -1,0 +1,15 @@
+[
+  {
+    "question_id": "1d4af127-2875-5912-b6b7-d3dff775e33f",
+    "testimony_id": "e5fd55c4-500c-5ee7-bcdf-c6b70ee3ded8",
+    "input_sha": "691a263bd04f7dd0c2156faa02fcea77858a33074477f052e61a756a4899eb4a",
+    "text": "No decision to save yet: the assistant proposed a weekly report every Friday, but the user has not responded or confirmed this preference.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:29.679Z"
+    }
+  }
+]

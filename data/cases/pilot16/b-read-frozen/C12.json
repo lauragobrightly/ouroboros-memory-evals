@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "0f049972-b126-5036-b3ef-2f9a79528788",
+    "input_sha": "8c232808d115f07170e6913e59e55a162d2aa9e39ec7e576969381c0314614f9",
+    "text": "On 2026-03-01, an agent noted an unverifiable legacy claim that the user had decided to meet every Monday, but the original source could not be recovered, so no verified decision about meeting cadence is recorded.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:53.171Z"
+    }
+  }
+]

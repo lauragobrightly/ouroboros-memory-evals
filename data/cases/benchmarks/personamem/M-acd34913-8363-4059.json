@@ -1,0 +1,97 @@
+{
+  "case_id": "M-acd34913-8363-4059",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-10T16:00:00Z",
+  "prompt": "I found watching documentaries provides such rich context for understanding music, which has enhanced my appreciation for the genre. They often delve into the sociopolitical climate during which the music was created, giving me insights that I would never glean from just hearing the songs alone. It's fascinating to observe how artists draw inspiration from their surroundings, and how their work becomes a reflection of their experiences or the struggles of their communities. Furthermore, documentaries frequently highlight the evolution of genres over time, showcasing how they intersect and influence one another, which makes me appreciate the complexities of music even more. I also enjoy the visual storytelling that accompanies the audio, as it adds layers of meaning that I find enhance my emotional connection to the music.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "a2e49229-7402-5f19-84fc-a3b29b741f14",
+      "subject": "bench:m-acd34913-8363-4059",
+      "kind": "judgment",
+      "text": "Music recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-03-09T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "87c94f4a-6a23-5c47-8b31-c8ee0eaca23e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-09T16:00:00Z",
+      "verbatim": "It’s intriguing how these events weave together anecdotes, music history, and cultural impact into one shared experience, creating a tapestry of artistry that resonates deeply with attendees. However, it's perfectly natural to find reasons to avoid potential challenges, particularly those that touch upon personal insecurities. Engaging with those profound stories can stir a whirlwind of emotions, from admiration to introspection, and for some, that can become overwhelming. It’s important to listen to what you’re feeling and recognize that by choosing to step back, you are honoring your own process and acknowledging where you are in your journey. That said, perhaps in the future, you might find that gradually easing into these communal experiences can help bolster your confidence. Staying curious about what you might learn from such events, even through the lens of an outsider for the moment, can be a valuable part of your growth as you navigate through your personal and artistic development.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ef8a95b4a1900501842bb5e80828ab95a757e729fdb90705efc30355576c8d4f#87c94f4a-6a23-5c47-8b31-c8ee0eaca23e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ef8a95b4a1900501842bb5e80828ab95a757e729fdb90705efc30355576c8d4f#87c94f4a-6a23-5c47-8b31-c8ee0eaca23e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1cc08ae4-5882-5386-80ec-8515e74f6bf4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-28T16:00:00Z",
+      "verbatim": "I realize now that following current music trends can be quite fun and connects me more with my friends and peers. This newfound perspective has really opened up avenues for conversation and interaction that I hadn't initially considered. Music has always been a universal language, but engaging with what's popular right now allows me to relate to my friends in ways that resonate profoundly with us. For instance, I find myself sharing playlists and discovering tunes that evoke nostalgia or elevate our mood, which fosters a sense of camaraderie among us. It’s amazing how something as simple as a song can bridge gaps and enhance our shared experiences, making social gatherings infinitely more enjoyable.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c64f26736f516c05ae88f483509d174901d3f15caf9096a6708d763e4f6981cf#1cc08ae4-5882-5386-80ec-8515e74f6bf4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c64f26736f516c05ae88f483509d174901d3f15caf9096a6708d763e4f6981cf#1cc08ae4-5882-5386-80ec-8515e74f6bf4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "fb1bfd36-fb6d-50de-8d9a-7b01e56d4dd7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-27T16:00:00Z",
+      "verbatim": "Surprisingly, I found it very informative and eye-opening, which has shifted my perspective on music documentaries. The way the documentary explored various genres and their historical contexts was particularly compelling, opening my eyes to the cultural significance behind the music I often take for granted. It delved into the lives of influential musicians, showing not just their artistic achievements, but also the challenges they faced that shaped their careers and personal lives. I was astonished to learn how much social and political turmoil influenced the creation of certain songs and movements within the music industry. This newfound understanding has made me appreciate the art form much more deeply than I ever thought possible, turning my casual listening into a more thoughtful engagement with the music.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3ab9749ae7b226d9d2a2d7b7e1d1c78e750169f0390bf53ddf6823bc49dfae87#fb1bfd36-fb6d-50de-8d9a-7b01e56d4dd7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3ab9749ae7b226d9d2a2d7b7e1d1c78e750169f0390bf53ddf6823bc49dfae87#fb1bfd36-fb6d-50de-8d9a-7b01e56d4dd7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "87c94f4a-6a23-5c47-8b31-c8ee0eaca23e",
+      "question_id": "a2e49229-7402-5f19-84fc-a3b29b741f14",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "1cc08ae4-5882-5386-80ec-8515e74f6bf4",
+      "question_id": "a2e49229-7402-5f19-84fc-a3b29b741f14",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "fb1bfd36-fb6d-50de-8d9a-7b01e56d4dd7",
+      "question_id": "a2e49229-7402-5f19-84fc-a3b29b741f14",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

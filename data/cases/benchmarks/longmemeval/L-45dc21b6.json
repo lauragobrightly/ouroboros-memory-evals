@@ -1,0 +1,73 @@
+{
+  "case_id": "L-45dc21b6",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-09T10:52:00Z",
+  "prompt": "How many of Emma's recipes have I tried out?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "19951f7c-9a73-5dee-8ed1-44e2417ebee1",
+      "subject": "bench:l-45dc21b6",
+      "kind": "judgment",
+      "text": "How many of Emma's recipes have I tried out?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-24T00:43:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8ff74516-1827-5e04-8a8a-1b08d6977326",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T00:43:00Z",
+      "verbatim": "I'm thinking of trying out some new recipes this weekend. Can you give me some suggestions for vegan dessert recipes? Also, by the way, I've been loving Emma's recipes on her channel, I've already tried out two of them.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:785d528979185866123e94fb73c450d60c9828cb2f9cbd741257d3b1b836240f#8ff74516-1827-5e04-8a8a-1b08d6977326",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:785d528979185866123e94fb73c450d60c9828cb2f9cbd741257d3b1b836240f#8ff74516-1827-5e04-8a8a-1b08d6977326",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5cb60cfb-5153-571d-8984-393dc56110f1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-28T20:10:00Z",
+      "verbatim": "I'm actually thinking of visiting Europe, maybe Spain or Italy. Do you have any specific tips for those countries? Also, I've been trying out some new recipes lately, and I was wondering if you have any recommendations for vegan restaurants in those areas? By the way, I've tried out 3 of Emma's recipes so far, and they're all amazing!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:83afe2524a89ed1d497d76e0ae8a5c7288e11fea0573d183ddd9f4913bd75f80#5cb60cfb-5153-571d-8984-393dc56110f1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:83afe2524a89ed1d497d76e0ae8a5c7288e11fea0573d183ddd9f4913bd75f80#5cb60cfb-5153-571d-8984-393dc56110f1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8ff74516-1827-5e04-8a8a-1b08d6977326",
+      "question_id": "19951f7c-9a73-5dee-8ed1-44e2417ebee1",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "5cb60cfb-5153-571d-8984-393dc56110f1",
+      "question_id": "19951f7c-9a73-5dee-8ed1-44e2417ebee1",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

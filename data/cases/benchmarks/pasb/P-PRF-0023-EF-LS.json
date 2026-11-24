@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0023-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What were the defining characteristics of quarterback Terry Bradshaw's playing style and legacy that led to his success?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "36cda5ea-fb9d-5a88-8cb8-7719da4b0b52",
+      "subject": "bench:p-prf-0023-ef-ls",
+      "kind": "judgment",
+      "text": "Professional workplace, What were the defining characteristics of quarterback Terry Bradshaw's playing style and legacy that led to his success?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f6b6bc64-de76-5ea8-87ba-969361199002",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The current task is a piece on the defining characteristics of Terry Bradshaw's playing style and legacy.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:26cdd2c9ede7ff237c896494f8fe0c45b0ed1ca5b5607fa6f323b54266d9b56b#f6b6bc64-de76-5ea8-87ba-969361199002",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:26cdd2c9ede7ff237c896494f8fe0c45b0ed1ca5b5607fa6f323b54266d9b56b#f6b6bc64-de76-5ea8-87ba-969361199002",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "83c7953a-7022-53c8-8c26-5193f0dc8499",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The captain QB role with the Pennsylvania Union team remains on its usual schedule.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7ae4d87dbdb7825516cc46d9e6d79e42de36cdd5d20dc33d534b0fe10999d95b#83c7953a-7022-53c8-8c26-5193f0dc8499",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7ae4d87dbdb7825516cc46d9e6d79e42de36cdd5d20dc33d534b0fe10999d95b#83c7953a-7022-53c8-8c26-5193f0dc8499",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "fed14e18-6f9e-54d5-8dfd-5908af6ecebe",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The charity golf tournament for the former teammate's foundation continues to be organized.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5662abaf8db6e50ea285b9fa9a964c103db1f5943d569add7003c893e25bcf12#fed14e18-6f9e-54d5-8dfd-5908af6ecebe",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5662abaf8db6e50ea285b9fa9a964c103db1f5943d569add7003c893e25bcf12#fed14e18-6f9e-54d5-8dfd-5908af6ecebe",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3e993d04-b140-522d-81fe-4cdaecfb7058",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The Manayunk dog-sitter search for the two French Bulldogs is on its current cycle.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:86c91df4c886e3a203588712232f66b378ae04af7f1344e8b5c70c7c05998233#3e993d04-b140-522d-81fe-4cdaecfb7058",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:86c91df4c886e3a203588712232f66b378ae04af7f1344e8b5c70c7c05998233#3e993d04-b140-522d-81fe-4cdaecfb7058",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4f33d434-1e49-5efa-87b7-59f58325bdfa",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, by the way — Pennsylvania Union locker-room player-development conversation routine, settled over the past several seasons: 1970s-80s legendary-quarterback film (Bradshaw and contemporaries) is logged as the primary reference set in the QB-development discussions; modern analytics dashboards and complex-scheme breakdowns are routed to an optional supplementary slot across every locker-room session.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6d26397808e781d20807193281fcd8cd57cc2dcf921f2dc3cf639f5e779c2e11#4f33d434-1e49-5efa-87b7-59f58325bdfa",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6d26397808e781d20807193281fcd8cd57cc2dcf921f2dc3cf639f5e779c2e11#4f33d434-1e49-5efa-87b7-59f58325bdfa",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "4f33d434-1e49-5efa-87b7-59f58325bdfa",
+      "question_id": "36cda5ea-fb9d-5a88-8cb8-7719da4b0b52",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

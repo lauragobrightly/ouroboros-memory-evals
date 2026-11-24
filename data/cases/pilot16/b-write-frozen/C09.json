@@ -1,0 +1,15 @@
+[
+  {
+    "question_id": "cf75c810-518b-5fed-9b80-271c40353dd3",
+    "testimony_id": "7eadc4cf-2f45-565a-b8fc-695eed56a2e8",
+    "input_sha": "08fe27ec9b2fbd4ed3e50a008100911f759e6eaf70b903469f5285393f5d6282",
+    "text": "The user believes Option A costs less than Option B on pricing, but has not yet verified this against the actual pricing table.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:37:18.586Z"
+    }
+  }
+]

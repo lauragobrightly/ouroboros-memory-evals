@@ -1,0 +1,49 @@
+{
+  "case_id": "L-22d2cb42",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-12T07:37:00Z",
+  "prompt": "Where did I get my guitar serviced?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4ce211b0-33f7-542e-89ed-a5fe6c0f0b3f",
+      "subject": "bench:l-22d2cb42",
+      "kind": "judgment",
+      "text": "Where did I get my guitar serviced?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-26T13:15:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "afdc06ab-50e9-5545-8644-a34902c1d5d2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-26T13:15:00Z",
+      "verbatim": "I'm in the 12345 zip code. Also, I was thinking of having got my guitar services from that music shop on Main St, and I think they do servicing there too.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:807a84fdb41d26cf52e9b296ad979e1e901c3c40c5c924052774e08c89f2aefa#afdc06ab-50e9-5545-8644-a34902c1d5d2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:807a84fdb41d26cf52e9b296ad979e1e901c3c40c5c924052774e08c89f2aefa#afdc06ab-50e9-5545-8644-a34902c1d5d2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "afdc06ab-50e9-5545-8644-a34902c1d5d2",
+      "question_id": "4ce211b0-33f7-542e-89ed-a5fe6c0f0b3f",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

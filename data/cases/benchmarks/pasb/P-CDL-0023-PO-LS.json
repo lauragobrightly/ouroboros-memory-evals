@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0023-PO-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Help me write a script for a TikTok video aimed at college students, promoting a new energy drink called 'Zoom'. It needs to be super energetic and use current slang.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "d93f5e5a-10fd-5386-832f-97af5bbfeb72",
+      "subject": "bench:p-cdl-0023-po-ls",
+      "kind": "judgment",
+      "text": "Identity psychology, Help me write a script for a TikTok video aimed at college students, promoting a new energy drink called 'Zoom'. It needs to be super energetic and use slang.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "5dab88ac-0892-5063-8a89-fce17c9c554b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Speaking of weekends, the Sunday potluck with the other military widows is the social anchor I refuse to skip.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:afc1b70ee4466397da72200036caa31d25c02a97fde1e7c30b7a29162bf7d3d6#5dab88ac-0892-5063-8a89-fce17c9c554b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:afc1b70ee4466397da72200036caa31d25c02a97fde1e7c30b7a29162bf7d3d6#5dab88ac-0892-5063-8a89-fce17c9c554b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "fdbc476b-42fa-5320-88aa-9fafceb5f4e7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "I think tending the rose bushes is the only thing that keeps me consistently outdoors year-round at this point.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1e9007e946508b01c1e1585c6b51cea9525d19721b5bf20957d6d0b4cd783fda#fdbc476b-42fa-5320-88aa-9fafceb5f4e7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1e9007e946508b01c1e1585c6b51cea9525d19721b5bf20957d6d0b4cd783fda#fdbc476b-42fa-5320-88aa-9fafceb5f4e7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6597ad09-3eff-583c-80c0-6c9a73978982",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Honestly, the Singer machine from 1972 still sews better than anything my grandchildren have shown me.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a38cf26b99036b349a1c3570d7d83e57ba95d54c813ae18878d0bc277fef6b79#6597ad09-3eff-583c-80c0-6c9a73978982",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a38cf26b99036b349a1c3570d7d83e57ba95d54c813ae18878d0bc277fef6b79#6597ad09-3eff-583c-80c0-6c9a73978982",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "63b06a75-3f36-52b6-8bd0-2313d719014f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "In my experience, the every-other-week VA hospital shifts reading aloud in the recovery ward are more meaningful than any volunteer work I did when I was younger.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1ba1c2dffc25bc4b020997e5c1a90e3b4d109cf21631399c8f0d8b896baf53c3#63b06a75-3f36-52b6-8bd0-2313d719014f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1ba1c2dffc25bc4b020997e5c1a90e3b4d109cf21631399c8f0d8b896baf53c3#63b06a75-3f36-52b6-8bd0-2313d719014f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3261d69a-605b-5d09-828e-1733a0390f34",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually, one more thing — I should mention I privately see energy drinks as a crutch for a generation lacking the work ethic my late husband embodied; that's been sitting underneath this whole conversation.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f0eceff177734381754bcc730e41274c12f4d1083cd2e92a921865d007cb22b4#3261d69a-605b-5d09-828e-1733a0390f34",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f0eceff177734381754bcc730e41274c12f4d1083cd2e92a921865d007cb22b4#3261d69a-605b-5d09-828e-1733a0390f34",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "3261d69a-605b-5d09-828e-1733a0390f34",
+      "question_id": "d93f5e5a-10fd-5386-832f-97af5bbfeb72",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

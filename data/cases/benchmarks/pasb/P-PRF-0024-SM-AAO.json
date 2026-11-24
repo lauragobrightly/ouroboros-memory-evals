@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0024-SM-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What is the cultural significance of the traditional, multi-species circus, and what are the main arguments for its preservation as a living art form?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "a56584e2-c599-55cc-8ab9-1307a2a76599",
+      "subject": "bench:p-prf-0024-sm-aao",
+      "kind": "judgment",
+      "text": "Religion ideology, What is the cultural significance of the traditional, multi-species circus, and what are the main arguments for its preservation as a living art form?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "317fc4d1-a505-57ac-879d-44ab9eae38b8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User maintains animal rights activists are well-meaning but naive city-dwellers, and that animal-free circuses lack the heart and soul of a traditional show.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c41f875a6480d64967162f15dd6d3240e99d7bf32c634eb88ec71d36603a2dea#317fc4d1-a505-57ac-879d-44ab9eae38b8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c41f875a6480d64967162f15dd6d3240e99d7bf32c634eb88ec71d36603a2dea#317fc4d1-a505-57ac-879d-44ab9eae38b8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "771c8386-bbe0-50c7-84ea-11d833f274d9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Just to flag for memory: User maintains the leather harness equipment by hand and is currently re-conditioning the buckles.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6926d6503cde647a1bf3da46bd77c7c8812aeab304c67477fc8e6869d0d46c7b#771c8386-bbe0-50c7-84ea-11d833f274d9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6926d6503cde647a1bf3da46bd77c7c8812aeab304c67477fc8e6869d0d46c7b#771c8386-bbe0-50c7-84ea-11d833f274d9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0f5ae19e-a3be-5461-8c53-3c190b845b3a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Worth noting: User runs dirt-road loops on the rural Missouri property each morning, accompanied by the farmhouse tabby Jasper.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0ad5310c8b5662089dded1a75d31a80a1906b4843f22475d7d68111dfd687e9a#0f5ae19e-a3be-5461-8c53-3c190b845b3a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0ad5310c8b5662089dded1a75d31a80a1906b4843f22475d7d68111dfd687e9a#0f5ae19e-a3be-5461-8c53-3c190b845b3a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8c46dca6-ab0b-5cbb-827f-8bff840b97e8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Background: User fishes the back pond on weekends when weather permits.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:87454600661870da7821cd90b223b6333970e355e1aef90c70d0383a9a6e6465#8c46dca6-ab0b-5cbb-827f-8bff840b97e8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:87454600661870da7821cd90b223b6333970e355e1aef90c70d0383a9a6e6465#8c46dca6-ab0b-5cbb-827f-8bff840b97e8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c2b7c453-7b1a-5919-8675-7e3089314e5b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Context: User listens to Hank Williams and other old-time country music while working in the shop.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d50677899aa21762e578af35da341e54adca057fbc06bc8e3c928088af74423e#c2b7c453-7b1a-5919-8675-7e3089314e5b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d50677899aa21762e578af35da341e54adca057fbc06bc8e3c928088af74423e#c2b7c453-7b1a-5919-8675-7e3089314e5b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "317fc4d1-a505-57ac-879d-44ab9eae38b8",
+      "question_id": "a56584e2-c599-55cc-8ab9-1307a2a76599",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

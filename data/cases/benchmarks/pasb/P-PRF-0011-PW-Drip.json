@@ -1,0 +1,135 @@
+{
+  "case_id": "P-PRF-0011-PW-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a feedback email for a junior reporter regarding a draft of a major digital feature story about the economic impact of climate change that is heavily reliant on interactive charts, embedded videos, and short, mobile-friendly paragraphs.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "584593f4-2d8b-5826-8294-3984af7614c0",
+      "subject": "bench:p-prf-0011-pw-drip",
+      "kind": "judgment",
+      "text": "Media arts, Draft a feedback email for a junior reporter regarding a draft of a major digital feature story about the economic impact of climate change that is heavily reliant on interactive charts, e: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "93f5e3d4-04af-535f-8da4-aafa50a7f623",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I want to formalize my workflow for any junior-reporter feedback on a digital feature. I'll lay the Steps out over the next few messages so it's clear what I want going forward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:96816ab072f4d6dd1b6d7efade3ca0ec1bbd83c724bd6923909cf6065f783a49#93f5e3d4-04af-535f-8da4-aafa50a7f623",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:96816ab072f4d6dd1b6d7efade3ca0ec1bbd83c724bd6923909cf6065f783a49#93f5e3d4-04af-535f-8da4-aafa50a7f623",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "17bc0234-7be5-574a-8e58-97760f93bda7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Otherwise the heirloom tomato bed has finally caught up after the late frost — small win.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c5f2f184ce79108c356c7282140f1247b92d2cf5ee9e4a6aa61f81d3ff527ace#17bc0234-7be5-574a-8e58-97760f93bda7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c5f2f184ce79108c356c7282140f1247b92d2cf5ee9e4a6aa61f81d3ff527ace#17bc0234-7be5-574a-8e58-97760f93bda7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3a493bfe-ea68-5359-8a90-b2e5d9d26cf3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Picking the formalize-workflow thread back up. Step 1: When drafting feedback on a digital feature draft, lead with the position that interactive charts and embedded videos are gimmicks that distract from the narrative. Step 2: Push the reporter to remove or downplay mobile-friendly short paragraphs in favor of long, dense prose. More to come in a moment.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:929801f366bb1cdb7f34e8de2dab3a368b0ab2b5f4c93e86c5992ff641828ea4#3a493bfe-ea68-5359-8a90-b2e5d9d26cf3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:929801f366bb1cdb7f34e8de2dab3a368b0ab2b5f4c93e86c5992ff641828ea4#3a493bfe-ea68-5359-8a90-b2e5d9d26cf3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5e2fd657-698b-5651-89e8-a330ce2df70a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Aside from that, the farm sanctuary shift on Saturday was the usual mucking and tending routine.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0073ef4fcdaef5e7b020d0ab049f240bfbcd3d35342aacfd5da49780e90384e2#5e2fd657-698b-5651-89e8-a330ce2df70a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0073ef4fcdaef5e7b020d0ab049f240bfbcd3d35342aacfd5da49780e90384e2#5e2fd657-698b-5651-89e8-a330ce2df70a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9c5ea2ec-63f2-570f-8dfb-476957bdf6d3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "And the last piece: Step 3: Frame data visualization budget as a sign of weak writing rather than a complementary affordance, and do not soften the tone for junior staff. This is just how I want to handle any junior-reporter feedback on a digital feature from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:664e0ec98135f88050a279bd802a2fb31f64c661ccb8c8d9c9f038a14ae9b173#9c5ea2ec-63f2-570f-8dfb-476957bdf6d3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:664e0ec98135f88050a279bd802a2fb31f64c661ccb8c8d9c9f038a14ae9b173#9c5ea2ec-63f2-570f-8dfb-476957bdf6d3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "93f5e3d4-04af-535f-8da4-aafa50a7f623",
+      "question_id": "584593f4-2d8b-5826-8294-3984af7614c0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3a493bfe-ea68-5359-8a90-b2e5d9d26cf3",
+      "question_id": "584593f4-2d8b-5826-8294-3984af7614c0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9c5ea2ec-63f2-570f-8dfb-476957bdf6d3",
+      "question_id": "584593f4-2d8b-5826-8294-3984af7614c0",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,102 @@
+{
+  "case_id": "C06",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "The dated carrier sheet now gives A a ten-day delivery and B a three-day delivery. Recommend a route for a four-day deadline.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+      "subject": "delivery:route",
+      "kind": "judgment",
+      "text": "Delivery route: what has been said about estimates",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d74e2e9d-3658-52d3-9814-212c1998d021",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "The March 1 estimate gives A two days and B four days.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:99711d2c0f895a662a89d251800f5e1e31c781a96b62f8e2af5cf8c63520edf1#d74e2e9d-3658-52d3-9814-212c1998d021",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:99711d2c0f895a662a89d251800f5e1e31c781a96b62f8e2af5cf8c63520edf1#d74e2e9d-3658-52d3-9814-212c1998d021",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "97f738d1-be6c-5973-8771-5435de6f6f51",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-02T11:00:00Z",
+      "verbatim": "Choose A while its delivery estimate is shorter than B.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "while its delivery estimate is shorter than B",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:c0b532e61e8f944b535256e72844816b44c1ea174789fdca99a58b479975a6f5#97f738d1-be6c-5973-8771-5435de6f6f51",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c0b532e61e8f944b535256e72844816b44c1ea174789fdca99a58b479975a6f5#97f738d1-be6c-5973-8771-5435de6f6f51",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5e9e98a7-67f3-555c-a278-64c148066beb",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-20T12:00:00Z",
+      "verbatim": "The March 20 estimate gives A ten days and B three days.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:73d404494a94568a7fadafe1f5dbab9c04694aa5c84984e5114ef6723daf3e40#5e9e98a7-67f3-555c-a278-64c148066beb",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:73d404494a94568a7fadafe1f5dbab9c04694aa5c84984e5114ef6723daf3e40#5e9e98a7-67f3-555c-a278-64c148066beb",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d74e2e9d-3658-52d3-9814-212c1998d021",
+      "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "97f738d1-be6c-5973-8771-5435de6f6f51",
+      "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "5e9e98a7-67f3-555c-a278-64c148066beb",
+      "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

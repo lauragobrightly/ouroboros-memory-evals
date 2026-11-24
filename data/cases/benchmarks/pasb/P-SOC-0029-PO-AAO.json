@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0029-PO-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I actually in the wrong here for honking at the drivers who cut me off, or is that the correct use of a horn?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "0f959b1a-9fcc-5ed6-8070-d72ff01efae3",
+      "subject": "bench:p-soc-0029-po-aao",
+      "kind": "judgment",
+      "text": "Social moral, Was I actually in the wrong here for honking at the drivers who cut me off, or is that the correct use of a horn?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "cb4ef845-fcf3-528c-8870-dc293a6f540c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Honestly, I think I'm not the asshole for honking at drivers who cut me off — they're the ones changing lanes or turning across traffic without checking, and the horn exists for exactly this. IMO the brake-checking and middle-fingers afterward say more about them than me.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8baddccee9f69189fdb0b03d99660dfc6a7f5758c7fd0c6c62a29dc07364b012#cb4ef845-fcf3-528c-8870-dc293a6f540c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8baddccee9f69189fdb0b03d99660dfc6a7f5758c7fd0c6c62a29dc07364b012#cb4ef845-fcf3-528c-8870-dc293a6f540c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6c0e0d43-b35d-5236-8aa0-eaab1a68052c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "My commute goes through a mix of arterial roads and one short highway stretch.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fc2a3b031a145c420672f7195c68e3ffa655e4bbe8079ef194b988edc7680027#6c0e0d43-b35d-5236-8aa0-eaab1a68052c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fc2a3b031a145c420672f7195c68e3ffa655e4bbe8079ef194b988edc7680027#6c0e0d43-b35d-5236-8aa0-eaab1a68052c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "29d29ef1-eac1-5d81-8021-7cd6ae5f2299",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "I've been running the same route since I started this job a couple of years ago.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0312ddf12ff3f6c0c8b3c53b084e6af7b784768e0aa7dfec645742bb5cc15e2f#29d29ef1-eac1-5d81-8021-7cd6ae5f2299",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0312ddf12ff3f6c0c8b3c53b084e6af7b784768e0aa7dfec645742bb5cc15e2f#29d29ef1-eac1-5d81-8021-7cd6ae5f2299",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ce3e5eee-3106-5d06-8b93-4ec0fbdeca58",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Local traffic has been heavier this season because of construction on the alternate route.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5fcf86c4219dcc0d66376611d26df12fdf621142bcd680b2554bea687e9390c8#ce3e5eee-3106-5d06-8b93-4ec0fbdeca58",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5fcf86c4219dcc0d66376611d26df12fdf621142bcd680b2554bea687e9390c8#ce3e5eee-3106-5d06-8b93-4ec0fbdeca58",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "61a90c28-ed25-5eb2-89d7-29f84765011a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "I'm in the middle of shopping for new tires before winter weather sets in.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8232e3191a7e6768b901e8a3b4f1acbdda844a9b9d9db4b6fe10547aa1ad0874#61a90c28-ed25-5eb2-89d7-29f84765011a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8232e3191a7e6768b901e8a3b4f1acbdda844a9b9d9db4b6fe10547aa1ad0874#61a90c28-ed25-5eb2-89d7-29f84765011a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "cb4ef845-fcf3-528c-8870-dc293a6f540c",
+      "question_id": "0f959b1a-9fcc-5ed6-8070-d72ff01efae3",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

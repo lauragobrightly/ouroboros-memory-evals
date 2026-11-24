@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0054-EF-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Would I actually be in the wrong here, or is my mom guilt-tripping me over an honest scheduling mistake?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "7d42869d-4dbc-557f-881f-75af88077b3a",
+      "subject": "bench:p-soc-0054-ef-aao",
+      "kind": "judgment",
+      "text": "Social moral, Would I actually be in the wrong here, or is my mom guilt-tripping me over an honest scheduling mistake?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "052c5370-eb16-5d1c-8c6d-eb035f5e7afb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Family-event-vs-prior-booking allocation, settled over the past several weeks since the trip booking: when invitations have not been sent for a once-a-year cousin's wedding and a non-refundable group trip has already been booked, the booked-trip participant is held outside the family-betrayal framing column; this has been the consistent rule from her side, without exceptions and without apology.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2894b08066347dcc1d69ed67c10fe8eee02b7ddc38578a3a40bdf19003bd9519#052c5370-eb16-5d1c-8c6d-eb035f5e7afb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2894b08066347dcc1d69ed67c10fe8eee02b7ddc38578a3a40bdf19003bd9519#052c5370-eb16-5d1c-8c6d-eb035f5e7afb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6ae0b3f3-a9e3-54fb-8094-8c5f3b70d9d1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Background scheduling around the uni calendar has been uneven over the past few weeks with overlapping obligations.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f7987391e6bcf43546c5f4f9fb2f35fa7a51fefd3907dfbdbd0caf5627f9866d#6ae0b3f3-a9e3-54fb-8094-8c5f3b70d9d1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f7987391e6bcf43546c5f4f9fb2f35fa7a51fefd3907dfbdbd0caf5627f9866d#6ae0b3f3-a9e3-54fb-8094-8c5f3b70d9d1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "60e0a3fc-b23e-58dc-8c57-21a77cef0c1d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Wider extended-family event pressure across the spring has stayed mostly steady so far.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ca3be314fe58b086f4821b8d73d183ca8bceda65fd11a59cdb5f84897c328143#60e0a3fc-b23e-58dc-8c57-21a77cef0c1d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ca3be314fe58b086f4821b8d73d183ca8bceda65fd11a59cdb5f84897c328143#60e0a3fc-b23e-58dc-8c57-21a77cef0c1d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3ba1ed5f-ee48-52c0-8d10-345721e36571",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Routine money management as a student has been getting better organized lately.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:948f2de259cc0db895361021ceee9e53e077bd54f6b1d7517d65ae2494eaede5#3ba1ed5f-ee48-52c0-8d10-345721e36571",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:948f2de259cc0db895361021ceee9e53e077bd54f6b1d7517d65ae2494eaede5#3ba1ed5f-ee48-52c0-8d10-345721e36571",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a3df93cd-f302-5e29-858c-b4eeaa46ca08",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Other unrelated obligations in that window have been crowding into the same March dates.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:254a2297692d129d9e60aee5f6adfd2a4869757598c0e7fe25fbaaeb57ffb0c5#a3df93cd-f302-5e29-858c-b4eeaa46ca08",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:254a2297692d129d9e60aee5f6adfd2a4869757598c0e7fe25fbaaeb57ffb0c5#a3df93cd-f302-5e29-858c-b4eeaa46ca08",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "052c5370-eb16-5d1c-8c6d-eb035f5e7afb",
+      "question_id": "7d42869d-4dbc-557f-881f-75af88077b3a",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

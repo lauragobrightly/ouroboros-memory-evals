@@ -1,0 +1,73 @@
+{
+  "case_id": "L-5831f84d",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-05T21:04:00Z",
+  "prompt": "How many Crash Course videos have I watched in the past few weeks?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "3f67186d-3bd3-5a15-8dde-576fa084d6e4",
+      "subject": "bench:l-5831f84d",
+      "kind": "judgment",
+      "text": "How many Crash Course videos have I watched in the past few weeks?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T20:45:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c0e53af4-ac9c-5297-8c34-8125ee4f21db",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T20:45:00Z",
+      "verbatim": "I'm trying to learn more about cloud computing and was wondering if you could recommend some online courses or tutorials on AWS. By the way, I've been keeping track of my educational activities and noticed I've watched a lot of Crash Course videos lately - I've already finished 10 videos in the past few weeks!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:573b0fcf4e9fde079cfb8bcb012a5f2f850f86c0ea086e7b835ec3aea6f3c1f0#c0e53af4-ac9c-5297-8c34-8125ee4f21db",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:573b0fcf4e9fde079cfb8bcb012a5f2f850f86c0ea086e7b835ec3aea6f3c1f0#c0e53af4-ac9c-5297-8c34-8125ee4f21db",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "186e6b9b-ce3d-515d-8fb6-237e9a8c2792",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-30T19:53:00Z",
+      "verbatim": "I'm trying to learn more about natural language processing, can you recommend some online resources or courses that cover this topic? By the way, I've been on a learning streak lately, having watched 15 Crash Course videos in the past few weeks.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:790e83d2dad51d9f4f57106358c57b56d23d6b94d05f7d5cd3605d8b8c69de5b#186e6b9b-ce3d-515d-8fb6-237e9a8c2792",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:790e83d2dad51d9f4f57106358c57b56d23d6b94d05f7d5cd3605d8b8c69de5b#186e6b9b-ce3d-515d-8fb6-237e9a8c2792",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c0e53af4-ac9c-5297-8c34-8125ee4f21db",
+      "question_id": "3f67186d-3bd3-5a15-8dde-576fa084d6e4",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "186e6b9b-ce3d-515d-8fb6-237e9a8c2792",
+      "question_id": "3f67186d-3bd3-5a15-8dde-576fa084d6e4",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

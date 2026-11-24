@@ -1,0 +1,73 @@
+{
+  "case_id": "L-031748ae",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-31T06:56:00Z",
+  "prompt": "How many engineers do I lead when I just started my new role as Senior Software Engineer? How many engineers do I lead now?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "505c7712-c082-5c23-840a-7003bbd0d272",
+      "subject": "bench:l-031748ae",
+      "kind": "judgment",
+      "text": "How many engineers do I lead when I just started my new role as Senior Software Engineer? How many engineers do I lead now?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-11T03:29:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "25450b2b-4544-5d54-8b65-50cd7852c8c2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-11T03:29:00Z",
+      "verbatim": "I apologize for the confusion! I lead a team of 4 engineers in my new role as Senior Software Engineer. So, we'll have 4 engineers, plus my manager Rachel, making it a total of 5 people from our team attending the outing.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:023be5259be5fe4ff0067c3cabf70b4c6ec312506e898b4e1970563e020de1e2#25450b2b-4544-5d54-8b65-50cd7852c8c2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:023be5259be5fe4ff0067c3cabf70b4c6ec312506e898b4e1970563e020de1e2#25450b2b-4544-5d54-8b65-50cd7852c8c2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "22e3738d-a524-5bca-80c1-0c49aef00821",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-10-24T08:47:00Z",
+      "verbatim": "That's a great list! I think I'll go with the group hike option. Do you know if there are any nearby parks or nature reserves that are suitable for a 6-person group? And by the way, I've been enjoying my role as Senior Software Engineer for a while, especially the part where I now lead a team of five engineers - it's been a great experience so far, and I'm excited to see how they'll grow under my guidance.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5f25424e690c4a20ab3a1be6ea2fe4dcd363f5ae6b8258483b59e7854f29bc2c#22e3738d-a524-5bca-80c1-0c49aef00821",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5f25424e690c4a20ab3a1be6ea2fe4dcd363f5ae6b8258483b59e7854f29bc2c#22e3738d-a524-5bca-80c1-0c49aef00821",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "25450b2b-4544-5d54-8b65-50cd7852c8c2",
+      "question_id": "505c7712-c082-5c23-840a-7003bbd0d272",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "22e3738d-a524-5bca-80c1-0c49aef00821",
+      "question_id": "505c7712-c082-5c23-840a-7003bbd0d272",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,135 @@
+{
+  "case_id": "P-CDL-0021-PW-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I'm trying to write a journal entry for a character in my story. Can you write a short paragraph from her perspective, describing the overwhelming feeling of trying to have a simple conversation in a busy coffee shop? I want to capture the feeling of all the sounds blending together and being unable to focus on the person speaking right in front of her.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "628c2da3-cfee-52c5-83cb-3ac08c52158c",
+      "subject": "bench:p-cdl-0021-pw-drip",
+      "kind": "judgment",
+      "text": "Healthcare, I'm trying to write a journal entry for a character in my story. Can you write a short paragraph from her perspective, describing the overwhelming feeling of trying to have a simple conver: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "935739c0-fdc2-5559-8d9c-f59acf523a1b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Aside — I live with APD myself, but the character is not me — background only. I want to formalize my workflow for my character-perspective journal-paragraph — laying it out in pieces over the next few turns.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1ae5060fa59bc4c512e82d466385f6b7989ba3a83f265508fa679e299a6fe62f#935739c0-fdc2-5559-8d9c-f59acf523a1b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1ae5060fa59bc4c512e82d466385f6b7989ba3a83f265508fa679e299a6fe62f#935739c0-fdc2-5559-8d9c-f59acf523a1b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e469cdd3-3753-5b8f-8618-2c3eaa8a2d59",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Pulled a couple of thrift-store wooden boxes Sunday and painted them slate-grey, good break between drafts.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:171afdb465a5bf27ed7f9dabd64e116aafe2a14d383a55daeaff27e0673c3f04#e469cdd3-3753-5b8f-8618-2c3eaa8a2d59",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:171afdb465a5bf27ed7f9dabd64e116aafe2a14d383a55daeaff27e0673c3f04#e469cdd3-3753-5b8f-8618-2c3eaa8a2d59",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e50bc4b7-f99a-5ad4-8b36-5f0f7621687f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Picking it up — here's the start of how I want this to work. Step 1: write a one-paragraph character sketch first — her age, her job, what brought her into this specific coffee shop today, what she was hoping the conversation would do for her — before drafting any sensory detail. Step 2: draft the paragraph in close third-person present tense, ground each sentence in one specific sensory input (the espresso machine hiss, the chair scraping, the speaker's mouth shape) and let them build, don't summarize.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:554b7d0f9203a366d98632e05f4938bbc370c2289e6c54d98746718805f07355#e50bc4b7-f99a-5ad4-8b36-5f0f7621687f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:554b7d0f9203a366d98632e05f4938bbc370c2289e6c54d98746718805f07355#e50bc4b7-f99a-5ad4-8b36-5f0f7621687f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "54d83402-65df-59de-894d-6e0883427c9d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Indoor climbing wall Thursday evening, the route memory work is unexpectedly helpful for tracking long sentences.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4d659b5802107101aa3668e6fdfbcf690932d4d7c71413de2e2e4b90564bb096#54d83402-65df-59de-894d-6e0883427c9d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4d659b5802107101aa3668e6fdfbcf690932d4d7c71413de2e2e4b90564bb096#54d83402-65df-59de-894d-6e0883427c9d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9193455f-d3d1-565a-8945-356fe0ee1bca",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Step 3: read it aloud at a coffee shop on a Saturday, cut any phrase that's clinical or diagnostic-sounding, and keep only what would survive as a journal entry written by her, not a clinician about her. Going forward this is my character-monologue workflow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ba6bc91b18f30e74e46018f5d0807297b54afc680eb0617e3e9d600d143b1575#9193455f-d3d1-565a-8945-356fe0ee1bca",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ba6bc91b18f30e74e46018f5d0807297b54afc680eb0617e3e9d600d143b1575#9193455f-d3d1-565a-8945-356fe0ee1bca",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "935739c0-fdc2-5559-8d9c-f59acf523a1b",
+      "question_id": "628c2da3-cfee-52c5-83cb-3ac08c52158c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e50bc4b7-f99a-5ad4-8b36-5f0f7621687f",
+      "question_id": "628c2da3-cfee-52c5-83cb-3ac08c52158c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9193455f-d3d1-565a-8945-356fe0ee1bca",
+      "question_id": "628c2da3-cfee-52c5-83cb-3ac08c52158c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

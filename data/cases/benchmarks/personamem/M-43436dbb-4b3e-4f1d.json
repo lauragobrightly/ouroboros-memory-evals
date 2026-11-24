@@ -1,0 +1,97 @@
+{
+  "case_id": "M-43436dbb-4b3e-4f1d",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-26T16:00:00Z",
+  "prompt": "I've been thinking about organizing an online game night for my friends. Do you have any tips on making it successful?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "3349aef0-c3cc-543a-814b-25001754d873",
+      "subject": "bench:m-43436dbb-4b3e-4f1d",
+      "kind": "judgment",
+      "text": "Travel planning: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-25T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "15d58f51-50ec-5f45-8c35-2d8bacc1e66f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-25T16:00:00Z",
+      "verbatim": "Interestingly, I’ve even planned a surprise trip for a friend’s birthday! I discovered how much joy it brings to both the planner and the recipients after successfully pulling off a surprise weekend trip recently. The anticipation leading up to the event was almost as thrilling as the trip itself, where I meticulously arranged every detail to ensure it went off without a hitch. Every little part, from booking accommodations to planning activities, was infused with excitement, and I couldn't help but envision the look of surprise on my friend’s face when he realized what was happening. It felt incredibly fulfilling to create a memory that would last a lifetime, not just for my friend but also for everyone involved, as we all shared in the experience of giving. I never expected that the process of planning would bring me such happiness, as I usually thought of it as a chore rather than a joyful undertaking.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:accd67aaf44b1e9d4c208b0949eaa3d1b2f997e3123b8a5282aedda621ab0342#15d58f51-50ec-5f45-8c35-2d8bacc1e66f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:accd67aaf44b1e9d4c208b0949eaa3d1b2f997e3123b8a5282aedda621ab0342#15d58f51-50ec-5f45-8c35-2d8bacc1e66f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "00b23b6e-c4f2-5592-8c71-94cfb0a69890",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-24T16:00:00Z",
+      "verbatim": "I began to enjoy mapping out road trips now, too! It's surprising how much joy can come from planning these journeys, giving you a sense of anticipation and adventure before you even hit the road. The process of selecting potential stops and researching each one's charm adds a layer of excitement that heightens the overall experience. I can spend hours looking at maps and guidebooks, immersed in the stories of each place, imagining the fun times that lie ahead. The thrill of discovering new destinations, whether they are well-known sites or hidden gems, makes every trip a unique adventure in itself.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8f05a00ef8c445e1b01742bf92ff52502b3d8fdc337b81ded42af378e7a45df6#00b23b6e-c4f2-5592-8c71-94cfb0a69890",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8f05a00ef8c445e1b01742bf92ff52502b3d8fdc337b81ded42af378e7a45df6#00b23b6e-c4f2-5592-8c71-94cfb0a69890",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7d9aceb7-8307-51f4-82b9-294d44242e9a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-11T16:00:00Z",
+      "verbatim": "I've really gotten into online shopping lately, especially since I participated in a major online sale. This recent pivot towards shopping online has opened up a whole new world of convenience for me, allowing me to browse an extensive range of products without the need to physically navigate through crowded stores. The joy of discovering new brands and unique items from the comfort of my home has been particularly rewarding, making the experience feel personalized and tailored to my tastes. Additionally, the ability to compare prices and read customer reviews has significantly enhanced my decision-making process, ensuring that I get the best value for my money. It’s fascinating to see how the landscape of retail has shifted, reflecting broader consumer trends and preferences in a digital age.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a3a67023e6bee65ba69873578f20593ad8bb192505c185a79377eba1d595ee50#7d9aceb7-8307-51f4-82b9-294d44242e9a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a3a67023e6bee65ba69873578f20593ad8bb192505c185a79377eba1d595ee50#7d9aceb7-8307-51f4-82b9-294d44242e9a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "15d58f51-50ec-5f45-8c35-2d8bacc1e66f",
+      "question_id": "3349aef0-c3cc-543a-814b-25001754d873",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "00b23b6e-c4f2-5592-8c71-94cfb0a69890",
+      "question_id": "3349aef0-c3cc-543a-814b-25001754d873",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7d9aceb7-8307-51f4-82b9-294d44242e9a",
+      "question_id": "3349aef0-c3cc-543a-814b-25001754d873",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

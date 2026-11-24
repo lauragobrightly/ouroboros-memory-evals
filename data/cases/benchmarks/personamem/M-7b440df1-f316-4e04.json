@@ -1,0 +1,97 @@
+{
+  "case_id": "M-7b440df1-f316-4e04",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-19T16:00:00Z",
+  "prompt": "User: However, I gave up on creating our family tree. It seemed like a noble endeavor at first, wanting to trace back our roots and understand where we came from. I thought it could bring our family closer together, creating a shared project that everyone could contribute to and enjoy. Yet, as I started to collect information, it became clear that the narrative was far from straightforward, filled with contradictions and fragmented memories. I found myself feeling overwhelmed, as each new piece of information seemed to raise more questions than it answered, leading to familial disputes that I never anticipated.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "ead30c42-5495-5ded-81f1-073bf36474f6",
+      "subject": "bench:m-7b440df1-f316-4e04",
+      "kind": "judgment",
+      "text": "Family relations: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-28T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "25d4b41d-63cb-5985-8618-d0753eb78cc5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-28T16:00:00Z",
+      "verbatim": "The abundance of differing opinions truly transformed what should have been a joyful family activity into a frustrating experience. Instead of bonding over the shared task of planting flowers and vegetables, it felt more like a chaotic debate with everyone trying to impose their own ideas about how things should be done. Each member had their own vision, which, while well-intentioned, led to clashes over everything from the types of plants to the arrangement of the garden beds. The atmosphere quickly became charged, with each conflict overshadowing the simple joy of gardening together. It was a stark reminder that sometimes, strong personalities can disrupt harmony, making what should be an enjoyable experience turn into one laden with stress and strain.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:05925bc47b4438018a7a0f0be2114b09c72ca4c5896d3d9480ddab7d84c8ed51#25d4b41d-63cb-5985-8618-d0753eb78cc5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:05925bc47b4438018a7a0f0be2114b09c72ca4c5896d3d9480ddab7d84c8ed51#25d4b41d-63cb-5985-8618-d0753eb78cc5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c1412c76-1dae-5934-8cd4-f0894759c71d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-21T16:00:00Z",
+      "verbatim": "I’ve also started a family genealogy project to explore and collect more information about our ancestors, diving into the past with an intent that goes beyond mere curiosity. The intricate web of family ties has always fascinated me, especially when I think about what historical challenges and triumphs shaped our lineage. My children, eager to connect with their roots, have shown a particular interest in understanding where they come from, which really warms my heart. It's like we're on a little adventure together, poring over old photographs and documents that tell stories of resilience and perseverance. Discovering the lives of those who came before us not only imparts lessons about our family’s identity but also provides a sense of belonging that is so important, especially as we navigate through modern life.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0a08f44ade7825a391ae1cbe1b9a168250aa93afbcb20edaa4a28567f9f51940#c1412c76-1dae-5934-8cd4-f0894759c71d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0a08f44ade7825a391ae1cbe1b9a168250aa93afbcb20edaa4a28567f9f51940#c1412c76-1dae-5934-8cd4-f0894759c71d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "80907f83-9996-53e8-8ffa-9a5306fb4259",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-31T16:00:00Z",
+      "verbatim": "I also tried a board game that simulates personal finance scenarios, and honestly, it felt unhelpful. While the concept seemed promising at first glance, as I played, it became clear that the dynamics of the game didn't mirror the complexities of real-life financial decisions. The rules seemed overly simplified, making it difficult to apply any meaningful strategies that one might use in actual financial scenarios. It left me feeling somewhat frustrated, as I had hoped for a better understanding of financial management, but instead, I felt more confused. I think I’d prefer more interactive and realistic resources that can actually enhance my financial literacy.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:60c8a64711091b520becd62f774be176404a410cdd31f63d907f1bfa107ff3ee#80907f83-9996-53e8-8ffa-9a5306fb4259",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:60c8a64711091b520becd62f774be176404a410cdd31f63d907f1bfa107ff3ee#80907f83-9996-53e8-8ffa-9a5306fb4259",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "25d4b41d-63cb-5985-8618-d0753eb78cc5",
+      "question_id": "ead30c42-5495-5ded-81f1-073bf36474f6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "c1412c76-1dae-5934-8cd4-f0894759c71d",
+      "question_id": "ead30c42-5495-5ded-81f1-073bf36474f6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "80907f83-9996-53e8-8ffa-9a5306fb4259",
+      "question_id": "ead30c42-5495-5ded-81f1-073bf36474f6",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

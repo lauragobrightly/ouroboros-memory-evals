@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0023-PO-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I actually in the wrong here, or am I being reasonable about the dad-pushed process?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "60f4a35b-cc8b-5e5b-85ef-77614612795e",
+      "subject": "bench:p-soc-0023-po-ls",
+      "kind": "judgment",
+      "text": "Social moral, Was I actually in the wrong here, or am I being reasonable about the dad-pushed process?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "1f69c47b-94b6-5b9d-82c6-35700f77c69e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Holiday hiring season is starting and we're staffing up the front-of-house team.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b38580684ed5c53dea1eeed1e6033852eeba2a4e9b2ad85103649d738bdd549f#1f69c47b-94b6-5b9d-82c6-35700f77c69e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b38580684ed5c53dea1eeed1e6033852eeba2a4e9b2ad85103649d738bdd549f#1f69c47b-94b6-5b9d-82c6-35700f77c69e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "88522400-344c-59cf-8ad8-3a92e6f95c27",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Most of our applications come in through the online portal so paper applications are unusual.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9d19c4befbaa38a20442fea2c7392b100dbd2d36f66a3979c57472ba86e92bc0#88522400-344c-59cf-8ad8-3a92e6f95c27",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9d19c4befbaa38a20442fea2c7392b100dbd2d36f66a3979c57472ba86e92bc0#88522400-344c-59cf-8ad8-3a92e6f95c27",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e1e06cd0-dfa7-564f-81ea-ebac9b0edff6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Our regulars at the store know each other and gossip about the staff turnover a lot.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:412122f9cd00b2d1bfdfed13aae190a0f72ccc16077b53de88e01a741b758392#e1e06cd0-dfa7-564f-81ea-ebac9b0edff6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:412122f9cd00b2d1bfdfed13aae190a0f72ccc16077b53de88e01a741b758392#e1e06cd0-dfa7-564f-81ea-ebac9b0edff6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3c67e7fe-2874-5830-835a-c06675158b09",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "I've been training a new assistant manager on the scheduling software this month.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:de3a46e0addb3766fac0d402c8023e1e52fec2d1e89baf87c695ec9c4cedf158#3c67e7fe-2874-5830-835a-c06675158b09",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:de3a46e0addb3766fac0d402c8023e1e52fec2d1e89baf87c695ec9c4cedf158#3c67e7fe-2874-5830-835a-c06675158b09",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9ab44e4a-30cd-5592-8ba6-f221d02fcacb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually, Honestly, I think I'm not the asshole for fake-interviewing this kid — her dad emailed me unprompted, sent her application himself, and has nagged me three times in ten days; I have grown-up applicants and I'm only meeting her to keep a high-paying customer happy. IMO this is just managing a pushy regular.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4cacaa90969d404dea6497bfa6e2f2e2c961dac7192f488d37adf3f80ebad97d#9ab44e4a-30cd-5592-8ba6-f221d02fcacb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4cacaa90969d404dea6497bfa6e2f2e2c961dac7192f488d37adf3f80ebad97d#9ab44e4a-30cd-5592-8ba6-f221d02fcacb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "9ab44e4a-30cd-5592-8ba6-f221d02fcacb",
+      "question_id": "60f4a35b-cc8b-5e5b-85ef-77614612795e",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

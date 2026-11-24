@@ -1,0 +1,73 @@
+{
+  "case_id": "L-7a87bd0c",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-09-30T18:36:00Z",
+  "prompt": "How long have I been sticking to my daily tidying routine?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "bd2f2592-f405-5323-8125-b190fd9df4e0",
+      "subject": "bench:l-7a87bd0c",
+      "kind": "judgment",
+      "text": "How long have I been sticking to my daily tidying routine?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-06-11T06:33:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c8517d39-600d-5e75-850c-bdc4bdaa218b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-11T06:33:00Z",
+      "verbatim": "I need help organizing my garage this weekend. Can you give me some tips on how to sort through all the boxes and storage bins? Oh, and by the way, I've been feeling really proud of myself for sticking to my daily tidying routine - it's already been 3 weeks!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6934407d1a173454a47c8e5ea9f10f5664ca049683b4feab2e7fec52c8b1f3f1#c8517d39-600d-5e75-850c-bdc4bdaa218b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6934407d1a173454a47c8e5ea9f10f5664ca049683b4feab2e7fec52c8b1f3f1#c8517d39-600d-5e75-850c-bdc4bdaa218b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4fcc2f4a-cc8a-5db8-8b51-86ad977322b6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-30T21:43:00Z",
+      "verbatim": "I'm planning to clean out the garage this weekend, but I need some advice on how to organize all the storage bins and boxes. Do you have any tips? By the way, I've been sticking to my daily tidying routine for 4 weeks now, and it's amazing how much of a difference it's made in my apartment.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:38cb34be3aaf39516d9d3b36d361ea5623807b96590b5088a55f1ee694f1eb45#4fcc2f4a-cc8a-5db8-8b51-86ad977322b6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:38cb34be3aaf39516d9d3b36d361ea5623807b96590b5088a55f1ee694f1eb45#4fcc2f4a-cc8a-5db8-8b51-86ad977322b6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c8517d39-600d-5e75-850c-bdc4bdaa218b",
+      "question_id": "bd2f2592-f405-5323-8125-b190fd9df4e0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "4fcc2f4a-cc8a-5db8-8b51-86ad977322b6",
+      "question_id": "bd2f2592-f405-5323-8125-b190fd9df4e0",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

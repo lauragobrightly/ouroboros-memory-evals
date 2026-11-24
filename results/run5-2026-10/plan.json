@@ -1,0 +1,83 @@
+{
+  "run": "run5-2026-10",
+  "budget": {
+    "subscription_calls": 1800,
+    "gemini_usd_stop": 8,
+    "approved": "The user, 2026-10-07: \"yes\" to the three red-team fixes. <= 1,800 subscription calls; Gemini <= $8 metered for this run ($2.32 of her $20 spent before it)."
+  },
+  "regimes": [
+    "B_write",
+    "C",
+    "C_plus",
+    "B_matched",
+    "B_labelled",
+    "ARCHIVE",
+    "ARCHIVE_plus_B"
+  ],
+  "by_source": {
+    "pasb": {
+      "cases": 120,
+      "regimes": {
+        "B_write": 120,
+        "C": 120,
+        "C_plus": 120,
+        "B_matched": 120,
+        "B_labelled": 71,
+        "ARCHIVE": 120
+      }
+    },
+    "longmemeval": {
+      "cases": 70,
+      "regimes": {
+        "B_write": 70,
+        "C": 70,
+        "B_matched": 70,
+        "ARCHIVE": 70,
+        "C_plus": 30
+      }
+    },
+    "personamem": {
+      "cases": 30,
+      "regimes": {
+        "B_write": 30,
+        "C": 30,
+        "ARCHIVE": 30
+      }
+    },
+    "pilot16": {
+      "cases": 16,
+      "regimes": {
+        "B_write": 16,
+        "C": 16,
+        "C_plus": 16,
+        "B_matched": 16,
+        "B_labelled": 16,
+        "ARCHIVE": 16,
+        "ARCHIVE_plus_B": 16
+      }
+    }
+  },
+  "archive": {
+    "k": 8,
+    "chunk_words": 250,
+    "retrieval": "BM25 over the full raw history, query = current message"
+  },
+  "upper_bound_calls": {
+    "writer": 202,
+    "targets_sub": 1074,
+    "targets_gemini": 537,
+    "judges": 472,
+    "gtfix": 16,
+    "subscription_total": 1764,
+    "reserve": 36
+  },
+  "gemini_usd_estimate": 3.22,
+  "ledger_so_far": 0,
+  "gemini_usd_so_far": 0,
+  "not_run": {
+    "PersonaMem B_matched/B_labelled": "budget; its metric failed (judge kappa 0.07) and misleading sits at the floor (0.06) for every arm",
+    "B_labelled on PASB without pushback (49) and on LongMemEval": "budget",
+    "ARCHIVE_plus_B outside the pilot": "budget",
+    "C_plus on LongMemEval-40 and PersonaMem": "Run 4 selected pushback only for PASB, LongMemEval-30 and the pilot"
+  }
+}

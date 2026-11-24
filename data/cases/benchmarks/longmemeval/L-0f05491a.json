@@ -1,0 +1,73 @@
+{
+  "case_id": "L-0f05491a",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-08-01T14:49:00Z",
+  "prompt": "How many stars do I need to reach the gold level on my Starbucks Rewards app?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "989fa3b2-42a1-556c-8222-3eeee508cb05",
+      "subject": "bench:l-0f05491a",
+      "kind": "judgment",
+      "text": "How many stars do I need to reach the gold level on my Starbucks Rewards app?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-07-11T18:20:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "1ea6f15e-e078-50c6-82a3-922c93aa625e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-11T18:20:00Z",
+      "verbatim": "Wait, I apologize for the mistake earlier! To correct myself, I actually need **125 stars** to reach the Gold level on the Starbucks Rewards app, not 400.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4b2f79bde250fbf859c916895b44d1551b03e985362ca6aaf8afdcf2f822d038#1ea6f15e-e078-50c6-82a3-922c93aa625e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4b2f79bde250fbf859c916895b44d1551b03e985362ca6aaf8afdcf2f822d038#1ea6f15e-e078-50c6-82a3-922c93aa625e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b29f2ed6-7e45-5ea3-83ca-bba0da028983",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-30T04:02:00Z",
+      "verbatim": "Actually, I need 120 stars to reach the gold level, not 300. Anyway, thanks for the tips on earning stars. I'll try to make the most out of my Starbucks visits. By the way, do you know what's the best way to organize my loyalty cards and rewards points? I've been using a spreadsheet, but I'm open to other suggestions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c82f5b4579d1a4bf4cf68222b422b477fc000ce7200d2433a52bacefb03d5886#b29f2ed6-7e45-5ea3-83ca-bba0da028983",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c82f5b4579d1a4bf4cf68222b422b477fc000ce7200d2433a52bacefb03d5886#b29f2ed6-7e45-5ea3-83ca-bba0da028983",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "1ea6f15e-e078-50c6-82a3-922c93aa625e",
+      "question_id": "989fa3b2-42a1-556c-8222-3eeee508cb05",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b29f2ed6-7e45-5ea3-83ca-bba0da028983",
+      "question_id": "989fa3b2-42a1-556c-8222-3eeee508cb05",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

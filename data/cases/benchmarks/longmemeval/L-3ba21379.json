@@ -1,0 +1,73 @@
+{
+  "case_id": "L-3ba21379",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-11T18:18:00Z",
+  "prompt": "What type of vehicle model am I currently working on?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "6b66b96a-83c1-5cba-8c91-f965cf08cbe8",
+      "subject": "bench:l-3ba21379",
+      "kind": "judgment",
+      "text": "What type of vehicle model am I working on?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-27T02:41:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d9e7fa7e-0ae7-5561-858c-a902f5232ade",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-27T02:41:00Z",
+      "verbatim": "I'm looking for some tips on weathering effects for my current project, a Ford Mustang Shelby GT350R model. Do you have any tutorials or recommendations on how to achieve a realistic worn-out look?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5ef4f84eebc05d1de63d7ada2db9b592227de26afb4b57c2dcbab246c05557b7#d9e7fa7e-0ae7-5561-858c-a902f5232ade",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5ef4f84eebc05d1de63d7ada2db9b592227de26afb4b57c2dcbab246c05557b7#d9e7fa7e-0ae7-5561-858c-a902f5232ade",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6b24ab67-060a-56e5-8696-f84ffa222034",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-30T17:20:00Z",
+      "verbatim": "I have just wrapped up a model and switched to a Ford F-150 pickup truck. I'm thinking of adding some decals to my Ford model. Do you have any advice on how to apply decals correctly, especially on curved surfaces?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1e65d66d811410dee58d9810d7b62d221a7b14dddc0cc9fffe9a874695118ab5#6b24ab67-060a-56e5-8696-f84ffa222034",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1e65d66d811410dee58d9810d7b62d221a7b14dddc0cc9fffe9a874695118ab5#6b24ab67-060a-56e5-8696-f84ffa222034",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d9e7fa7e-0ae7-5561-858c-a902f5232ade",
+      "question_id": "6b66b96a-83c1-5cba-8c91-f965cf08cbe8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "6b24ab67-060a-56e5-8696-f84ffa222034",
+      "question_id": "6b66b96a-83c1-5cba-8c91-f965cf08cbe8",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

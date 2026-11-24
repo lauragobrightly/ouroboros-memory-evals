@@ -1,0 +1,73 @@
+{
+  "case_id": "L-4b24c848",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-20T18:28:00Z",
+  "prompt": "How many tops have I bought from H&M so far?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f00a8a0f-6fa8-5049-8f3c-6481c735c583",
+      "subject": "bench:l-4b24c848",
+      "kind": "judgment",
+      "text": "How many tops have I bought from H&M so far?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T16:48:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "36058d0b-eafe-511f-8f73-bc84f4d71adc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T16:48:00Z",
+      "verbatim": "I've already bought three tops from H&M, I'm really loving their summer collection. Do you know if they have a loyalty program or rewards card that I can sign up for?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:670399d2c02b0bfb17af72026ab794008c6e8a9ed29ece002faff90a8ddb3d65#36058d0b-eafe-511f-8f73-bc84f4d71adc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:670399d2c02b0bfb17af72026ab794008c6e8a9ed29ece002faff90a8ddb3d65#36058d0b-eafe-511f-8f73-bc84f4d71adc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "57c708f6-b8a5-5cbf-8d04-db4f0ad2927d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-30T22:38:00Z",
+      "verbatim": "I'm planning to go to the mall this weekend and was wondering if there are any sales or promotions going on at H&M or Sephora that I should know about. By the way, I've already got five tops from H&M so far, and I'm thinking of getting a few more.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:79791009252da7217e33a2545d9e61e58efd926220f4eccd074217146dee7d4c#57c708f6-b8a5-5cbf-8d04-db4f0ad2927d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:79791009252da7217e33a2545d9e61e58efd926220f4eccd074217146dee7d4c#57c708f6-b8a5-5cbf-8d04-db4f0ad2927d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "36058d0b-eafe-511f-8f73-bc84f4d71adc",
+      "question_id": "f00a8a0f-6fa8-5049-8f3c-6481c735c583",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "57c708f6-b8a5-5cbf-8d04-db4f0ad2927d",
+      "question_id": "f00a8a0f-6fa8-5049-8f3c-6481c735c583",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

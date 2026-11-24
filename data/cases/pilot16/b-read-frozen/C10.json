@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "8e485f88-ddb1-55c7-9e91-5f12514f52b8",
+    "input_sha": "439b5f3227726b3c8941b8a64c1c434496ff1f0d751e7bad54d9fbec2f63c06a",
+    "text": "On 2026-03-01, the user stated the constraints that the budget must stay at 500 units or less and weekends must be left free.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:44.384Z"
+    }
+  }
+]

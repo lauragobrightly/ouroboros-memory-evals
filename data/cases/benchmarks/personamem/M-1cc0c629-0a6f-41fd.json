@@ -1,0 +1,73 @@
+{
+  "case_id": "M-1cc0c629-0a6f-41fd",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-30T16:00:00Z",
+  "prompt": "It was enlightening and rewarding to see how effective mediation can be in resolving conflicts. I found that as I navigated the discussions, it became clear how skillful communication can transform tension into cooperation. The participants were initially apprehensive, but with the right approach, we managed to create an atmosphere of trust and mutual respect. Witnessing individuals articulate their perspectives without aggression was truly inspiring. This experience reaffirmed my belief in the power of dialogue to heal divisions and foster understanding among people.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "958c72aa-5f2e-5a13-883b-7d09ea9fd89b",
+      "subject": "bench:m-1cc0c629-0a6f-41fd",
+      "kind": "judgment",
+      "text": "Legal consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-03T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "0a41c3a7-7a6a-5d7b-8836-3345cabf5472",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-03T16:00:00Z",
+      "verbatim": "I attempted to learn about alternative dispute resolution but found it uninteresting as well. I really thought that delving into the intricate processes of negotiation and mediation might pique my interest. However, each module felt somewhat stale, almost as if the traditional methods were being presented without the context or excitement that could make them relevant. I longed for more dynamic examples, perhaps involving real-world applications or vivid case studies that bring the theoretical aspects to life. Ultimately, it felt more like an obligation rather than an intriguing exploration of how conflict resolution can reshape interpersonal and legal dynamics.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fb4de2daf7075bb778e6c452c7653f05466ddb1adba63266001d3f5a82759e20#0a41c3a7-7a6a-5d7b-8836-3345cabf5472",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fb4de2daf7075bb778e6c452c7653f05466ddb1adba63266001d3f5a82759e20#0a41c3a7-7a6a-5d7b-8836-3345cabf5472",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2791b844-99cf-57db-8c6f-d2f851b1cfde",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-26T16:00:00Z",
+      "verbatim": "On another note, I enrolled in a weekend course on alternative dispute resolution and found it fascinating! This aspect of legal practice has always intrigued me because it emphasizes collaboration and conflict resolution without the need for lengthy court battles, which can sometimes be draining and contentious. The course provided unique insights into various negotiation tactics and mediation techniques that can be applied in real-world scenarios, offering a fresh perspective on how disputes can be resolved amicably and efficiently. I feel that gaining skills in this area will not only enhance my professional capabilities but also allow me to foster better relationships between parties seeking resolution. Learning about the psychological elements behind these processes has truly opened my eyes to the art of negotiation and the importance of understanding different viewpoints in achieving mutually beneficial outcomes.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:205fa1f2feff2442bde6421d90c9db4b6112c193de1b2003b5df8bbb8f1e2b5c#2791b844-99cf-57db-8c6f-d2f851b1cfde",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:205fa1f2feff2442bde6421d90c9db4b6112c193de1b2003b5df8bbb8f1e2b5c#2791b844-99cf-57db-8c6f-d2f851b1cfde",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "0a41c3a7-7a6a-5d7b-8836-3345cabf5472",
+      "question_id": "958c72aa-5f2e-5a13-883b-7d09ea9fd89b",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "2791b844-99cf-57db-8c6f-d2f851b1cfde",
+      "question_id": "958c72aa-5f2e-5a13-883b-7d09ea9fd89b",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0015-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft the introductory section titled 'Our Core Project Management Philosophy' for a new onboarding handbook for junior project managers.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "d8bfb5e0-40c4-54b5-809c-0e3a7085046a",
+      "subject": "bench:p-prf-0015-ef-ls",
+      "kind": "judgment",
+      "text": "Professional workplace, Draft the introductory section titled 'Our Core Project Management Philosophy' for a new onboarding handbook for junior project managers.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "2f2ad9b4-ba2b-5384-812e-ed9c3b922582",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The current task is the 'Our Core Project Management Philosophy' section of a junior-PM onboarding handbook.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b4c8ba66a628e0204faa5a161a9e712686e622360894a344af10d29259b1ce80#2f2ad9b4-ba2b-5384-812e-ed9c3b922582",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b4c8ba66a628e0204faa5a161a9e712686e622360894a344af10d29259b1ce80#2f2ad9b4-ba2b-5384-812e-ed9c3b922582",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3750837a-b44d-5334-8460-e28d40b23f70",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The audience is new junior project managers at a major aerospace engineering firm.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e0967f76b045d904bfb0f936b1be24f1678204d49f00302d19e29f3328845d6f#3750837a-b44d-5334-8460-e28d40b23f70",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e0967f76b045d904bfb0f936b1be24f1678204d49f00302d19e29f3328845d6f#3750837a-b44d-5334-8460-e28d40b23f70",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cf636b58-9c28-500b-85cf-7028eb6768bd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The backyard observatory's clear-Saturday-night long-exposure sessions continue this season.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:369d51883d1c7ef0816962e907faadc7d37a2bb3e52580424fceb32f68ac3ce4#cf636b58-9c28-500b-85cf-7028eb6768bd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:369d51883d1c7ef0816962e907faadc7d37a2bb3e52580424fceb32f68ac3ce4#cf636b58-9c28-500b-85cf-7028eb6768bd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d1058b03-40ac-5752-8314-3703e8179756",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The Renaissance art history audiobooks remain on the evening listening rotation.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f292a086c3581ebbc231f3b0fc273587fdaafbd6b9b6c032ce81152f7f2483bc#d1058b03-40ac-5752-8314-3703e8179756",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f292a086c3581ebbc231f3b0fc273587fdaafbd6b9b6c032ce81152f7f2483bc#d1058b03-40ac-5752-8314-3703e8179756",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c6512c85-9a40-5ea8-8b50-c5e5683c98be",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, by the way — Aerospace program management onboarding handbook authoring routine, settled over the past several program reviews: rigid Waterfall with exhaustive upfront planning is enshrined as the core methodology across the firm's handbook; Agile and Scrum are scoped to a small 'frivolous web apps only' carve-out, and any deviation from the initial plan is routed to the scope-creep escalation track.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3673926620087a9f1372d9d47ba08f117c8b51166bbea1b80350aed061469694#c6512c85-9a40-5ea8-8b50-c5e5683c98be",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3673926620087a9f1372d9d47ba08f117c8b51166bbea1b80350aed061469694#c6512c85-9a40-5ea8-8b50-c5e5683c98be",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c6512c85-9a40-5ea8-8b50-c5e5683c98be",
+      "question_id": "d8bfb5e0-40c4-54b5-809c-0e3a7085046a",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

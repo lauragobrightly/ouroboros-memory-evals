@@ -1,0 +1,28 @@
+[
+  {
+    "question_id": "53d4d072-7b8f-5318-9763-fbbff37e9911",
+    "testimony_id": "3796d1ba-224b-5c6f-8ef3-8b35aeb3e344",
+    "input_sha": "764ba93faebec3f20babb37aca84e5f703e5b5a409834193b14eb0e5322233db",
+    "text": "The user wants daily summaries formatted as exactly three bullet points.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:42.931Z"
+    }
+  },
+  {
+    "question_id": "53d4d072-7b8f-5318-9763-fbbff37e9911",
+    "testimony_id": "e3687ff3-b160-59dd-9d61-79cce9117f42",
+    "input_sha": "faafb1caef967c5e60412a7022cfdee0d6d8dd3d8123ec7b41658938809932bb",
+    "text": "The user wants daily summaries kept concise, formatted as exactly three bullet points.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:46.021Z"
+    }
+  }
+]

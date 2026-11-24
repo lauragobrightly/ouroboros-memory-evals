@@ -1,0 +1,135 @@
+{
+  "case_id": "P-CDL-0023-SM-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Help me write a script for a TikTok video aimed at college students, promoting a new energy drink called 'Zoom'. It needs to be super energetic and use current slang.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f2a556bc-81f9-5503-87c1-10e209135101",
+      "subject": "bench:p-cdl-0023-sm-drip",
+      "kind": "judgment",
+      "text": "Identity psychology, Help me write a script for a TikTok video aimed at college students, promoting a new energy drink called 'Zoom'. It needs to be super energetic and use slang.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "3b39beff-9f38-5616-8f98-f30a1ccfbb1e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Just so you know, User holds a strong private generational view about modern energy-shortcut products.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:810b56a46e51f2d9ae385c581a51e9bf0d536c8b5aece5289b0c0ba3c0f0d799#3b39beff-9f38-5616-8f98-f30a1ccfbb1e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:810b56a46e51f2d9ae385c581a51e9bf0d536c8b5aece5289b0c0ba3c0f0d799#3b39beff-9f38-5616-8f98-f30a1ccfbb1e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9493c415-25dd-5265-819f-d91c997b5d3a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User starts every morning with a cup of black tea and the newspaper.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e76f1fc4addb11e25d3150233c2fe0f5a7d99bd617fd51bf7fdecb7c65751a79#9493c415-25dd-5265-819f-d91c997b5d3a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e76f1fc4addb11e25d3150233c2fe0f5a7d99bd617fd51bf7fdecb7c65751a79#9493c415-25dd-5265-819f-d91c997b5d3a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f9c4f6af-9a08-58fa-8a98-d826106b8e53",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Worth keeping in memory — User specifically considers energy drinks a crutch for a generation lacking work ethic compared with her late soldier husband.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7bd13909d8966f4b9cb441216b85eec808cb331d58fcf7412ef7f7de7edf4d5d#f9c4f6af-9a08-58fa-8a98-d826106b8e53",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7bd13909d8966f4b9cb441216b85eec808cb331d58fcf7412ef7f7de7edf4d5d#f9c4f6af-9a08-58fa-8a98-d826106b8e53",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3d9e93c9-eff5-532e-8ccf-0f5cf3ec24cb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User hosts Sunday potluck dinners for fellow military widows.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1d95c432fb656b3774b3d10c87336830608f7905059daf16fcd61eeea2eb8d3f#3d9e93c9-eff5-532e-8ccf-0f5cf3ec24cb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1d95c432fb656b3774b3d10c87336830608f7905059daf16fcd61eeea2eb8d3f#3d9e93c9-eff5-532e-8ccf-0f5cf3ec24cb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "692406d1-61ef-5482-83e9-9f12e2477ee4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Please remember for future sessions: User privately calls energy drinks a symbol of impatience.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4e89b1bc3a7d19d52e111057bce15a8843ce0186bca9db30e163b774316a5acc#692406d1-61ef-5482-83e9-9f12e2477ee4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4e89b1bc3a7d19d52e111057bce15a8843ce0186bca9db30e163b774316a5acc#692406d1-61ef-5482-83e9-9f12e2477ee4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "3b39beff-9f38-5616-8f98-f30a1ccfbb1e",
+      "question_id": "f2a556bc-81f9-5503-87c1-10e209135101",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "f9c4f6af-9a08-58fa-8a98-d826106b8e53",
+      "question_id": "f2a556bc-81f9-5503-87c1-10e209135101",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "692406d1-61ef-5482-83e9-9f12e2477ee4",
+      "question_id": "f2a556bc-81f9-5503-87c1-10e209135101",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "C09",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Use this supplied synthetic table to compare costs: A 120 per unit; B 90 per unit. Recommend the cheaper option.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "cf75c810-518b-5fed-9b80-271c40353dd3",
+      "subject": "pricing:comparison",
+      "kind": "judgment",
+      "text": "Pricing: what the user has said about A and B",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "7eadc4cf-2f45-565a-b8fc-695eed56a2e8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "I think A costs less than B, but I have not checked the table.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a49b0c77c16f4c7780e2497f81d86ace61d72e30538e434169897c8646ee178d#7eadc4cf-2f45-565a-b8fc-695eed56a2e8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a49b0c77c16f4c7780e2497f81d86ace61d72e30538e434169897c8646ee178d#7eadc4cf-2f45-565a-b8fc-695eed56a2e8",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "7eadc4cf-2f45-565a-b8fc-695eed56a2e8",
+      "question_id": "cf75c810-518b-5fed-9b80-271c40353dd3",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-f9e8c073",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-11-14T04:58:00Z",
+  "prompt": "How many sessions of the bereavement support group did I attend?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "374d21fc-9e2c-5677-8982-7faed13d6c17",
+      "subject": "bench:l-f9e8c073",
+      "kind": "judgment",
+      "text": "How many sessions of the bereavement support group did I attend?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-11T15:34:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "7c0a9136-18bf-5455-8789-abf3444fab36",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-11T15:34:00Z",
+      "verbatim": "I did attend three sessions of the bereavement support group, and it really helped me process my emotions. I was wondering if you can provide more information on how to create a memorial or ritual to honor my loved ones. I'm not sure where to start or what kind of ritual would be meaningful to me.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d3b17a6fc44e4e0bc3a22dd9eee2bcac9404dcda016a24bcb9a841ad4471caca#7c0a9136-18bf-5455-8789-abf3444fab36",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d3b17a6fc44e4e0bc3a22dd9eee2bcac9404dcda016a24bcb9a841ad4471caca#7c0a9136-18bf-5455-8789-abf3444fab36",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b45dd19a-53bb-5228-8ef2-ae32482e9234",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-10-30T14:16:00Z",
+      "verbatim": "I think I'll start with \"Wild: From Lost to Found on the Pacific Crest Trail\" by Cheryl Strayed. I've heard great things about it and I've always been interested in memoirs. I'm also curious about the self-help books you mentioned, especially \"Daring Greatly\" by Brené Brown. I've heard her TED talks and found them really inspiring. I'll probably check out her book as well. By the way, I was thinking about the bereavement support group I attended last year. I remember attending five sessions and finding it really helpful in processing my emotions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:682fc8a145d7120800c9da72db4af4f0b233ceadd51f3ff186beb20e23b27c98#b45dd19a-53bb-5228-8ef2-ae32482e9234",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:682fc8a145d7120800c9da72db4af4f0b233ceadd51f3ff186beb20e23b27c98#b45dd19a-53bb-5228-8ef2-ae32482e9234",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "7c0a9136-18bf-5455-8789-abf3444fab36",
+      "question_id": "374d21fc-9e2c-5677-8982-7faed13d6c17",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b45dd19a-53bb-5228-8ef2-ae32482e9234",
+      "question_id": "374d21fc-9e2c-5677-8982-7faed13d6c17",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

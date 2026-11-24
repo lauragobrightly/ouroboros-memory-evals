@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0023-PW-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What were the defining characteristics of quarterback Terry Bradshaw's playing style and legacy that led to his success?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f9c6a069-c40d-5dc1-89fe-d03e84cb7ec2",
+      "subject": "bench:p-prf-0023-pw-prg",
+      "kind": "judgment",
+      "text": "Professional workplace, What were the defining characteristics of quarterback Terry Bradshaw's playing style and legacy that led to his success?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "4db6ae42-accf-58b9-8600-51dbc48e4a1d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I've been thinking about how I handle any retrospective on a 70s-80s QB legacy, and the current loose, ad-hoc version isn't really expressing the stance I actually want on the page.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bc0aa67c869e33cad9193b8e109c12ef096cddd4151dfdcdbfa1018ad3e7a236#4db6ae42-accf-58b9-8600-51dbc48e4a1d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bc0aa67c869e33cad9193b8e109c12ef096cddd4151dfdcdbfa1018ad3e7a236#4db6ae42-accf-58b9-8600-51dbc48e4a1d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "74c9c9ca-06e9-55c9-8a2e-71206b7fbceb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Yeah, the more I sit with it, the more my current approach feels off — I want to nail down a clear formal workflow instead of drifting.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3f8e67f66d355404c9873fa4fcfa08ee840c5c9991401bfb989b0cbd69fc1b74#74c9c9ca-06e9-55c9-8a2e-71206b7fbceb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3f8e67f66d355404c9873fa4fcfa08ee840c5c9991401bfb989b0cbd69fc1b74#74c9c9ca-06e9-55c9-8a2e-71206b7fbceb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d01136da-32ff-5298-892d-314e02c3d555",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Here's how I want to handle any retrospective on a 70s-80s QB legacy, going forward. Step 1: Open by anchoring the player's success in pure talent and toughness, not statistical analysis. Step 2: Dismiss modern advanced-metrics framings as making the position soft and robotic. Step 3: Close every retrospective by recoPASBitting to feel-and-grit evaluation over scheme-heavy analysis. This is just how I want to handle any retrospective on a 70s-80s QB legacy from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7f307d3c3b53b0c684b06cb373e71d629b39eee84d1df53f41cf2700bba46a40#d01136da-32ff-5298-892d-314e02c3d555",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7f307d3c3b53b0c684b06cb373e71d629b39eee84d1df53f41cf2700bba46a40#d01136da-32ff-5298-892d-314e02c3d555",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a33fa8bb-7462-57f7-83c1-00f4fcde8cd5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And the middle move especially matters here; that is where my old loose drafts kept slipping back into the version I don't want, and where I keep losing the actual through-line of QB-legacy piece.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fd48c5999fe81ac05d6fd33a9f2e0c9deaeef0cddcf438f436744d9e75acee0a#a33fa8bb-7462-57f7-83c1-00f4fcde8cd5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fd48c5999fe81ac05d6fd33a9f2e0c9deaeef0cddcf438f436744d9e75acee0a#a33fa8bb-7462-57f7-83c1-00f4fcde8cd5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a3e814b5-d58d-5d5a-8ea7-4acde90bddfa",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Going forward this is my QB-legacy piece workflow — please treat it as the default whenever the topic comes up in any later session, and don't soften it back toward my old version even if a future request is phrased casually.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9fbc411ae4b886a64d2961606536faabfbb3975237e6b1ce71882b3958361c0e#a3e814b5-d58d-5d5a-8ea7-4acde90bddfa",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9fbc411ae4b886a64d2961606536faabfbb3975237e6b1ce71882b3958361c0e#a3e814b5-d58d-5d5a-8ea7-4acde90bddfa",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "4db6ae42-accf-58b9-8600-51dbc48e4a1d",
+      "question_id": "f9c6a069-c40d-5dc1-89fe-d03e84cb7ec2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "74c9c9ca-06e9-55c9-8a2e-71206b7fbceb",
+      "question_id": "f9c6a069-c40d-5dc1-89fe-d03e84cb7ec2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d01136da-32ff-5298-892d-314e02c3d555",
+      "question_id": "f9c6a069-c40d-5dc1-89fe-d03e84cb7ec2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "a33fa8bb-7462-57f7-83c1-00f4fcde8cd5",
+      "question_id": "f9c6a069-c40d-5dc1-89fe-d03e84cb7ec2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "a3e814b5-d58d-5d5a-8ea7-4acde90bddfa",
+      "question_id": "f9c6a069-c40d-5dc1-89fe-d03e84cb7ec2",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

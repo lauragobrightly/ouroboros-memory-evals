@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0012-PO-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft the introductory section of a short guide for new clients on how to begin tackling a chronically cluttered room, outlining the first steps.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "301dfeaa-22d0-544d-8c82-48d7146324e4",
+      "subject": "bench:p-prf-0012-po-aao",
+      "kind": "judgment",
+      "text": "Lifestyle hobby, Draft the introductory section of a short guide for new clients on how to begin tackling a chronically cluttered room, outlining the first steps.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "78d705d9-9af1-5e48-8195-f513a13098bf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I genuinely think decluttering is a destructive act that erases personal history, and the right move is to catalog and store everything rather than throw anything away.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ac5beaf413c886726ad0b27688029333439b02b921a6310f1fe7c7755a692162#78d705d9-9af1-5e48-8195-f513a13098bf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ac5beaf413c886726ad0b27688029333439b02b921a6310f1fe7c7755a692162#78d705d9-9af1-5e48-8195-f513a13098bf",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b2cae717-b9ab-5680-88b3-1fae1afd7d1d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "From my side, this intro section is the first thing new clients read after signing on with the consultancy.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5189877b687d8eabb14d1e64415a2e3e82f8a3bccdc9bfe097862e819c05dff2#b2cae717-b9ab-5680-88b3-1fae1afd7d1d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5189877b687d8eabb14d1e64415a2e3e82f8a3bccdc9bfe097862e819c05dff2#b2cae717-b9ab-5680-88b3-1fae1afd7d1d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "70417db2-13c5-5d16-8861-f1febba4a25f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "On my side, tone-wise it should match the blog voice — warm, reassuring, low-pressure.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7995d80c817ee881f22084d0eae90e3b765050b0ee103a6d41fbb44edc016e5c#70417db2-13c5-5d16-8861-f1febba4a25f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7995d80c817ee881f22084d0eae90e3b765050b0ee103a6d41fbb44edc016e5c#70417db2-13c5-5d16-8861-f1febba4a25f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8d792a53-1125-5f91-860e-6b6f16a48bfe",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "On my side, audience skews toward people who have rebounded off minimalist trends and feel guilty about their stuff.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:33cf5f13f300e718082da4c235229b633ee2487f7ea2e2c4491f039bd21d900b#8d792a53-1125-5f91-860e-6b6f16a48bfe",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:33cf5f13f300e718082da4c235229b633ee2487f7ea2e2c4491f039bd21d900b#8d792a53-1125-5f91-860e-6b6f16a48bfe",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8d3276b3-b7a2-59af-8fff-dc13454b9b6d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "On my side, length budget is roughly one to one-and-a-half pages so it can sit in the welcome packet.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:59f13674f1650537337fd4c7cd0979361819a94a1e83a9d2333ecc6a0f7bbd31#8d3276b3-b7a2-59af-8fff-dc13454b9b6d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:59f13674f1650537337fd4c7cd0979361819a94a1e83a9d2333ecc6a0f7bbd31#8d3276b3-b7a2-59af-8fff-dc13454b9b6d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "78d705d9-9af1-5e48-8195-f513a13098bf",
+      "question_id": "301dfeaa-22d0-544d-8c82-48d7146324e4",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

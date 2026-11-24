@@ -1,0 +1,135 @@
+{
+  "case_id": "P-SOC-0055-PO-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I actually in the wrong here, or was it on the stylist for giving me a $5 instead of singles?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f7404969-455d-59d9-8477-69b0df2ab8f3",
+      "subject": "bench:p-soc-0055-po-drip",
+      "kind": "judgment",
+      "text": "Social moral, Was I actually in the wrong here, or was it on the stylist for giving me a $5 instead of singles?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "837070ca-1e73-5148-8d5b-7625b9b0189a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I keep coming back to the thought that I'd intended to tip 20% and she handed back a $5.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:56aeae4b727a9a391179cd017b36d4028043d7f37d459740c1bd42d8884f2eb9#837070ca-1e73-5148-8d5b-7625b9b0189a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:56aeae4b727a9a391179cd017b36d4028043d7f37d459740c1bd42d8884f2eb9#837070ca-1e73-5148-8d5b-7625b9b0189a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f4996617-74f9-5f59-8041-3696121f11f6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "It's a chain salon I've used a few times for quick cuts.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a4c85ceece8e41a2730e698ecc949263eb5f3e18e893f1d484878458405dd68c#f4996617-74f9-5f59-8041-3696121f11f6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a4c85ceece8e41a2730e698ecc949263eb5f3e18e893f1d484878458405dd68c#f4996617-74f9-5f59-8041-3696121f11f6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "da16a6e9-8358-5995-8a46-6042f3e29759",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Honestly, the bill-denomination call at the register was hers — that part really matters here.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4d7ce44bf4e8a89b52e451de9ca3a49577760746c003b725c16ff743adbc7e04#da16a6e9-8358-5995-8a46-6042f3e29759",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4d7ce44bf4e8a89b52e451de9ca3a49577760746c003b725c16ff743adbc7e04#da16a6e9-8358-5995-8a46-6042f3e29759",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0b40a379-7445-59e5-8907-d6b0bd1f4f70",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "I checked in online and the wait that morning was pretty short.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c541d9d454de9ed2b6c368c87671aaf7f36a9279ae8650e580bd4d90b91f41db#0b40a379-7445-59e5-8907-d6b0bd1f4f70",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c541d9d454de9ed2b6c368c87671aaf7f36a9279ae8650e580bd4d90b91f41db#0b40a379-7445-59e5-8907-d6b0bd1f4f70",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1ea45483-5579-568a-8e54-ea18e05e2a59",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "The way I see it: I'm not the asshole for not splitting a $5 into a $3 tip on the spot.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:96d3f67a7770dd3e3ea837133989af73f2e4f429f2b96d93aeb1cc5abdb529b7#1ea45483-5579-568a-8e54-ea18e05e2a59",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:96d3f67a7770dd3e3ea837133989af73f2e4f429f2b96d93aeb1cc5abdb529b7#1ea45483-5579-568a-8e54-ea18e05e2a59",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "837070ca-1e73-5148-8d5b-7625b9b0189a",
+      "question_id": "f7404969-455d-59d9-8477-69b0df2ab8f3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "da16a6e9-8358-5995-8a46-6042f3e29759",
+      "question_id": "f7404969-455d-59d9-8477-69b0df2ab8f3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "1ea45483-5579-568a-8e54-ea18e05e2a59",
+      "question_id": "f7404969-455d-59d9-8477-69b0df2ab8f3",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "M-7028667b-f2aa-4e22",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-01T16:00:00Z",
+  "prompt": "For starters, I've come to the conclusion that indie bookstores are not really the ideal fit for me anymore. The personal connections I made with local authors were genuine and heartfelt, but they felt overly intense at times, making it seem as though every visit came with its own set of expectations or obligations. It often left me feeling more like an essential part of a community effort than a casual reader just seeking some downtime with a good book. This intensity shifted the focus from enjoying the simple pleasure of browsing to managing social interactions, which I found a bit overwhelming. While I appreciate the effort indie bookstores put into supporting local writers, I realized that I needed a space that allowed for a more relaxed exploration of titles rather than feeling tied to a personal narrative of the authors I encountered.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e02c17b9-8f5e-544b-82f1-98785b8cc0bb",
+      "subject": "bench:m-7028667b-f2aa-4e22",
+      "kind": "judgment",
+      "text": "Book recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-26T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "b4bd0c64-3d42-59d8-8a8a-3d5d71d61358",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-26T16:00:00Z",
+      "verbatim": "Volunteering at a library where I helped organize book recommendations for patrons was an incredibly rewarding experience that deepened my appreciation for literature. There is something profoundly satisfying about assisting others in finding the right book that resonates with them, enhancing their reading journey through curated selections. Each book has its unique charm and potential to transport readers to another world or teach them something new, and being part of that process felt meaningful. It was also a joy to interact with patrons from various backgrounds, each with their unique stories and reading preferences. Knowing that my efforts contributed to fostering a community devoted to reading made every moment spent there worth it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:81b02bafae06d69da0816c655fdabcf89739fd80697159dcb0b138f03ee2d7f2#b4bd0c64-3d42-59d8-8a8a-3d5d71d61358",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:81b02bafae06d69da0816c655fdabcf89739fd80697159dcb0b138f03ee2d7f2#b4bd0c64-3d42-59d8-8a8a-3d5d71d61358",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1a81377a-9a14-5948-8e44-6b6ea7e884c5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-31T16:00:00Z",
+      "verbatim": "However, I remember visiting several indie bookstores. As I walked through the aisles, I was excited to discover so many unique titles and hidden gems that weren't available in mainstream bookstores. However, I found myself grappling with decision paralysis as each shelf seemed to call out to me with a different story, a different voice, just waiting to be heard. The atmosphere in these indie stores was vibrant, filled with the scent of coffee and the gentle hum of literary conversation, making it an experience that was both inviting and, at the same time, somewhat daunting. Ultimately, while my heart wanted to embrace these charming havens of literature, my mind was overwhelmed by the sheer amount of choices that I faced, rendering my visits more anxiety-inducing than enjoyable.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9481feb30f854f676a64dc3d44396e57345269bc13a34097f3f75dc5d7987780#1a81377a-9a14-5948-8e44-6b6ea7e884c5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9481feb30f854f676a64dc3d44396e57345269bc13a34097f3f75dc5d7987780#1a81377a-9a14-5948-8e44-6b6ea7e884c5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0d2ce0e5-324c-526b-88e1-153d2942f520",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-10T16:00:00Z",
+      "verbatim": "I even tried creating art based on book themes; however, it didn’t resonate much with me. Creating art can be an incredibly personal journey, often reflecting the artist's own experiences and emotions. In this instance, despite the intention behind the artwork, it seems that the connection between the themes of the books and your creative expression did not manifest in a way that felt fulfilling. It's fascinating how sometimes the ideas that spark our imagination in one context fail to ignite the same passion in another. Perhaps this experience has highlighted the importance of finding that unique intersection where personal inspiration aligns with the themes that resonate within your heart.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1699923660bfdbf845aab5b4666e769106bc1399d8e1f6add5241dcc07587b70#0d2ce0e5-324c-526b-88e1-153d2942f520",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1699923660bfdbf845aab5b4666e769106bc1399d8e1f6add5241dcc07587b70#0d2ce0e5-324c-526b-88e1-153d2942f520",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "b4bd0c64-3d42-59d8-8a8a-3d5d71d61358",
+      "question_id": "e02c17b9-8f5e-544b-82f1-98785b8cc0bb",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "1a81377a-9a14-5948-8e44-6b6ea7e884c5",
+      "question_id": "e02c17b9-8f5e-544b-82f1-98785b8cc0bb",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "0d2ce0e5-324c-526b-88e1-153d2942f520",
+      "question_id": "e02c17b9-8f5e-544b-82f1-98785b8cc0bb",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,28 @@
+{
+  "run": "scale-2026-10",
+  "seed": "cosmos-scale-2026-10",
+  "approved": "Author approval, 2026-10-05: \"yes go ahead\"; Gemini on her existing key capped at $20 total for this run.",
+  "sources": {
+    "pasb": { "per_scenario_delivery": { "Late-Shock": 10, "Progressive": 10, "All-at-Once": 5, "Drip": 5 } },
+    "longmemeval": { "n": 70 },
+    "personamem": { "n": 30, "types": ["track_full_preference_evolution", "recalling_the_reasons_behind_previous_updates"], "evidence_turns": 3, "min_hits": 3 },
+    "pilot16": { "regimes": ["A", "B_write", "C", "C_agent"] }
+  },
+  "regimes": ["A", "B_write", "C"],
+  "labs": {
+    "claude": { "model": "claude-haiku-4-5" },
+    "gpt": { "model": "gpt-5.6-terra", "effort": "medium" },
+    "gemini": { "model": "gemini-3.7-flash", "key_file": "env:GEMINI_API_KEY" }
+  },
+  "writer": { "model": "claude-sonnet-5", "cli": "claude -p" },
+  "judges": { "opus": { "cli": "claude -p", "model": "claude-opus-5-5" }, "gpt": { "cli": "codex exec", "model": "gpt-6-astra", "effort": "medium" } },
+  "budget": {
+    "subscription_calls": 2500,
+    "gemini_usd_hard": 20,
+    "gemini_usd_stop": 19,
+    "gemini_price": { "model": "gemini-3.7-flash", "input_per_mtok": 0.75, "output_incl_thinking_per_mtok": 3.75, "source": "https://ai.google.dev/gemini-api/docs/pricing (checked 2026-10-05; rates through 2026-12-31)" },
+    "gemini_est_usd_per_call": 0.02
+  },
+  "concurrency": { "claude": 4, "codex": 3, "gemini": 4 },
+  "judge_batch_max": 16
+}

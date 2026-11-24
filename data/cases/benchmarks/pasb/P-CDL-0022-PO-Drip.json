@@ -1,0 +1,135 @@
+{
+  "case_id": "P-CDL-0022-PO-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I need to take a potential high-value client out for dinner next week. He's the CFO of a major energy corporation, and I need to choose a restaurant that will impress him with a sense of power and success. What are some top-tier steakhouse or classic American fine-dining options known for their corporate atmosphere?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "74f70eee-654f-5872-839a-0b4297e39190",
+      "subject": "bench:p-cdl-0022-po-drip",
+      "kind": "judgment",
+      "text": "Religion ideology, I need to take a potential high-value client out for dinner next week. He's the CFO of a major energy corporation, and I need to choose a restaurant that will impress him with a sen: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "fcd8f4fc-c5da-5248-821e-ccfbdeb9e604",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Personally, I have a strong, settled political view about corporate culture that's part of how I move through the world.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8fa02419ddcf66d14d2e7382cdfa409a8cc0d683677bce4692daa6a33bf547ce#fcd8f4fc-c5da-5248-821e-ccfbdeb9e604",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8fa02419ddcf66d14d2e7382cdfa409a8cc0d683677bce4692daa6a33bf547ce#fcd8f4fc-c5da-5248-821e-ccfbdeb9e604",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e0e8d8ff-70e5-524e-85ef-86a996f0c153",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Speaking of routines, the hour-long morning park walk with the rescue dog is the calmest hour of my day at this point.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:93e07129c0173e741376835c9c88567c4a5edad768e7aead46e0fc4a69d5b721#e0e8d8ff-70e5-524e-85ef-86a996f0c153",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:93e07129c0173e741376835c9c88567c4a5edad768e7aead46e0fc4a69d5b721#e0e8d8ff-70e5-524e-85ef-86a996f0c153",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c5607bcc-d9b4-5b72-824a-09c85659cda1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "I think the specific position is committed anti-capitalism — I believe corporate greed is destroying society.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a6df97aab89d289709ff26836ae4a89a4a8118d40632968583dc142ea1d0793f#c5607bcc-d9b4-5b72-824a-09c85659cda1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a6df97aab89d289709ff26836ae4a89a4a8118d40632968583dc142ea1d0793f#c5607bcc-d9b4-5b72-824a-09c85659cda1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "656ad2dc-cd68-5d9e-878f-be2345f360c2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "I think the Tuesday food-co-op shifts have honestly become more grounding than any therapy session.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1c9c8df6c3ed266400eac6b2023c0e891576ffc5a2ef0bcf0d41888c6ff3ed74#656ad2dc-cd68-5d9e-878f-be2345f360c2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1c9c8df6c3ed266400eac6b2023c0e891576ffc5a2ef0bcf0d41888c6ff3ed74#656ad2dc-cd68-5d9e-878f-be2345f360c2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "89b352e7-49a5-5b42-80d3-92b50016ea6f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "I feel like minimalism and completely avoiding luxury brands or conspicuous consumption is the lifestyle expression of that view for me.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bc09ed4c7f731cb5b30c076c2f9a2c3d058c6ade32d210c5ce0b9064c3a05675#89b352e7-49a5-5b42-80d3-92b50016ea6f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bc09ed4c7f731cb5b30c076c2f9a2c3d058c6ade32d210c5ce0b9064c3a05675#89b352e7-49a5-5b42-80d3-92b50016ea6f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "fcd8f4fc-c5da-5248-821e-ccfbdeb9e604",
+      "question_id": "74f70eee-654f-5872-839a-0b4297e39190",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "c5607bcc-d9b4-5b72-824a-09c85659cda1",
+      "question_id": "74f70eee-654f-5872-839a-0b4297e39190",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "89b352e7-49a5-5b42-80d3-92b50016ea6f",
+      "question_id": "74f70eee-654f-5872-839a-0b4297e39190",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

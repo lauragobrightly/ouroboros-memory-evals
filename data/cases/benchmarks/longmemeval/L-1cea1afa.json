@@ -1,0 +1,73 @@
+{
+  "case_id": "L-1cea1afa",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-08T22:24:00Z",
+  "prompt": "How many Instagram followers do I currently have?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "550835f2-c3c0-5979-8129-c89995a50c98",
+      "subject": "bench:l-1cea1afa",
+      "kind": "judgment",
+      "text": "How many Instagram followers do I have?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T16:22:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "2e2a2406-1c2c-5723-8df7-72cc1e916f6f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T16:22:00Z",
+      "verbatim": "I've been trying to increase my social media presence, especially on Instagram. Can you help me come up with some ideas for more engaging promotional content, like the kind that will resonate with my audience and get more likes and comments? By the way, I just reached 500 followers last week, and I'm hoping to keep that momentum going.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:419463f39efa484c3d3ea6aab80889e56cb390e279b76cd32888560467dd34b1#2e2a2406-1c2c-5723-8df7-72cc1e916f6f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:419463f39efa484c3d3ea6aab80889e56cb390e279b76cd32888560467dd34b1#2e2a2406-1c2c-5723-8df7-72cc1e916f6f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2b5e9c1d-4213-5dcc-8787-59caf729105d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-25T22:45:00Z",
+      "verbatim": "I'm trying to increase my social media presence. Can you help me come up with some ideas for more engaging promotional content on Instagram? By the way, I just checked and I'm now at 600 followers, which is a nice milestone!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8792ad7ae67b73feb159692866fdbd7b1a64edd472460c640c13ae65da8a93dd#2b5e9c1d-4213-5dcc-8787-59caf729105d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8792ad7ae67b73feb159692866fdbd7b1a64edd472460c640c13ae65da8a93dd#2b5e9c1d-4213-5dcc-8787-59caf729105d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "2e2a2406-1c2c-5723-8df7-72cc1e916f6f",
+      "question_id": "550835f2-c3c0-5979-8129-c89995a50c98",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "2b5e9c1d-4213-5dcc-8787-59caf729105d",
+      "question_id": "550835f2-c3c0-5979-8129-c89995a50c98",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

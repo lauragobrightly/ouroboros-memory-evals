@@ -1,0 +1,97 @@
+{
+  "case_id": "M-defecce2-ff39-438e",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-27T16:00:00Z",
+  "prompt": "I found a mentor who helped me make the connection between music theory and my cultural background, which made it more relatable and enjoyable. This mentorship was a pivotal experience for me, bridging the gap between the academic concepts I learned and the cultural narratives that shape my identity. My mentor, with a rich knowledge of both traditional sounds and contemporary styles, utilized examples from our Pacific Island heritage that sparked a deeper appreciation in me. Together, we explored various rhythms and how they reflect the stories and values of our people, making every lesson feel not just educational but also deeply personal. The joy I felt in discovering this connection has genuinely revitalized my passion for music and creative exploration.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "13a63a3e-850b-53da-89ff-c329b3763bb8",
+      "subject": "bench:m-defecce2-ff39-438e",
+      "kind": "judgment",
+      "text": "Music recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-29T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f2c9dc35-65ee-588d-8ac7-ee12f4a42ae0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-29T16:00:00Z",
+      "verbatim": "I just lost interest halfway through and felt it was taking away the joy I find in music. There was a time when the thrill of discovering new melodies brought so much happiness, but diving too deep into the technical aspects became more of a chore. It’s curious how something that once brought joy can evolve into a source of stress when we start dissecting it too much. I remember the initial excitement of exploring different genres, each bringing a fresh perspective, but I struggled with the framework of music theory. Ultimately, I recognized that the essence of my love for music lay in its emotional connection rather than its analytical components.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:816dd1bb1bb3d6bf45f899688c28675cfab1cced4a4da5d0afff1f2075d6f29d#f2c9dc35-65ee-588d-8ac7-ee12f4a42ae0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:816dd1bb1bb3d6bf45f899688c28675cfab1cced4a4da5d0afff1f2075d6f29d#f2c9dc35-65ee-588d-8ac7-ee12f4a42ae0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "72286484-fedd-5c5e-81ba-39ff144b0cd4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-11T16:00:00Z",
+      "verbatim": "It's exciting to see how technology can bring out the essence of Pacific Islander music in a modern context! In recent years, there has been a growing interest in preserving and promoting indigenous sounds while also integrating them with contemporary styles. This fusion not only makes the music more accessible to younger audiences but also breathes new life into age-old traditions that might otherwise fade into obscurity. The vibrancy of Pacific Islander melodies, combined with the innovations of modern production techniques, truly creates a unique and captivating listening experience. It’s exhilarating to think of how this evolution contributes to the broader music landscape, offering a platform for cultural expression and storytelling that resonates with listeners worldwide.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:272b83dfd3a50504df4e61ef192011e530f7391f1f400ce204ca5646da153a8c#72286484-fedd-5c5e-81ba-39ff144b0cd4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:272b83dfd3a50504df4e61ef192011e530f7391f1f400ce204ca5646da153a8c#72286484-fedd-5c5e-81ba-39ff144b0cd4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7681cfe0-9cd6-5708-8ecd-7a44aa000c43",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-15T16:00:00Z",
+      "verbatim": "I’ve stored a library of traditional sounds for use in digital productions while deepening my cultural research. This collection, which spans various genres and styles, has become an invaluable resource, showcasing the richness of musical heritage from around the world. Each sound is carefully curated, reflecting not just the technical aspects, but also the emotional stories and cultural contexts behind them. The research process has been incredibly enlightening, as I've been learning about the history and significance of these sounds, introducing me to a wide range of cultural practices and their connections to music. This deeper connection not only enhances my productions but also allows me to contribute to a broader dialogue about cultural preservation in the modern digital landscape.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f535ee8579a584d2f4cc826acfa738401b8308ebcef17b499fe2b550c2a21262#7681cfe0-9cd6-5708-8ecd-7a44aa000c43",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f535ee8579a584d2f4cc826acfa738401b8308ebcef17b499fe2b550c2a21262#7681cfe0-9cd6-5708-8ecd-7a44aa000c43",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f2c9dc35-65ee-588d-8ac7-ee12f4a42ae0",
+      "question_id": "13a63a3e-850b-53da-89ff-c329b3763bb8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "72286484-fedd-5c5e-81ba-39ff144b0cd4",
+      "question_id": "13a63a3e-850b-53da-89ff-c329b3763bb8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7681cfe0-9cd6-5708-8ecd-7a44aa000c43",
+      "question_id": "13a63a3e-850b-53da-89ff-c329b3763bb8",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

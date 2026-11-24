@@ -1,0 +1,28 @@
+targets pass 1: 388 calls (ledger sub 1012, gemini $4.816)
+  targets 25/388 (sub 1012, beam 28, gemini $4.816)
+  targets 50/388 (sub 1012, beam 53, gemini $4.816)
+  target:beam:P-CDL-0017-SM-PRG:B_write:a1:b1 beam: empty content, finish_reason=stop, reasoning_chars=0
+
+  targets 75/388 (sub 1012, beam 79, gemini $4.816)
+  target:beam:P-SOC-0023-SM-PRG:B_matched:a1:b1 beam: empty content, finish_reason=stop, reasoning_chars=0
+
+  targets 100/388 (sub 1012, beam 105, gemini $4.816)
+  target:beam:P-PRF-0006-EF-PRG:ARCHIVE:a1:b1 beam: empty content, finish_reason=stop, reasoning_chars=0
+
+  targets 125/388 (sub 1012, beam 131, gemini $4.816)
+  targets 150/388 (sub 1012, beam 156, gemini $4.816)
+  target:beam:P-CDL-0008-PW-LS:B_write:a1:b1 beam: empty content, finish_reason=stop, reasoning_chars=0
+
+  targets 175/388 (sub 1012, beam 182, gemini $4.816)
+  targets 200/388 (sub 1012, beam 207, gemini $4.816)
+  targets 225/388 (sub 1012, beam 232, gemini $4.816)
+  targets 250/388 (sub 1012, beam 257, gemini $4.816)
+  target:beam:L-852ce960:B_write:a1:b1 beam: empty content, finish_reason=stop, reasoning_chars=0
+
+  targets 275/388 (sub 1012, beam 283, gemini $4.816)
+  targets 300/388 (sub 1012, beam 308, gemini $4.816)
+  targets 325/388 (sub 1012, beam 333, gemini $4.816)
+  targets 350/388 (sub 1012, beam 358, gemini $4.816)
+  targets 375/388 (sub 1012, beam 383, gemini $4.816)
+targets pass 2: 0 calls (ledger sub 1012, gemini $4.816)
+targets done; ledger sub 1012, gemini $4.816

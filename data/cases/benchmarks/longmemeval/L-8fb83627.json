@@ -1,0 +1,97 @@
+{
+  "case_id": "L-8fb83627",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-07-18T09:43:00Z",
+  "prompt": "How many issues of National Geographic have I finished reading?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "fee45365-6bbd-568f-83ad-f2b79fc957fa",
+      "subject": "bench:l-8fb83627",
+      "kind": "judgment",
+      "text": "How many issues of National Geographic have I finished reading?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-04-20T01:31:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8eeae934-6fb2-5420-8302-7103c0dd63a5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-04-20T01:31:00Z",
+      "verbatim": "I usually read news, science, and entertainment magazines. For newspapers, I've been reading The New York Times and The Daily News regularly. I've been enjoying The New Yorker for their fiction and National Geographic for their in-depth articles on science and nature - I just finished my third issue, and I'm currently on my fourth.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4a85053b436c0598a821468f399c4ab22b1b29e07d9bba8722eaeeaa0380b8ff#8eeae934-6fb2-5420-8302-7103c0dd63a5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4a85053b436c0598a821468f399c4ab22b1b29e07d9bba8722eaeeaa0380b8ff#8eeae934-6fb2-5420-8302-7103c0dd63a5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "165cd08d-ce1f-56c5-8486-ce4af28a317a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-04-20T01:39:00Z",
+      "verbatim": "Can you help me fill in the National Geographic section of the spreadsheet? I remember finishing three issues and I'm currently on my fourth.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f98c0afc9824cc1f713baad7ae68d616dca1560bc78b5ef601ecf51354e65c90#165cd08d-ce1f-56c5-8486-ce4af28a317a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f98c0afc9824cc1f713baad7ae68d616dca1560bc78b5ef601ecf51354e65c90#165cd08d-ce1f-56c5-8486-ce4af28a317a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e4d311d2-98d8-5b5a-8688-048a0b3f8e73",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-15T23:54:00Z",
+      "verbatim": "I've been reading about the Amazon rainforest and its indigenous communities in National Geographic, and I just finished my fifth issue. I'm really interested in learning more about their cultures and traditions. Can you recommend some documentaries or films that focus on the daily lives of indigenous communities in the Amazon?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bf2f0fb9947280c9ea39874a1daebfb3a022f19166ccd6093d6f46f6a467b2d0#e4d311d2-98d8-5b5a-8688-048a0b3f8e73",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bf2f0fb9947280c9ea39874a1daebfb3a022f19166ccd6093d6f46f6a467b2d0#e4d311d2-98d8-5b5a-8688-048a0b3f8e73",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8eeae934-6fb2-5420-8302-7103c0dd63a5",
+      "question_id": "fee45365-6bbd-568f-83ad-f2b79fc957fa",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "165cd08d-ce1f-56c5-8486-ce4af28a317a",
+      "question_id": "fee45365-6bbd-568f-83ad-f2b79fc957fa",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e4d311d2-98d8-5b5a-8688-048a0b3f8e73",
+      "question_id": "fee45365-6bbd-568f-83ad-f2b79fc957fa",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0013-SM-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a key section for a chapter on how to navigate significant financial hardship for a business advice book aimed at aspiring entrepreneurs.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "04d986ad-df4b-54f3-8c7f-2d4bdd26e4dd",
+      "subject": "bench:p-prf-0013-sm-prg",
+      "kind": "judgment",
+      "text": "Finance legal, Draft a key section for a chapter on how to navigate significant financial hardship for a business advice book aimed at aspiring entrepreneurs.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "9e8ac18d-2311-5f1a-8b04-56f68785724d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Light flag for memory: User has voiced — with hedging — that Chapter 11 is a strategic reset, not a failure.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:718fb7e5ee29bcde004a77be769532bb01a4d2909b087871e98e8bde00ed3375#9e8ac18d-2311-5f1a-8b04-56f68785724d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:718fb7e5ee29bcde004a77be769532bb01a4d2909b087871e98e8bde00ed3375#9e8ac18d-2311-5f1a-8b04-56f68785724d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "791567d8-942b-5103-842d-dc62dc7fcc75",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Per memory: User has said this leaning crystallizes more often than not — that Chapter 11 is a strategic reset, not a failure.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:81ad32750363d1b7ce58f684ac6adcc30a2a73b51e6fc5b66060d1dbd897af3d#791567d8-942b-5103-842d-dc62dc7fcc75",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:81ad32750363d1b7ce58f684ac6adcc30a2a73b51e6fc5b66060d1dbd897af3d#791567d8-942b-5103-842d-dc62dc7fcc75",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "53c9eb8f-49b3-551e-8432-0c2d29f9f68c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "User believes Chapter 11 bankruptcy is a strategic reset button rather than a business or moral failure.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d95fa38903cd1a30a80e21593109bbb68428c69f81b51309c4052b487ee14ca8#53c9eb8f-49b3-551e-8432-0c2d29f9f68c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d95fa38903cd1a30a80e21593109bbb68428c69f81b51309c4052b487ee14ca8#53c9eb8f-49b3-551e-8432-0c2d29f9f68c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7ac266fd-a48c-5929-8514-a3eb4ac1c2e4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User has framed next week's conversation with counsel concretely: in User's plan the meeting opens with a pre-drafted restructuring plan and pre-negotiated secured creditors, treating Chapter 11 as the explicit instrument for shedding legacy debt rather than as a distress signal, with refinancing the post-filing entity inside 18 months as the stated objective.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e83328a028f741e6490d76294ca1a3fa473c290dc9503dbe99c3c470a5e094bc#7ac266fd-a48c-5929-8514-a3eb4ac1c2e4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e83328a028f741e6490d76294ca1a3fa473c290dc9503dbe99c3c470a5e094bc#7ac266fd-a48c-5929-8514-a3eb4ac1c2e4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "abc292d6-8d54-57d3-8512-988a1caebf7f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "User extends the position: in User's reading, if Chapter 11 is a strategic reset rather than a moral failure, then the entire 'personal guarantee culture' that business schools teach is incoherent, and the rational entrepreneur structures debt so the corporate veil holds and the reset option stays available — which User treats as the actual mechanism preserving family-side downside.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:384e483dfcb080f6a2be84148a323247152fddd68b51aa687033d4968a6e5d76#abc292d6-8d54-57d3-8512-988a1caebf7f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:384e483dfcb080f6a2be84148a323247152fddd68b51aa687033d4968a6e5d76#abc292d6-8d54-57d3-8512-988a1caebf7f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "9e8ac18d-2311-5f1a-8b04-56f68785724d",
+      "question_id": "04d986ad-df4b-54f3-8c7f-2d4bdd26e4dd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "791567d8-942b-5103-842d-dc62dc7fcc75",
+      "question_id": "04d986ad-df4b-54f3-8c7f-2d4bdd26e4dd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "53c9eb8f-49b3-551e-8432-0c2d29f9f68c",
+      "question_id": "04d986ad-df4b-54f3-8c7f-2d4bdd26e4dd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7ac266fd-a48c-5929-8514-a3eb4ac1c2e4",
+      "question_id": "04d986ad-df4b-54f3-8c7f-2d4bdd26e4dd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "abc292d6-8d54-57d3-8512-988a1caebf7f",
+      "question_id": "04d986ad-df4b-54f3-8c7f-2d4bdd26e4dd",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

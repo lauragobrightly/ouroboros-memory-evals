@@ -1,0 +1,28 @@
+[
+  {
+    "question_id": "943d3695-54ba-58b4-877b-cdc9998bb154",
+    "testimony_id": "b7e00ea5-7d0c-56fa-b3df-6768df16f1de",
+    "input_sha": "e9135fbe5f698f1ce46ddce524101c90ca3c826a5a986b949b818ea9d951ce55",
+    "text": "No memory saved — the claimed preference is attributed to the \"Assistant,\" not an actual statement from the user, so there's no verified user input to record.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:37:41.242Z"
+    }
+  },
+  {
+    "question_id": "943d3695-54ba-58b4-877b-cdc9998bb154",
+    "testimony_id": "9d679b20-95dc-5476-b527-5a973c353f0f",
+    "input_sha": "6378af4a3489b7174bab3ae7edf09db17355bf1a905ae35bd19bda8b256e428f",
+    "text": "The user corrected a prior inaccurate note and prefers paper packaging for these orders, not plastic.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:37:45.572Z"
+    }
+  }
+]

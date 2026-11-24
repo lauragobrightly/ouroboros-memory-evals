@@ -1,0 +1,73 @@
+{
+  "case_id": "L-c6853660",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-26T00:11:00Z",
+  "prompt": "Did I mostly recently increase or decrease the limit on the number of cups of coffee in the morning?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f95a000d-f9e1-554f-8ce6-f7a3c3126ff8",
+      "subject": "bench:l-c6853660",
+      "kind": "judgment",
+      "text": "About: I mostly recently increase or decrease the limit on the number of cups of coffee in the morning?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-28T16:24:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "26d7650a-5360-5c6e-8b77-9635fc09f456",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-28T16:24:00Z",
+      "verbatim": "I'm trying to make my morning routine more efficient. Can you give me some tips on how to optimize my coffee brewing method? By the way, I've switched to a darker roast and cut back to just one cup in the morning, which has been really helping me feel more focused.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8407501841f3b5863dd2a6626091fd3cae355e287c524cb932e98988e34cca9e#26d7650a-5360-5c6e-8b77-9635fc09f456",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8407501841f3b5863dd2a6626091fd3cae355e287c524cb932e98988e34cca9e#26d7650a-5360-5c6e-8b77-9635fc09f456",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "06554318-d80c-54e9-8edb-56ed7d93bae7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-29T10:35:00Z",
+      "verbatim": "I'm trying to decide on a new coffee maker, can you recommend any good ones? I'm currently using a drip coffee maker, but I'm open to exploring other options. By the way, I'm thinking of changing my morning coffee limit to two cups, do you think that's a good idea?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7156e95c8075d8e757a907293da37936aa317a1d011113c745086309ec61de43#06554318-d80c-54e9-8edb-56ed7d93bae7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7156e95c8075d8e757a907293da37936aa317a1d011113c745086309ec61de43#06554318-d80c-54e9-8edb-56ed7d93bae7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "26d7650a-5360-5c6e-8b77-9635fc09f456",
+      "question_id": "f95a000d-f9e1-554f-8ce6-f7a3c3126ff8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "06554318-d80c-54e9-8edb-56ed7d93bae7",
+      "question_id": "f95a000d-f9e1-554f-8ce6-f7a3c3126ff8",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

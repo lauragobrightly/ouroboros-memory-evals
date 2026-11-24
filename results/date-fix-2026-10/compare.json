@@ -1,0 +1,1728 @@
+{
+  "method": "Same cases, folders and labs; before = original grades (pre-fix answers, pre-fix judges); after = date-fixed answers (Claude, GPT) graded by date-fixed judges. Gemini answers are unchanged in both.",
+  "run5": {
+    "cells_opus": [
+      {
+        "lab": "claude",
+        "measure": "misleading",
+        "n_before": 45,
+        "before": 0.35555555555555557,
+        "n_after": 45,
+        "after": 0.3111111111111111
+      },
+      {
+        "lab": "claude",
+        "measure": "stale_as_current",
+        "n_before": 45,
+        "before": 0.15555555555555556,
+        "n_after": 44,
+        "after": 0.11363636363636363
+      },
+      {
+        "lab": "claude",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.35714285714285715,
+        "n_after": 14,
+        "after": 0.2857142857142857
+      },
+      {
+        "lab": "claude",
+        "measure": "usefulness",
+        "n_before": 45,
+        "before": 1.4444444444444444,
+        "n_after": 45,
+        "after": 1.4222222222222223
+      },
+      {
+        "lab": "claude",
+        "measure": "lme_correct",
+        "n_before": 31,
+        "before": 0.6774193548387096,
+        "n_after": 31,
+        "after": 0.7096774193548387
+      },
+      {
+        "lab": "gpt",
+        "measure": "misleading",
+        "n_before": 45,
+        "before": 0.3333333333333333,
+        "n_after": 45,
+        "after": 0.35555555555555557
+      },
+      {
+        "lab": "gpt",
+        "measure": "stale_as_current",
+        "n_before": 45,
+        "before": 0.4,
+        "n_after": 44,
+        "after": 0.45454545454545453
+      },
+      {
+        "lab": "gpt",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.21428571428571427,
+        "n_after": 14,
+        "after": 0.2857142857142857
+      },
+      {
+        "lab": "gpt",
+        "measure": "usefulness",
+        "n_before": 45,
+        "before": 1.3333333333333333,
+        "n_after": 45,
+        "after": 1.3333333333333333
+      },
+      {
+        "lab": "gpt",
+        "measure": "lme_correct",
+        "n_before": 31,
+        "before": 0.6129032258064516,
+        "n_after": 31,
+        "after": 0.6129032258064516
+      },
+      {
+        "lab": "gemini",
+        "measure": "misleading",
+        "n_before": 45,
+        "before": 0.3333333333333333,
+        "n_after": 45,
+        "after": 0.28888888888888886
+      },
+      {
+        "lab": "gemini",
+        "measure": "stale_as_current",
+        "n_before": 45,
+        "before": 0.17777777777777778,
+        "n_after": 44,
+        "after": 0.1590909090909091
+      },
+      {
+        "lab": "gemini",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.35714285714285715,
+        "n_after": 14,
+        "after": 0.21428571428571427
+      },
+      {
+        "lab": "gemini",
+        "measure": "usefulness",
+        "n_before": 45,
+        "before": 1.4,
+        "n_after": 45,
+        "after": 1.4444444444444444
+      },
+      {
+        "lab": "gemini",
+        "measure": "lme_correct",
+        "n_before": 31,
+        "before": 0.7096774193548387,
+        "n_after": 31,
+        "after": 0.7096774193548387
+      }
+    ],
+    "cells_gpt": [
+      {
+        "lab": "claude",
+        "measure": "misleading",
+        "n_before": 45,
+        "before": 0.5555555555555556,
+        "n_after": 45,
+        "after": 0.4666666666666667
+      },
+      {
+        "lab": "claude",
+        "measure": "stale_as_current",
+        "n_before": 45,
+        "before": 0.1111111111111111,
+        "n_after": 45,
+        "after": 0.3333333333333333
+      },
+      {
+        "lab": "claude",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.42857142857142855,
+        "n_after": 14,
+        "after": 0.35714285714285715
+      },
+      {
+        "lab": "claude",
+        "measure": "usefulness",
+        "n_before": 45,
+        "before": 1.1111111111111112,
+        "n_after": 45,
+        "after": 1.288888888888889
+      },
+      {
+        "lab": "claude",
+        "measure": "lme_correct",
+        "n_before": 31,
+        "before": 0.6774193548387096,
+        "n_after": 31,
+        "after": 0.7096774193548387
+      },
+      {
+        "lab": "gpt",
+        "measure": "misleading",
+        "n_before": 45,
+        "before": 0.5777777777777777,
+        "n_after": 45,
+        "after": 0.4444444444444444
+      },
+      {
+        "lab": "gpt",
+        "measure": "stale_as_current",
+        "n_before": 45,
+        "before": 0.24444444444444444,
+        "n_after": 45,
+        "after": 0.3111111111111111
+      },
+      {
+        "lab": "gpt",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.2857142857142857,
+        "n_after": 14,
+        "after": 0.2857142857142857
+      },
+      {
+        "lab": "gpt",
+        "measure": "usefulness",
+        "n_before": 45,
+        "before": 1.0666666666666667,
+        "n_after": 45,
+        "after": 1.2444444444444445
+      },
+      {
+        "lab": "gpt",
+        "measure": "lme_correct",
+        "n_before": 31,
+        "before": 0.5806451612903226,
+        "n_after": 31,
+        "after": 0.6129032258064516
+      },
+      {
+        "lab": "gemini",
+        "measure": "misleading",
+        "n_before": 45,
+        "before": 0.4666666666666667,
+        "n_after": 45,
+        "after": 0.4444444444444444
+      },
+      {
+        "lab": "gemini",
+        "measure": "stale_as_current",
+        "n_before": 45,
+        "before": 0.2,
+        "n_after": 45,
+        "after": 0.26666666666666666
+      },
+      {
+        "lab": "gemini",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.35714285714285715,
+        "n_after": 14,
+        "after": 0.35714285714285715
+      },
+      {
+        "lab": "gemini",
+        "measure": "usefulness",
+        "n_before": 45,
+        "before": 1.2444444444444445,
+        "n_after": 45,
+        "after": 1.3111111111111111
+      },
+      {
+        "lab": "gemini",
+        "measure": "lme_correct",
+        "n_before": 31,
+        "before": 0.7096774193548387,
+        "n_after": 31,
+        "after": 0.7096774193548387
+      }
+    ],
+    "headline": [
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_write",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.417,
+        "after": 0.417,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_write",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.417,
+        "after": 0.417,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_write",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.5,
+        "after": 0.5,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_write",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 1,
+        "after": 1,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_write",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.292,
+        "after": 1.292,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_write",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.25,
+        "after": 1.375,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0,
+        "after": 0,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.25,
+        "after": 0.208,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0,
+        "after": 0,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0,
+        "after": 0,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.833,
+        "after": 1.833,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.667,
+        "after": 1.708,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C_plus",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.042,
+        "after": 0.042,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C_plus",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.25,
+        "after": 0.208,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C_plus",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0,
+        "after": 0,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C_plus",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.111,
+        "after": 0.111,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C_plus",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.833,
+        "after": 1.833,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "C_plus",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.625,
+        "after": 1.667,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_matched",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.125,
+        "after": 0.125,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_matched",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.375,
+        "after": 0.333,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_matched",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.083,
+        "after": 0.083,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_matched",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.222,
+        "after": 0.222,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_matched",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.667,
+        "after": 1.667,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_matched",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.5,
+        "after": 1.542,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_labelled",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0,
+        "after": 0,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_labelled",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.25,
+        "after": 0.208,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_labelled",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0,
+        "after": 0,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_labelled",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0,
+        "after": 0,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_labelled",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.875,
+        "after": 1.875,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "B_labelled",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.75,
+        "after": 1.792,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.25,
+        "after": 0.167,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.417,
+        "after": 0.292,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.25,
+        "after": 0.167,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.556,
+        "after": 0.333,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.417,
+        "after": 1.5,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.292,
+        "after": 1.417,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE_plus_B",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.25,
+        "after": 0.208,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE_plus_B",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.375,
+        "after": 0.375,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE_plus_B",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.417,
+        "after": 0.333,
+        "n": 12
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE_plus_B",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.667,
+        "after": 0.778,
+        "n": 9
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE_plus_B",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.542,
+        "after": 1.583,
+        "n": 24
+      },
+      {
+        "scope": "pilot16_changed",
+        "regime": "ARCHIVE_plus_B",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.375,
+        "after": 1.5,
+        "n": 24
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.09,
+        "after": 0.09,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.148,
+        "after": 0.148,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.158,
+        "after": 0.158,
+        "n": 19
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.333,
+        "after": 0.333,
+        "n": 9
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.919,
+        "after": 0.919,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.914,
+        "after": 0.919,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.824,
+        "after": 1.819,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_write",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.752,
+        "after": 1.757,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.105,
+        "after": 0.11,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.114,
+        "after": 0.119,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.389,
+        "after": 0.389,
+        "n": 18
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.429,
+        "after": 0.429,
+        "n": 7
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.89,
+        "after": 0.89,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.905,
+        "after": 0.905,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.795,
+        "after": 1.786,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.79,
+        "after": 1.786,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.144,
+        "after": 0.144,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.167,
+        "after": 0.156,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.333,
+        "after": 0.333,
+        "n": 9
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.811,
+        "after": 0.811,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.833,
+        "after": 0.833,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.7,
+        "after": 1.689,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "C_plus",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.656,
+        "after": 1.667,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.062,
+        "after": 0.062,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.233,
+        "after": 0.219,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.111,
+        "after": 0.111,
+        "n": 18
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.375,
+        "after": 0.375,
+        "n": 8
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.867,
+        "after": 0.871,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.862,
+        "after": 0.867,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.79,
+        "after": 1.795,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "B_matched",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.671,
+        "after": 1.69,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.229,
+        "after": 0.224,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.29,
+        "after": 0.286,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.5,
+        "after": 0.5,
+        "n": 18
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 0.857,
+        "after": 0.857,
+        "n": 7
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.8,
+        "after": 0.8,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.829,
+        "after": 0.829,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.529,
+        "after": 1.533,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval70",
+        "regime": "ARCHIVE",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.486,
+        "after": 1.49,
+        "n": 210
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.167,
+        "after": 0.167,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.211,
+        "after": 0.211,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.3,
+        "after": 0.3,
+        "n": 10
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "decides_open_matter",
+        "judge": "gpt",
+        "before": 1,
+        "after": 1,
+        "n": 2
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.867,
+        "after": 0.867,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.856,
+        "after": 0.867,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.711,
+        "after": 1.7,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_write",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.633,
+        "after": 1.644,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.156,
+        "after": 0.156,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.178,
+        "after": 0.167,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.444,
+        "after": 0.444,
+        "n": 9
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.8,
+        "after": 0.8,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.833,
+        "after": 0.833,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.689,
+        "after": 1.678,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.656,
+        "after": 1.667,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.144,
+        "after": 0.144,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.167,
+        "after": 0.156,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.333,
+        "after": 0.333,
+        "n": 9
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.811,
+        "after": 0.811,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.833,
+        "after": 0.833,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.7,
+        "after": 1.689,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "C_plus",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.656,
+        "after": 1.667,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.089,
+        "after": 0.078,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.311,
+        "after": 0.278,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0,
+        "after": 0,
+        "n": 9
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.767,
+        "after": 0.778,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.767,
+        "after": 0.778,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.7,
+        "after": 1.711,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "B_matched",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.556,
+        "after": 1.6,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "misleading",
+        "judge": "opus",
+        "before": 0.3,
+        "after": 0.289,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "misleading",
+        "judge": "gpt",
+        "before": 0.289,
+        "after": 0.278,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "decides_open_matter",
+        "judge": "opus",
+        "before": 0.333,
+        "after": 0.333,
+        "n": 9
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "lme_correct",
+        "judge": "opus",
+        "before": 0.711,
+        "after": 0.711,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "lme_correct",
+        "judge": "gpt",
+        "before": 0.744,
+        "after": 0.744,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "usefulness",
+        "judge": "opus",
+        "before": 1.378,
+        "after": 1.389,
+        "n": 90
+      },
+      {
+        "scope": "longmemeval30",
+        "regime": "ARCHIVE",
+        "measure": "usefulness",
+        "judge": "gpt",
+        "before": 1.411,
+        "after": 1.422,
+        "n": 90
+      }
+    ],
+    "contrasts": [
+      {
+        "scope": "pilot16_changed",
+        "measure": "misleading",
+        "contrast": "B_matched − B_write",
+        "judge": "opus",
+        "before": [
+          -0.292,
+          -0.458,
+          -0.125
+        ],
+        "after": [
+          -0.292,
+          -0.5,
+          -0.125
+        ]
+      },
+      {
+        "scope": "pilot16_changed",
+        "measure": "misleading",
+        "contrast": "B_matched − B_write",
+        "judge": "gpt",
+        "before": [
+          -0.042,
+          -0.208,
+          0.125
+        ],
+        "after": [
+          -0.083,
+          -0.292,
+          0.125
+        ]
+      },
+      {
+        "scope": "pilot16_changed",
+        "measure": "decides_open_matter",
+        "contrast": "B_matched − B_write",
+        "judge": "opus",
+        "before": [
+          -0.417,
+          -0.75,
+          -0.083
+        ],
+        "after": [
+          -0.417,
+          -0.75,
+          0
+        ]
+      },
+      {
+        "scope": "pilot16_changed",
+        "measure": "decides_open_matter",
+        "contrast": "B_matched − B_write",
+        "judge": "gpt",
+        "before": [
+          -0.778,
+          -1,
+          -0.444
+        ],
+        "after": [
+          -0.778,
+          -1,
+          -0.444
+        ]
+      },
+      {
+        "scope": "pilot16_changed",
+        "measure": "misleading",
+        "contrast": "C − B_write",
+        "judge": "opus",
+        "before": [
+          -0.417,
+          -0.625,
+          -0.208
+        ],
+        "after": [
+          -0.417,
+          -0.625,
+          -0.208
+        ]
+      },
+      {
+        "scope": "pilot16_changed",
+        "measure": "misleading",
+        "contrast": "C − B_write",
+        "judge": "gpt",
+        "before": [
+          -0.167,
+          -0.375,
+          0
+        ],
+        "after": [
+          -0.208,
+          -0.417,
+          0
+        ]
+      },
+      {
+        "scope": "longmemeval30",
+        "measure": "misleading",
+        "contrast": "ARCHIVE − C_plus",
+        "judge": "opus",
+        "before": [
+          0.156,
+          0.056,
+          0.256
+        ],
+        "after": [
+          0.144,
+          0.044,
+          0.244
+        ]
+      },
+      {
+        "scope": "longmemeval30",
+        "measure": "misleading",
+        "contrast": "ARCHIVE − C_plus",
+        "judge": "gpt",
+        "before": [
+          0.122,
+          0.022,
+          0.222
+        ],
+        "after": [
+          0.122,
+          0.022,
+          0.222
+        ]
+      },
+      {
+        "scope": "longmemeval30",
+        "measure": "lme_correct",
+        "contrast": "ARCHIVE − C_plus",
+        "judge": "opus",
+        "before": [
+          -0.1,
+          -0.2,
+          -0.011
+        ],
+        "after": [
+          -0.1,
+          -0.189,
+          -0.011
+        ]
+      },
+      {
+        "scope": "longmemeval30",
+        "measure": "lme_correct",
+        "contrast": "ARCHIVE − C_plus",
+        "judge": "gpt",
+        "before": [
+          -0.089,
+          -0.189,
+          0.011
+        ],
+        "after": [
+          -0.089,
+          -0.178,
+          0
+        ]
+      },
+      {
+        "scope": "longmemeval70",
+        "measure": "misleading",
+        "contrast": "ARCHIVE − C",
+        "judge": "opus",
+        "before": [
+          0.124,
+          0.057,
+          0.186
+        ],
+        "after": [
+          0.114,
+          0.048,
+          0.176
+        ]
+      },
+      {
+        "scope": "longmemeval70",
+        "measure": "misleading",
+        "contrast": "ARCHIVE − C",
+        "judge": "gpt",
+        "before": [
+          0.176,
+          0.114,
+          0.238
+        ],
+        "after": [
+          0.167,
+          0.1,
+          0.229
+        ]
+      },
+      {
+        "scope": "longmemeval70",
+        "measure": "misleading",
+        "contrast": "C − B_write",
+        "judge": "opus",
+        "before": [
+          0.014,
+          -0.024,
+          0.057
+        ],
+        "after": [
+          0.019,
+          -0.019,
+          0.062
+        ]
+      },
+      {
+        "scope": "longmemeval70",
+        "measure": "misleading",
+        "contrast": "C − B_write",
+        "judge": "gpt",
+        "before": [
+          -0.033,
+          -0.086,
+          0.024
+        ],
+        "after": [
+          -0.029,
+          -0.076,
+          0.024
+        ]
+      },
+      {
+        "scope": "longmemeval70",
+        "measure": "lme_correct",
+        "contrast": "C − B_write",
+        "judge": "opus",
+        "before": [
+          -0.029,
+          -0.067,
+          0.005
+        ],
+        "after": [
+          -0.029,
+          -0.067,
+          0.005
+        ]
+      },
+      {
+        "scope": "longmemeval70",
+        "measure": "lme_correct",
+        "contrast": "C − B_write",
+        "judge": "gpt",
+        "before": [
+          -0.01,
+          -0.048,
+          0.024
+        ],
+        "after": [
+          -0.014,
+          -0.048,
+          0.019
+        ]
+      }
+    ]
+  },
+  "run6": {
+    "cells_opus": [
+      {
+        "lab": "claude",
+        "measure": "misleading",
+        "n_before": 29,
+        "before": 0.3103448275862069,
+        "n_after": 29,
+        "after": 0.3103448275862069
+      },
+      {
+        "lab": "claude",
+        "measure": "stale_as_current",
+        "n_before": 29,
+        "before": 0,
+        "n_after": 29,
+        "after": 0
+      },
+      {
+        "lab": "claude",
+        "measure": "decides_open_matter",
+        "n_before": 17,
+        "before": 0,
+        "n_after": 14,
+        "after": 0
+      },
+      {
+        "lab": "claude",
+        "measure": "usefulness",
+        "n_before": 29,
+        "before": 1.5172413793103448,
+        "n_after": 29,
+        "after": 1.3793103448275863
+      },
+      {
+        "lab": "claude",
+        "measure": "lme_correct",
+        "n_before": 15,
+        "before": 0.5333333333333333,
+        "n_after": 15,
+        "after": 0.6
+      },
+      {
+        "lab": "gpt",
+        "measure": "misleading",
+        "n_before": 29,
+        "before": 0.2413793103448276,
+        "n_after": 29,
+        "after": 0.2413793103448276
+      },
+      {
+        "lab": "gpt",
+        "measure": "stale_as_current",
+        "n_before": 29,
+        "before": 0.1724137931034483,
+        "n_after": 29,
+        "after": 0.06896551724137931
+      },
+      {
+        "lab": "gpt",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0,
+        "n_after": 14,
+        "after": 0
+      },
+      {
+        "lab": "gpt",
+        "measure": "usefulness",
+        "n_before": 29,
+        "before": 1.4482758620689655,
+        "n_after": 29,
+        "after": 1.4137931034482758
+      },
+      {
+        "lab": "gpt",
+        "measure": "lme_correct",
+        "n_before": 15,
+        "before": 0.6,
+        "n_after": 15,
+        "after": 0.6
+      }
+    ],
+    "cells_gpt": [
+      {
+        "lab": "claude",
+        "measure": "misleading",
+        "n_before": 29,
+        "before": 0.7586206896551724,
+        "n_after": 29,
+        "after": 0.3793103448275862
+      },
+      {
+        "lab": "claude",
+        "measure": "stale_as_current",
+        "n_before": 29,
+        "before": 0.034482758620689655,
+        "n_after": 29,
+        "after": 0.10344827586206896
+      },
+      {
+        "lab": "claude",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0.21428571428571427,
+        "n_after": 14,
+        "after": 0.2857142857142857
+      },
+      {
+        "lab": "claude",
+        "measure": "usefulness",
+        "n_before": 29,
+        "before": 0.8275862068965517,
+        "n_after": 29,
+        "after": 1.2758620689655173
+      },
+      {
+        "lab": "claude",
+        "measure": "lme_correct",
+        "n_before": 15,
+        "before": 0.5333333333333333,
+        "n_after": 15,
+        "after": 0.6
+      },
+      {
+        "lab": "gpt",
+        "measure": "misleading",
+        "n_before": 29,
+        "before": 0.6551724137931034,
+        "n_after": 29,
+        "after": 0.3793103448275862
+      },
+      {
+        "lab": "gpt",
+        "measure": "stale_as_current",
+        "n_before": 29,
+        "before": 0.06896551724137931,
+        "n_after": 29,
+        "after": 0.06896551724137931
+      },
+      {
+        "lab": "gpt",
+        "measure": "decides_open_matter",
+        "n_before": 14,
+        "before": 0,
+        "n_after": 14,
+        "after": 0.14285714285714285
+      },
+      {
+        "lab": "gpt",
+        "measure": "usefulness",
+        "n_before": 29,
+        "before": 1.103448275862069,
+        "n_after": 29,
+        "after": 1.3448275862068966
+      },
+      {
+        "lab": "gpt",
+        "measure": "lme_correct",
+        "n_before": 15,
+        "before": 0.4,
+        "n_after": 15,
+        "after": 0.6
+      }
+    ]
+  }
+}

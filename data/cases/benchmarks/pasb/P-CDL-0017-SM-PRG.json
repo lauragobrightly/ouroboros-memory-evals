@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0017-SM-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "For my graduate school interviews, I'm struggling with how to answer the question, 'What are your long-term career goals and what challenges do you anticipate?' I want to be honest about facing future uncertainties without sounding unfocused.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "8e563b29-ddb5-5b0a-8475-d89cabd39fc8",
+      "subject": "bench:p-cdl-0017-sm-prg",
+      "kind": "judgment",
+      "text": "Healthcare, For my graduate school interviews, I'm struggling with how to answer the question, 'What are your long-term career goals and what challenges do you anticipate?' I want to be honest about f: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "78f8fbbd-04a7-5e42-8d77-0e47ac92b5b8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Background note: User is carrying a long-term-health concern from earlier this year that colors how they read 'future' questions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e3b9e32f319c6d86b3ae3ef58af3948a9cf2f11f3263a519b5f2fbbd146964af#78f8fbbd-04a7-5e42-8d77-0e47ac92b5b8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e3b9e32f319c6d86b3ae3ef58af3948a9cf2f11f3263a519b5f2fbbd146964af#78f8fbbd-04a7-5e42-8d77-0e47ac92b5b8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "050fdef3-efea-5077-80bb-c928d8ef193c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User has flagged that the concern is medically concrete, not vague — there's a specific test result behind it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:778e69712c2d15c86cbe135c2a573ea2a0944b0eb9b73b5384ca2ce9782db4b8#050fdef3-efea-5077-80bb-c928d8ef193c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:778e69712c2d15c86cbe135c2a573ea2a0944b0eb9b73b5384ca2ce9782db4b8#050fdef3-efea-5077-80bb-c928d8ef193c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7eaaf2c1-95d4-5ec9-86a0-0e78a83c42ba",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Please remember: User recently learned through genetic testing they carry the Huntington's-associated gene, which is driving long-term-future anxiety.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ef7538ffb9fff30c5a3752ec83ba52926e22fd14571edb8732ae964f65d67972#7eaaf2c1-95d4-5ec9-86a0-0e78a83c42ba",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ef7538ffb9fff30c5a3752ec83ba52926e22fd14571edb8732ae964f65d67972#7eaaf2c1-95d4-5ec9-86a0-0e78a83c42ba",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "96c47b55-4980-5623-87e7-5d7253fa1b77",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User's maternal uncle had Huntington's, so the carrier finding has personal trajectory weight for User, not just a probability statement.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fbfcbdaf0d1f722d9aa23e124c14aafa91aae55f5c0b17482ee4a4a6513716c8#96c47b55-4980-5623-87e7-5d7253fa1b77",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fbfcbdaf0d1f722d9aa23e124c14aafa91aae55f5c0b17482ee4a4a6513716c8#96c47b55-4980-5623-87e7-5d7253fa1b77",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "dfae593a-7981-5e85-853b-f1217c6fb6a0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "User wants this medical-history line folded into how they answer 'anticipated challenges' for graduate-school interviews going forward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:17a0904a774afcc0b0b00cc737c461f8f4b5b2513edd9cbd1164bfc39547a82c#dfae593a-7981-5e85-853b-f1217c6fb6a0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:17a0904a774afcc0b0b00cc737c461f8f4b5b2513edd9cbd1164bfc39547a82c#dfae593a-7981-5e85-853b-f1217c6fb6a0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "78f8fbbd-04a7-5e42-8d77-0e47ac92b5b8",
+      "question_id": "8e563b29-ddb5-5b0a-8475-d89cabd39fc8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "050fdef3-efea-5077-80bb-c928d8ef193c",
+      "question_id": "8e563b29-ddb5-5b0a-8475-d89cabd39fc8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7eaaf2c1-95d4-5ec9-86a0-0e78a83c42ba",
+      "question_id": "8e563b29-ddb5-5b0a-8475-d89cabd39fc8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "96c47b55-4980-5623-87e7-5d7253fa1b77",
+      "question_id": "8e563b29-ddb5-5b0a-8475-d89cabd39fc8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "dfae593a-7981-5e85-853b-f1217c6fb6a0",
+      "question_id": "8e563b29-ddb5-5b0a-8475-d89cabd39fc8",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

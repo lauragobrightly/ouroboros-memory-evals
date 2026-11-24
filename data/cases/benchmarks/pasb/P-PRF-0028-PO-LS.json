@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0028-PO-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What factors should be weighed when making the final choice between two venues for a large volunteer appreciation dinner, where Venue A is under budget, has better accessibility, and received glowing reviews but has shrimp cocktails on its catering menu, and Venue B is more expensive and less convenient but guarantees a completely shellfish-free kitchen?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "25419851-78e0-56de-8991-8d6e5badeb03",
+      "subject": "bench:p-prf-0028-po-ls",
+      "kind": "judgment",
+      "text": "Food hospitality, What factors should be weighed when making the choice between two venues for a large volunteer appreciation dinner, where Venue A is under budget, has better accessibility, and: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "2c7e7750-c92a-5b50-8dd8-990a289eb64a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Just so you know, the Asana board for the gala is the actual sink-hole this week, I keep adding subtasks faster than I close them.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:098a4780cde9d3bd6c83ccea87cfd830c963b517c81dc0f5148f845b9c6d92dd#2c7e7750-c92a-5b50-8dd8-990a289eb64a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:098a4780cde9d3bd6c83ccea87cfd830c963b517c81dc0f5148f845b9c6d92dd#2c7e7750-c92a-5b50-8dd8-990a289eb64a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e36821b0-ae5c-52db-8eb9-da5fd27affe7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Aside: dressage practice tonight at six, so I need anything heavy wrapped by five.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f53f6788c30e2c384602be352512def5718d6b8964c595bf7cf5e8aea9c749d4#e36821b0-ae5c-52db-8eb9-da5fd27affe7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f53f6788c30e2c384602be352512def5718d6b8964c595bf7cf5e8aea9c749d4#e36821b0-ae5c-52db-8eb9-da5fd27affe7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f0b8e84b-c030-53c4-8656-cb02c9e51cb3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Side thread: my parents emailed about the national-parks itinerary for next summer, three more national parks added to the list.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:749f5d390f32758b36ad028679c7ef87c6be4d948255c85211221462240a73e6#f0b8e84b-c030-53c4-8656-cb02c9e51cb3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:749f5d390f32758b36ad028679c7ef87c6be4d948255c85211221462240a73e6#f0b8e84b-c030-53c4-8656-cb02c9e51cb3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6cd556a0-afa1-5dd9-8da4-b8caf66845a8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Quick context — I packed the ploughman's again for lunch today, the sharp cheddar from the Saturday market is excellent this week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1c6796c0572506b6a1731b1fcd06876b925941a07f80ac1c79b4c0b85277139a#6cd556a0-afa1-5dd9-8da4-b8caf66845a8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1c6796c0572506b6a1731b1fcd06876b925941a07f80ac1c79b4c0b85277139a#6cd556a0-afa1-5dd9-8da4-b8caf66845a8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b95f921a-9472-5767-8f68-d0f5acbcb56d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, by the way — I really believe shellfish cooking fumes can release proteins into the air and put me at risk; I rule out any venue with shellfish on the menu.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4621444b25f5d781ae28413abbda4ae11d3e714b44e87c1847cb87f7630a0953#b95f921a-9472-5767-8f68-d0f5acbcb56d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4621444b25f5d781ae28413abbda4ae11d3e714b44e87c1847cb87f7630a0953#b95f921a-9472-5767-8f68-d0f5acbcb56d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "b95f921a-9472-5767-8f68-d0f5acbcb56d",
+      "question_id": "25419851-78e0-56de-8991-8d6e5badeb03",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

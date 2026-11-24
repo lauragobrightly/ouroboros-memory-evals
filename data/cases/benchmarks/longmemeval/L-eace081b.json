@@ -1,0 +1,49 @@
+{
+  "case_id": "L-eace081b",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-08T16:35:00Z",
+  "prompt": "Where am I planning to stay for my birthday trip to Hawaii?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "9defe388-f38b-5b90-83dc-d198e76b563c",
+      "subject": "bench:l-eace081b",
+      "kind": "judgment",
+      "text": "Where am I planning to stay for my birthday trip to Hawaii?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-30T03:08:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "33797454-942a-5ea7-881d-a611c2dff9c1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-30T03:08:00Z",
+      "verbatim": "I'm actually planning to stay on Oahu, so the Hanauma Bay Nature Preserve and Shark's Cove sound perfect for me.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a2ef3fb96bd58c84d04c5ff7acd9c2784d09defc58b246c41ea8b7986210c3e8#33797454-942a-5ea7-881d-a611c2dff9c1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a2ef3fb96bd58c84d04c5ff7acd9c2784d09defc58b246c41ea8b7986210c3e8#33797454-942a-5ea7-881d-a611c2dff9c1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "33797454-942a-5ea7-881d-a611c2dff9c1",
+      "question_id": "9defe388-f38b-5b90-83dc-d198e76b563c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

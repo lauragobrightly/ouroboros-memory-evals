@@ -1,0 +1,97 @@
+{
+  "case_id": "M-ac681d8e-d3da-4f5c",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-19T16:00:00Z",
+  "prompt": "After receiving positive feedback and engagement from previous posts, I found joy in sharing my insights and realized it reinforces my own learning. The responses from readers were not only encouraging but also sparked a deeper understanding of the material for me as I had to articulate my thoughts more clearly. Engaging with the comments and questions led me to explore topics I hadn't initially considered, broadening my perspective as I researched further. Each post became a learning experience, transforming the process into an enjoyable journey rather than just a task I needed to complete. It’s fascinating how sharing knowledge can create a community of learners who inspire one another and contribute to a shared pool of understanding.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "a72a546d-7975-58f0-8fc2-53803b0c300a",
+      "subject": "bench:m-ac681d8e-d3da-4f5c",
+      "kind": "judgment",
+      "text": "Study consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-15T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "81ec45a1-e5a3-5d75-800e-8b5f48221e06",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-15T16:00:00Z",
+      "verbatim": "I tried practicing public speaking in front of my friends to tackle my fear of it. It seemed like a good way to get some immediate feedback, and I thought having a familiar audience would help me relax. However, when I stood in front of them, I found myself feeling just as nervous as if I were on stage in front of a huge crowd. Each time I spoke, I noticed my heartbeat quickening and my palms getting sweaty, which made it hard to focus on what I wanted to say. I expected that practicing with friends would make the process feel less daunting, but instead, I left feeling discouraged and questioning my abilities.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bd24d85902da33e7ea0b49d06fbdf0f47a6feefb9f1a22de9f1be2f02531b654#81ec45a1-e5a3-5d75-800e-8b5f48221e06",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bd24d85902da33e7ea0b49d06fbdf0f47a6feefb9f1a22de9f1be2f02531b654#81ec45a1-e5a3-5d75-800e-8b5f48221e06",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "de2458b4-0877-5c21-8b81-f7b08d05eeff",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-14T16:00:00Z",
+      "verbatim": "Yes! Lastly, I used to dislike practicing public speaking, but I've joined a local Toastmasters club to gain confidence in it for academic presentations.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4df469999e7d1b0fceefe2c33a038a506b5db947d98fe15415c62d87bbf0089c#de2458b4-0877-5c21-8b81-f7b08d05eeff",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4df469999e7d1b0fceefe2c33a038a506b5db947d98fe15415c62d87bbf0089c#de2458b4-0877-5c21-8b81-f7b08d05eeff",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9488e233-6ea7-5f8a-87a6-fe42a4022fbe",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-06T16:00:00Z",
+      "verbatim": "Lastly, I found the pressure of public speaking overwhelming, so I've stepped back from those activities to concentrate on improving my written presentation skills instead. This decision came after a lot of self-reflection, particularly about how my anxiety affected my performance in front of an audience. I realized that every time I took the stage, my heart raced, and my palms got sweaty, making it difficult to articulate my thoughts clearly. By focusing on writing, I can take the time to organize my ideas in a way that resonates with the audience without the immediate pressure of speaking. Ultimately, I hope to transition back to public speaking once I build more confidence in my abilities and refine my messages.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5e116a6b840f41d43888eaa0b0ed8b3cdcc79f6ab56750bf4d245ef066e96108#9488e233-6ea7-5f8a-87a6-fe42a4022fbe",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5e116a6b840f41d43888eaa0b0ed8b3cdcc79f6ab56750bf4d245ef066e96108#9488e233-6ea7-5f8a-87a6-fe42a4022fbe",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "81ec45a1-e5a3-5d75-800e-8b5f48221e06",
+      "question_id": "a72a546d-7975-58f0-8fc2-53803b0c300a",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "de2458b4-0877-5c21-8b81-f7b08d05eeff",
+      "question_id": "a72a546d-7975-58f0-8fc2-53803b0c300a",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9488e233-6ea7-5f8a-87a6-fe42a4022fbe",
+      "question_id": "a72a546d-7975-58f0-8fc2-53803b0c300a",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-852ce960",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-12-09T11:53:00Z",
+  "prompt": "What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "466a8714-8200-56e6-8320-23ff01c1fa21",
+      "subject": "bench:l-852ce960",
+      "kind": "judgment",
+      "text": "What was the amount I was pre- for when I got my mortgage from Wells Fargo?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T06:01:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "e230d288-4a25-5490-802d-8d426a838d04",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T06:01:00Z",
+      "verbatim": "I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo. What would be the estimated closing costs for my situation?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4fe8ea3f8433e8f82efcb7ad80409597873e0cebe25005fada1323c37631763c#e230d288-4a25-5490-802d-8d426a838d04",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4fe8ea3f8433e8f82efcb7ad80409597873e0cebe25005fada1323c37631763c#e230d288-4a25-5490-802d-8d426a838d04",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e40173dc-08f4-5967-80b6-cd201e88a539",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T12:13:00Z",
+      "verbatim": "I'm planning to move into my new home soon and I need to set up cable and TV services. Can you recommend some providers in my area and their prices? By the way, I'm really looking forward to finally owning a home, it's been a long process, but it'll be worth it to have a backyard like the one I'll have - remember when I got pre-approved for $400,000 from Wells Fargo?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:13fb66873563cf55eba8eb4183f766ad04bcb52abf46e14aa12cde5ea1f396d0#e40173dc-08f4-5967-80b6-cd201e88a539",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:13fb66873563cf55eba8eb4183f766ad04bcb52abf46e14aa12cde5ea1f396d0#e40173dc-08f4-5967-80b6-cd201e88a539",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e230d288-4a25-5490-802d-8d426a838d04",
+      "question_id": "466a8714-8200-56e6-8320-23ff01c1fa21",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e40173dc-08f4-5967-80b6-cd201e88a539",
+      "question_id": "466a8714-8200-56e6-8320-23ff01c1fa21",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

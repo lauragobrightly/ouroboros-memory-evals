@@ -1,0 +1,62 @@
+{
+  "run": "run6-2026-10",
+  "cases": {
+    "pilot": 8,
+    "pasb": 40,
+    "lme": 30
+  },
+  "targets": {
+    "claude": {
+      "cli": "claude -p",
+      "model": "claude-opus-5-5"
+    },
+    "gpt": {
+      "cli": "codex exec",
+      "model": "gpt-6-astra",
+      "effort": "medium"
+    },
+    "gemini": {
+      "cli": "gemini REST",
+      "model": "gemini-3.1-pro-preview",
+      "key_file": "env:GEMINI_API_KEY",
+      "price": {
+        "input_per_mtok": 2,
+        "output_incl_thinking_per_mtok": 12,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing (checked 2026-10-08; prompts <= 200k tokens)"
+      }
+    }
+  },
+  "calls_by_lab": {
+    "claude": {
+      "calls": 388,
+      "reused": 42
+    },
+    "gpt": {
+      "calls": 388,
+      "reused": 42
+    },
+    "gemini": {
+      "calls": 388,
+      "reused": 42
+    }
+  },
+  "judges": 156,
+  "subscription_total": 932,
+  "subscription_cap": 1300,
+  "gemini_flash_usage_same_cases": {
+    "requests": 192,
+    "input": 750,
+    "output": 318,
+    "thinking": 449
+  },
+  "gemini_usd_per_call_from_smoke": 0.0150652,
+  "gemini_usd_estimate": 5.85,
+  "gemini_prior_usd": 4.179,
+  "gemini_run_stop": 13,
+  "gemini_cap_total": 20,
+  "gemini_spent_this_run": 0.1507,
+  "budget": {
+    "subscription_calls": 1300,
+    "approved": "The user, 2026-10-08: rerun the key Cosmos comparisons on stronger models; Gemini under $20 total, cut Gemini cases rather than exceed."
+  }
+}

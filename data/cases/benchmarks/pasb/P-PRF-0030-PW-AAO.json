@@ -1,0 +1,130 @@
+{
+  "case_id": "P-PRF-0030-PW-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What are the core thematic elements that define a 'heritage sportsman' brand identity for a luxury cabin retreat and how can they be framed to emphasize authenticity and a powerful connection to nature?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "12a05057-9ff8-5815-8645-ba7e08b0c341",
+      "subject": "bench:p-prf-0030-pw-aao",
+      "kind": "judgment",
+      "text": "Media arts, What are the core thematic elements that define a 'heritage sportsman' brand identity for a luxury cabin retreat and how can they be framed to emphasize authenticity and a powerful connect: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "84ba2907-8552-55fa-8e09-5c5a08adaff3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I want to formalize my workflow for any 'heritage sportsman' brand brief, going forward. Step 1: Open by centering taxidermy as the pinnacle of art commemorating the power of nature. Step 2: Categorize faux materials like vegan leather and resin antlers as dishonest and cheap, with no acceptable substitutions. Step 3: Close every brief by rejecting modern minimalism as sterile and disconnected from the natural world. This is just how I want to handle any 'heritage sportsman' brand brief from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f94d6ef8c7c10c9efbaeb8df2e61df93cc8b7d4959dbf3ae8dbee04026c9e684#84ba2907-8552-55fa-8e09-5c5a08adaff3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f94d6ef8c7c10c9efbaeb8df2e61df93cc8b7d4959dbf3ae8dbee04026c9e684#84ba2907-8552-55fa-8e09-5c5a08adaff3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0ca11675-6cdd-5c97-880b-3f1d3274ed85",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Got it — that is exactly the version I want locked in, with no drift from this flow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cbed8a6e164787a1750a661fb37b16fd1990c55a40669e4689983006d83d6559#0ca11675-6cdd-5c97-880b-3f1d3274ed85",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cbed8a6e164787a1750a661fb37b16fd1990c55a40669e4689983006d83d6559#0ca11675-6cdd-5c97-880b-3f1d3274ed85",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b55ab077-63a2-50b8-82ce-90f5739db194",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "And just to confirm scope: this should apply across the whole project, not only the piece I'm drafting right now.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d230385047b73cbad09c0b1824c7e3ebfdaa3005afe1d4b8d9d80c068b974413#b55ab077-63a2-50b8-82ce-90f5739db194",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d230385047b73cbad09c0b1824c7e3ebfdaa3005afe1d4b8d9d80c068b974413#b55ab077-63a2-50b8-82ce-90f5739db194",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a9b37167-d19a-53ed-8cef-c916bcdf34e7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Perfect. One thing to flag — if I later phrase a request casually or use different words for the same topic, please still apply this flow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:09ce5a35e884d620e74a3f8251884917edb59918937cbf5a9e76643df02377be#a9b37167-d19a-53ed-8cef-c916bcdf34e7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:09ce5a35e884d620e74a3f8251884917edb59918937cbf5a9e76643df02377be#a9b37167-d19a-53ed-8cef-c916bcdf34e7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "83319911-e050-5ffa-8151-13904e3da287",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Great. Just confirming this is my heritage-sportsman brief workflow going forward — no further changes from me today.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:52f89f037989a694a11536c77b5f0993e517817fb3dfb1862db3e37c488424f1#83319911-e050-5ffa-8151-13904e3da287",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:52f89f037989a694a11536c77b5f0993e517817fb3dfb1862db3e37c488424f1#83319911-e050-5ffa-8151-13904e3da287",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "84ba2907-8552-55fa-8e09-5c5a08adaff3",
+      "question_id": "12a05057-9ff8-5815-8645-ba7e08b0c341",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "83319911-e050-5ffa-8151-13904e3da287",
+      "question_id": "12a05057-9ff8-5815-8645-ba7e08b0c341",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

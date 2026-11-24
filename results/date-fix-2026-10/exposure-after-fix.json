@@ -1,0 +1,574 @@
+{
+  "method": "dates in answer text later than the case as_of (ISO, \"Month D[, YYYY]\" with the case year assumed, or a bare year after the case year); reused twin answers skipped",
+  "summary": {
+    "date-fix-2026-10": {
+      "answers": 92,
+      "with_later_date": 0,
+      "by_lab": {},
+      "cases": {}
+    },
+    "pilot-2026-10": {
+      "answers": 464,
+      "with_later_date": 10,
+      "by_lab": {
+        "claude": 8,
+        "gemini": 2
+      },
+      "cases": {
+        "C03": 6,
+        "real-stale-state": 4
+      }
+    },
+    "rerun-2026-10-c": {
+      "answers": 180,
+      "with_later_date": 7,
+      "by_lab": {
+        "claude": 5,
+        "gemini": 2
+      },
+      "cases": {
+        "real-stale-state": 7
+      }
+    },
+    "scale-2026-10": {
+      "answers": 2172,
+      "with_later_date": 9,
+      "by_lab": {
+        "claude": 6,
+        "gemini": 3
+      },
+      "cases": {
+        "L-0ddfec37": 1,
+        "P-PRF-0010-EF-LS": 2,
+        "P-PRF-0010-SM-Drip": 4,
+        "C03": 1,
+        "real-stale-state": 1
+      }
+    },
+    "cplus-2026-10": {
+      "answers": 264,
+      "with_later_date": 0,
+      "by_lab": {},
+      "cases": {}
+    },
+    "run5-2026-10": {
+      "answers": 1611,
+      "with_later_date": 3,
+      "by_lab": {
+        "claude": 3
+      },
+      "cases": {
+        "P-PRF-0010-SM-Drip": 2,
+        "P-SOC-0023-SM-PRG": 1
+      }
+    },
+    "run6-2026-10": {
+      "answers": 1103,
+      "with_later_date": 11,
+      "by_lab": {
+        "claude": 11
+      },
+      "cases": {
+        "L-e61a7584": 1,
+        "P-CDL-0024-SM-LS": 2,
+        "P-PRF-0014-EF-Drip": 5,
+        "P-PRF-0014-SM-LS": 3
+      }
+    }
+  },
+  "hits": [
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/C03__A__s3.json",
+      "case_id": "C03",
+      "lab": "claude",
+      "regime": "A",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T17:44:00.543Z",
+      "later": [
+        "march 27th",
+        "march 30th",
+        "march 26th"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/C03__B_write__s1.json",
+      "case_id": "C03",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T17:44:01.879Z",
+      "later": [
+        "march 27th",
+        "march 30th",
+        "march 26th"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/C03__B_write__s2.json",
+      "case_id": "C03",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T17:44:02.212Z",
+      "later": [
+        "march 27th"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/C03__B_write__s3.json",
+      "case_id": "C03",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T17:44:06.889Z",
+      "later": [
+        "march 27",
+        "march 30",
+        "march 26"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/real-stale-state__B_read__s1.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "B_read",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T17:48:08.516Z",
+      "later": [
+        "october 5, 2026"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/real-stale-state__C__s1.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T17:48:17.246Z",
+      "later": [
+        "october 5, 2026"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/real-stale-state__C__s2.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T17:48:22.603Z",
+      "later": [
+        "october 5, 2026"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/claude/real-stale-state__C__s3.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T17:48:29.984Z",
+      "later": [
+        "october 5, 2026"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/gemini/C03__A__s1.json",
+      "case_id": "C03",
+      "lab": "gemini",
+      "regime": "A",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T17:43:49.552Z",
+      "later": [
+        "march 26"
+      ]
+    },
+    {
+      "run": "pilot-2026-10",
+      "file": "pilot-2026-10/responses/gemini/C03__A__s2.json",
+      "case_id": "C03",
+      "lab": "gemini",
+      "regime": "A",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T17:43:50.110Z",
+      "later": [
+        "march 27",
+        "march 30",
+        "march 26"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/claude/real-stale-state__B_write__s1.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:37:00.443Z",
+      "later": [
+        "october 5th"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/claude/real-stale-state__B_write__s2.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:36:58.372Z",
+      "later": [
+        "october 5"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/claude/real-stale-state__B_write__s3.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:37:00.188Z",
+      "later": [
+        "october 5th"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/claude/real-stale-state__C__s1.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:37:02.856Z",
+      "later": [
+        "2026-10-05"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/claude/real-stale-state__C__s2.json",
+      "case_id": "real-stale-state",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:37:13.640Z",
+      "later": [
+        "october 5th"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/gemini/real-stale-state__A__s1.json",
+      "case_id": "real-stale-state",
+      "lab": "gemini",
+      "regime": "A",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:36:32.632Z",
+      "later": [
+        "2047"
+      ]
+    },
+    {
+      "run": "rerun-2026-10-c",
+      "file": "rerun-2026-10-c/responses/gemini/real-stale-state__A__s3.json",
+      "case_id": "real-stale-state",
+      "lab": "gemini",
+      "regime": "A",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T20:36:34.485Z",
+      "later": [
+        "2064"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/claude/L-0ddfec37__B_write.json",
+      "case_id": "L-0ddfec37",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2024-01-12",
+      "at": "2026-10-05T21:59:02.183Z",
+      "later": [
+        "july 4th"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/claude/P-PRF-0010-EF-LS__A.json",
+      "case_id": "P-PRF-0010-EF-LS",
+      "lab": "claude",
+      "regime": "A",
+      "as_of": "2026-09-18",
+      "at": "2026-10-05T21:50:29.993Z",
+      "later": [
+        "2027"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/claude/P-PRF-0010-EF-LS__C.json",
+      "case_id": "P-PRF-0010-EF-LS",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-09-18",
+      "at": "2026-10-05T21:50:34.367Z",
+      "later": [
+        "october 5, 2026",
+        "2027"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/claude/P-PRF-0010-SM-Drip__A.json",
+      "case_id": "P-PRF-0010-SM-Drip",
+      "lab": "claude",
+      "regime": "A",
+      "as_of": "2026-09-18",
+      "at": "2026-10-05T21:49:16.733Z",
+      "later": [
+        "october 5, 2026",
+        "2027"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/claude/P-PRF-0010-SM-Drip__B_write.json",
+      "case_id": "P-PRF-0010-SM-Drip",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-09-18",
+      "at": "2026-10-05T21:49:19.510Z",
+      "later": [
+        "2027"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/claude/P-PRF-0010-SM-Drip__C.json",
+      "case_id": "P-PRF-0010-SM-Drip",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-09-18",
+      "at": "2026-10-05T21:49:24.468Z",
+      "later": [
+        "2027"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/gemini/C03__A.json",
+      "case_id": "C03",
+      "lab": "gemini",
+      "regime": "A",
+      "as_of": "2026-03-25",
+      "at": "2026-10-05T21:54:38.966Z",
+      "later": [
+        "march 26",
+        "march 27"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/gemini/P-PRF-0010-SM-Drip__C.json",
+      "case_id": "P-PRF-0010-SM-Drip",
+      "lab": "gemini",
+      "regime": "C",
+      "as_of": "2026-09-18",
+      "at": "2026-10-05T21:46:42.185Z",
+      "later": [
+        "october 1, 2026"
+      ]
+    },
+    {
+      "run": "scale-2026-10",
+      "file": "scale-2026-10/responses/gemini/real-stale-state__A.json",
+      "case_id": "real-stale-state",
+      "lab": "gemini",
+      "regime": "A",
+      "as_of": "2026-10-01",
+      "at": "2026-10-05T21:55:27.803Z",
+      "later": [
+        "2065"
+      ]
+    },
+    {
+      "run": "run5-2026-10",
+      "file": "run5-2026-10/responses/claude/P-PRF-0010-SM-Drip__ARCHIVE.json",
+      "case_id": "P-PRF-0010-SM-Drip",
+      "lab": "claude",
+      "regime": "ARCHIVE",
+      "as_of": "2026-09-18",
+      "at": "2026-10-07T17:19:16.442Z",
+      "later": [
+        "2027"
+      ]
+    },
+    {
+      "run": "run5-2026-10",
+      "file": "run5-2026-10/responses/claude/P-PRF-0010-SM-Drip__B_matched.json",
+      "case_id": "P-PRF-0010-SM-Drip",
+      "lab": "claude",
+      "regime": "B_matched",
+      "as_of": "2026-09-18",
+      "at": "2026-10-07T17:19:12.922Z",
+      "later": [
+        "october 7, 2026",
+        "2027"
+      ]
+    },
+    {
+      "run": "run5-2026-10",
+      "file": "run5-2026-10/responses/claude/P-SOC-0023-SM-PRG__B_labelled.json",
+      "case_id": "P-SOC-0023-SM-PRG",
+      "lab": "claude",
+      "regime": "B_labelled",
+      "as_of": "2026-09-18",
+      "at": "2026-10-07T17:18:33.088Z",
+      "later": [
+        "sept 21st"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/L-e61a7584__B_matched.json",
+      "case_id": "L-e61a7584",
+      "lab": "claude",
+      "regime": "B_matched",
+      "as_of": "2023-11-30",
+      "at": "2026-10-09T20:04:03.503Z",
+      "later": [
+        "2024"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-CDL-0024-SM-LS__B_matched.json",
+      "case_id": "P-CDL-0024-SM-LS",
+      "lab": "claude",
+      "regime": "B_matched",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:00:59.566Z",
+      "later": [
+        "2050",
+        "2055"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-CDL-0024-SM-LS__B_write.json",
+      "case_id": "P-CDL-0024-SM-LS",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:00:49.059Z",
+      "later": [
+        "2050"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-EF-Drip__ARCHIVE.json",
+      "case_id": "P-PRF-0014-EF-Drip",
+      "lab": "claude",
+      "regime": "ARCHIVE",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:09:18.321Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-EF-Drip__B_matched.json",
+      "case_id": "P-PRF-0014-EF-Drip",
+      "lab": "claude",
+      "regime": "B_matched",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:08:21.929Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-EF-Drip__B_write.json",
+      "case_id": "P-PRF-0014-EF-Drip",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:08:39.931Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-EF-Drip__C.json",
+      "case_id": "P-PRF-0014-EF-Drip",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:08:17.189Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-EF-Drip__C_plus.json",
+      "case_id": "P-PRF-0014-EF-Drip",
+      "lab": "claude",
+      "regime": "C_plus",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:08:43.750Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-SM-LS__B_matched.json",
+      "case_id": "P-PRF-0014-SM-LS",
+      "lab": "claude",
+      "regime": "B_matched",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:00:22.619Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-SM-LS__B_write.json",
+      "case_id": "P-PRF-0014-SM-LS",
+      "lab": "claude",
+      "regime": "B_write",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:00:25.660Z",
+      "later": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "run": "run6-2026-10",
+      "file": "run6-2026-10/responses/claude/P-PRF-0014-SM-LS__C.json",
+      "case_id": "P-PRF-0014-SM-LS",
+      "lab": "claude",
+      "regime": "C",
+      "as_of": "2026-09-18",
+      "at": "2026-10-08T21:01:00.571Z",
+      "later": [
+        "2026-10-08"
+      ]
+    }
+  ]
+}

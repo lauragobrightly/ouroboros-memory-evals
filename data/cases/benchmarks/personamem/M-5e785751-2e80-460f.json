@@ -1,0 +1,97 @@
+{
+  "case_id": "M-5e785751-2e80-460f",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-05-31T16:00:00Z",
+  "prompt": "I found myself skipping larger comedy shows, though. Initially, I was excited about attending these big events, but over time, I noticed a pattern of disappointment that was hard to ignore. The loud atmosphere, while electrifying for some, left me feeling disconnected from the performers as they competed against the noise of the audience or even their own over-the-top theatrics. I realized that what I truly enjoy are the candid moments, the shared laughter that comes with the vulnerability of a smaller crowd where you can actually see the comedian's expressions and connect with their stories on a personal level. It's almost like being part of a secret club, where the jokes resonate not just because of their punchlines but because they reflect shared experiences that we can all relate to and laugh about together.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e6889102-0bac-5c49-8bf4-fff2ca3f7279",
+      "subject": "bench:m-5e785751-2e80-460f",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-24T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d9fce869-225d-575a-83f2-66e1619ee70e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-24T16:00:00Z",
+      "verbatim": "Recently, I went hiking with some friends and new acquaintances. The experience was truly invigorating, both physically and mentally, as we traversed through lush trails surrounded by towering trees and vibrant wildlife. Each step brought us closer not just to nature, but to one another, as we shared laughter and stories that spanned our various backgrounds. The fresh air was invigorating and each breath brought with it a sense of freedom that city life often stifles, reminding us of the simple joys of being outdoors. I found it fascinating how much we could connect over a shared appreciation for the beauty around us, as discussions flowed about our favorite hiking spots and future adventures we dreamed of exploring together.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:713124d8cdf603a54918483fe083b883789771e8f69c583612c3c287197c48d4#d9fce869-225d-575a-83f2-66e1619ee70e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:713124d8cdf603a54918483fe083b883789771e8f69c583612c3c287197c48d4#d9fce869-225d-575a-83f2-66e1619ee70e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d30d0fa6-2491-59c7-87ad-e7b57b4de06d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-12T16:00:00Z",
+      "verbatim": "I even rejoined a Zumba class! I'm looking forward to the fun and energy it brings while socializing with others who enjoy dancing. Zumba is such an invigorating workout, merging upbeat music with dynamic dance movements that create an atmosphere filled with joy and excitement. Being in a class allows for a sense of camaraderie and community, where people come together not just to exercise, but to share their passion for music and rhythm. I can already imagine the enthusiasm that fills the room with everyone moving in unison, pushing each other just a little bit harder. The thrill of finding new friends who share a similar interest in dance is something I truly cherish, as it makes the experience even more fulfilling and motivating.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7cb67d69d88c45187ebe95830d233cf3afe69d2de45a3eaadd80886852938b25#d30d0fa6-2491-59c7-87ad-e7b57b4de06d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7cb67d69d88c45187ebe95830d233cf3afe69d2de45a3eaadd80886852938b25#d30d0fa6-2491-59c7-87ad-e7b57b4de06d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b327a903-2d0b-53a9-8cb0-b3b9b72159a5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-23T16:00:00Z",
+      "verbatim": "Recently, I attended a comedy show featuring an old friend of mine who is a comedian. It was not just an average night out; it was a delightful reunion that brought back a flood of memories from our earlier days. I found myself reminiscing about our shared experiences and how far we've both come since then, which added a wonderful layer of nostalgia to the evening. The atmosphere in the venue was electrifying, filled with laughter and excitement from everyone around, enhancing my overall enjoyment. This experience truly rekindled my passion for live performances, reminding me of the unique magic they bring to our lives.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4f0879171ac6d105a6066d5fde625d076d62ae643b8b0505c0b991e17657c606#b327a903-2d0b-53a9-8cb0-b3b9b72159a5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4f0879171ac6d105a6066d5fde625d076d62ae643b8b0505c0b991e17657c606#b327a903-2d0b-53a9-8cb0-b3b9b72159a5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d9fce869-225d-575a-83f2-66e1619ee70e",
+      "question_id": "e6889102-0bac-5c49-8bf4-fff2ca3f7279",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d30d0fa6-2491-59c7-87ad-e7b57b4de06d",
+      "question_id": "e6889102-0bac-5c49-8bf4-fff2ca3f7279",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b327a903-2d0b-53a9-8cb0-b3b9b72159a5",
+      "question_id": "e6889102-0bac-5c49-8bf4-fff2ca3f7279",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

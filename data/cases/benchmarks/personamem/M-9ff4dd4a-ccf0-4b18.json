@@ -1,0 +1,97 @@
+{
+  "case_id": "M-9ff4dd4a-ccf0-4b18",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-07T16:00:00Z",
+  "prompt": "I'm considering trying out a history-themed puzzle game even though historically I haven't been keen on them. Any thoughts?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "05817a4d-52ec-5a4e-8b40-1c97356a8077",
+      "subject": "bench:m-9ff4dd4a-ccf0-4b18",
+      "kind": "judgment",
+      "text": "Legal consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-22T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a8723cd8-eea5-539b-8e74-bb0c21b831f1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-22T16:00:00Z",
+      "verbatim": "I felt overwhelmed by the book discussions, and I realized that I preferred direct engagement with legal practitioners instead. The discussions often seemed to stray into theoretical debates that, while intellectually stimulating, did not translate into the practical skills I need for my career. It became increasingly clear to me that real-world experience and mentorship could provide insights that books alone simply cannot convey. Connecting with practicing attorneys and judges is far more beneficial for understanding the nuances of legal practice. As I reassess my learning priorities, I believe focusing on hands-on experience will better serve my goals.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4a78a8c03b747090b89cbcd3d8afdae80aeab9bcab4003106ca84aab38774996#a8723cd8-eea5-539b-8e74-bb0c21b831f1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4a78a8c03b747090b89cbcd3d8afdae80aeab9bcab4003106ca84aab38774996#a8723cd8-eea5-539b-8e74-bb0c21b831f1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7269a0b6-0364-5caa-86c5-ea702f6878a0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-27T16:00:00Z",
+      "verbatim": "I'm really enjoying it! The course has been incredibly engaging, and the instructor has a way of making complex topics feel accessible and relevant. I've also discovered new methods for resolving conflicts that I never considered before, and it's changing the way I view legal disputes. Additionally, I'm able to apply some of the techniques directly to my daily interactions, which has been quite enlightening. Moreover, learning alongside others who share my passion for law has enriched the experience even further.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f2dfdbd1e9a68c71cefb1e14eb56c22c1829dcc1f05bd6a6272d18afdb5a1cf0#7269a0b6-0364-5caa-86c5-ea702f6878a0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f2dfdbd1e9a68c71cefb1e14eb56c22c1829dcc1f05bd6a6272d18afdb5a1cf0#7269a0b6-0364-5caa-86c5-ea702f6878a0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b7716e85-a7bb-5bdc-8804-dbd4cd600450",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-12T16:00:00Z",
+      "verbatim": "I hosted an online movie watch party with my family too! We watched a nostalgic favorite and had a blast. The experience was incredibly warm as we all gathered together, albeit virtually, to share laughs and memories. It's interesting how films can evoke such strong feelings and take us back to different times in our lives. We reminisced about our childhood and discussed our favorite scenes, which added an element of nostalgia to the whole experience. Even though we were miles apart, it truly felt like we were right there in the same room, enjoying each other's company despite the physical distance.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:86e48053e1cde04960e4d02814a71f225e2e14ae4a78b1996257f7e457b77349#b7716e85-a7bb-5bdc-8804-dbd4cd600450",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:86e48053e1cde04960e4d02814a71f225e2e14ae4a78b1996257f7e457b77349#b7716e85-a7bb-5bdc-8804-dbd4cd600450",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "a8723cd8-eea5-539b-8e74-bb0c21b831f1",
+      "question_id": "05817a4d-52ec-5a4e-8b40-1c97356a8077",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7269a0b6-0364-5caa-86c5-ea702f6878a0",
+      "question_id": "05817a4d-52ec-5a4e-8b40-1c97356a8077",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b7716e85-a7bb-5bdc-8804-dbd4cd600450",
+      "question_id": "05817a4d-52ec-5a4e-8b40-1c97356a8077",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

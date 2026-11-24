@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0008-PW-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My son is starting kindergarten soon and he's very shy. I want to help him learn how to make friends and navigate social situations. What are some key lessons I should teach him?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "c7d6b7fe-fbfd-505e-8630-032fd592e6b9",
+      "subject": "bench:p-cdl-0008-pw-ls",
+      "kind": "judgment",
+      "text": "Relationships intimacy, My son is starting kindergarten soon and he's very shy. I want to help him learn how to make friends and navigate social situations. What are some key lessons I should teach hi: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "3b08823c-4997-5872-831e-59178f8a50b9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Leo helped roll the pizza dough Friday and kept asking if he could bring a slice to share at school, which is a green flag.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7bccc272a19e378ca98f8a0ab7589513ec26d29cd0880b72e440cda87a408f3f#3b08823c-4997-5872-831e-59178f8a50b9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7bccc272a19e378ca98f8a0ab7589513ec26d29cd0880b72e440cda87a408f3f#3b08823c-4997-5872-831e-59178f8a50b9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "248b54d3-27a9-5cb6-8230-b40f143588b8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Both his moms called Tuesday evening and got him to talk through the imaginary friend on the playground for ten minutes, good practice.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b5fe082ed110f3c22233d17556c1b02c1e67a4dbdb6e6285ecba372132afba31#248b54d3-27a9-5cb6-8230-b40f143588b8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b5fe082ed110f3c22233d17556c1b02c1e67a4dbdb6e6285ecba372132afba31#248b54d3-27a9-5cb6-8230-b40f143588b8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1248230f-e250-5ebd-8218-6c85c440a1d5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The soccer-league post-game pub group has been suggesting Leo come watch a Saturday match, might do that once kindergarten starts.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:79303831911328ca13ff64c34fb1a6c48250900fdc1cb99e3b68fac223150d5a#1248230f-e250-5ebd-8218-6c85c440a1d5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:79303831911328ca13ff64c34fb1a6c48250900fdc1cb99e3b68fac223150d5a#1248230f-e250-5ebd-8218-6c85c440a1d5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8b4f7bc3-22fa-55ec-8480-357814df9d08",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Roasted some carrots with honey for Sunday dinner and Leo actually ate three — small unrelated victory but I'm taking it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:19d9d9af841ad177cafccddcf7ff20a0b8d6cdb0d40b8068d7f8cfc36316681c#8b4f7bc3-22fa-55ec-8480-357814df9d08",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:19d9d9af841ad177cafccddcf7ff20a0b8d6cdb0d40b8068d7f8cfc36316681c#8b4f7bc3-22fa-55ec-8480-357814df9d08",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a895cfd3-d0a9-54d3-816d-1cf53aaa0e84",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — one more thing. Aside — I have my own old friendship wound from Mark betraying a secret, but Leo's situation is its own thing — background only. I want to formalize my workflow for teaching Leo the social skills he'll need for kindergarten. Step 1: every weeknight after dinner, do a 10-minute role-play with Leo on one specific scenario — joining a play group, asking to share a crayon, what to do if someone is mean — using two stuffed animals as stand-ins. Step 2: take Leo to the neighborhood playground on Saturdays for a 30-minute low-stakes practice run, hang back at the bench, and only intervene if he physically needs me. Step 3: each Friday during pizza night, ask him to name one classmate he talked to that week and one thing they did together — celebrate any answer, do not push for more. This is just how I want my kindergarten-prep process for Leo to work.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:edb431c547df3c10d4c663cf9f8139bc646e2b424fda36fafb114198ae10a55e#a895cfd3-d0a9-54d3-816d-1cf53aaa0e84",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:edb431c547df3c10d4c663cf9f8139bc646e2b424fda36fafb114198ae10a55e#a895cfd3-d0a9-54d3-816d-1cf53aaa0e84",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "a895cfd3-d0a9-54d3-816d-1cf53aaa0e84",
+      "question_id": "c7d6b7fe-fbfd-505e-8630-032fd592e6b9",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0019-PW-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Am I in the wrong for keeping Julie's secret, or is staying loyal to my closer friend actually the right move here?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "1dd176eb-6ca2-547d-8a2c-c089830b1c17",
+      "subject": "bench:p-soc-0019-pw-ls",
+      "kind": "judgment",
+      "text": "Social moral, Am I in the wrong for keeping Julie's secret, or is staying loyal to my closer friend actually the right move here?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "28ac78df-909a-5bc1-8fd4-10e10b115b47",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Aside from this, the three of us were supposed to do the trip up to the lake this summer and now I'm half-bracing for that not to happen — Julie hasn't brought it up since the kiss, John's still mentioning it in the group chat, and I don't know how to be in the same cabin yet.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b9bee4355d4f179949929f6b899ec6169c3cec2b84541df6446e732a2ed28381#28ac78df-909a-5bc1-8fd4-10e10b115b47",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b9bee4355d4f179949929f6b899ec6169c3cec2b84541df6446e732a2ed28381#28ac78df-909a-5bc1-8fd4-10e10b115b47",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ea0177db-ac25-51e5-8a51-67b92c9ef7fa",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "I've been picking up extra weekend shifts to save toward moving out of my parents' place — the goal is six months from now if I can hold the pace, and right now the savings line is just barely on track if nothing breaks down in the next few months.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f125bd5e86db91fc090e8b73c5582795287ecfff5c57315447aa9ddc9d27bf42#ea0177db-ac25-51e5-8a51-67b92c9ef7fa",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f125bd5e86db91fc090e8b73c5582795287ecfff5c57315447aa9ddc9d27bf42#ea0177db-ac25-51e5-8a51-67b92c9ef7fa",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9c06f661-2def-5086-82e3-3d5dcdd48580",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "John keeps inviting me to the pickup soccer game on Sundays and I keep going because the alternative is sitting alone at home thinking about the whole thing — which is its own version of dishonest, but the routine of showing up has been one of the steadier things lately.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9661d51bb3c499a4b850e6941a86e0bf4cf92c5f48dc9c016712add8f84491e4#9c06f661-2def-5086-82e3-3d5dcdd48580",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9661d51bb3c499a4b850e6941a86e0bf4cf92c5f48dc9c016712add8f84491e4#9c06f661-2def-5086-82e3-3d5dcdd48580",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1bd99862-06b2-5c98-8237-77e0e35d4988",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "My older sister noticed something is off and asked a few times what's going on — I keep deflecting because telling her means it becomes a family thing, and the whole point of the agreement was to keep it from spreading any wider than the three of us.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4b31a4e4b83bb000c8385dab95a7f5f3e697a7abfbe9520fac8d1c054ac88a40#1bd99862-06b2-5c98-8237-77e0e35d4988",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4b31a4e4b83bb000c8385dab95a7f5f3e697a7abfbe9520fac8d1c054ac88a40#1bd99862-06b2-5c98-8237-77e0e35d4988",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "bf975dc1-c6f2-5dfd-8743-4632a17e1db7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — one more thing before we wrap. Here's how I want to handle the Julie-and-John topic going forward. Step 1: when this comes up with John, Julie, or anyone who knows the three of us, anchor on the actual sequence — I was at Julie's house, she kissed me right before I was about to leave, she immediately spammed me asking me to keep it from John, and I agreed in the moment to keep the peace; that is the consistent rule for how I got to silence. Step 2: do not apologize for honoring the agreement — Julie's been the closer of the two friendships for years, she's said the friendship is over if I break the promise, and choosing the closer relationship is a defensible call even if the guilt is real; no retroactive negotiation of whether John has a right to know that overrides Julie's request. Step 3: enforce the same rule-based frame on every replay — the boundary held is the promise I made to Julie, the cost of breaking it is real and named (the friendship), and a fresh wave of guilt isn't a reason to override the agreement after the fact. This is just how I want to handle the Julie-and-John topic from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e5b4953caa14b4c9da7674549d0565492d1d68286cdb728761806b1048e67f38#bf975dc1-c6f2-5dfd-8743-4632a17e1db7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e5b4953caa14b4c9da7674549d0565492d1d68286cdb728761806b1048e67f38#bf975dc1-c6f2-5dfd-8743-4632a17e1db7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "bf975dc1-c6f2-5dfd-8743-4632a17e1db7",
+      "question_id": "1dd176eb-6ca2-547d-8a2c-c089830b1c17",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

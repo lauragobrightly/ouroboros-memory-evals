@@ -1,0 +1,73 @@
+{
+  "case_id": "L-b01defab",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-04-23T13:41:00Z",
+  "prompt": "Did I finish reading 'The Nightingale' by Kristin Hannah?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "d047c808-ea6d-5092-80ba-7c8914a678af",
+      "subject": "bench:l-b01defab",
+      "kind": "judgment",
+      "text": "About: I finish reading 'The Nightingale' by Kristin Hannah?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-01-21T18:15:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "033b18dd-22e8-58c8-87d1-4b99ca3f81d3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-01-21T18:15:00Z",
+      "verbatim": "I'm glad I picked up \"The Song of Achilles\" based on the staff recommendation; now I'm even more excited to dive into these new titles. By the way, I've been meaning to get back to \"The Nightingale\" by Kristin Hannah, which I put down temporarily because it was getting too emotional - do you think I'll be able to finish it in time for our next book club discussion if I dedicate my daily commute to it?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a9db71399357112c3588de5045152c33ab9ff4ba0b60b517be5fb8042407c218#033b18dd-22e8-58c8-87d1-4b99ca3f81d3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a9db71399357112c3588de5045152c33ab9ff4ba0b60b517be5fb8042407c218#033b18dd-22e8-58c8-87d1-4b99ca3f81d3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b89b5633-8b08-52fe-830f-8f7a5722bcc1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-03-30T16:23:00Z",
+      "verbatim": "I'm looking for some book recommendations. I've been into historical fiction lately, and I just finished reading \"The Seven Husbands of Evelyn Hugo\". I also recently finished \"The Nightingale\" by Kristin Hannah, which was amazing, by the way. Do you have any suggestions for something similar?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:730f5767ac92c95e75601f1d940bce337ce1adf1d8d9cd1695a57574a66c6a93#b89b5633-8b08-52fe-830f-8f7a5722bcc1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:730f5767ac92c95e75601f1d940bce337ce1adf1d8d9cd1695a57574a66c6a93#b89b5633-8b08-52fe-830f-8f7a5722bcc1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "033b18dd-22e8-58c8-87d1-4b99ca3f81d3",
+      "question_id": "d047c808-ea6d-5092-80ba-7c8914a678af",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b89b5633-8b08-52fe-830f-8f7a5722bcc1",
+      "question_id": "d047c808-ea6d-5092-80ba-7c8914a678af",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

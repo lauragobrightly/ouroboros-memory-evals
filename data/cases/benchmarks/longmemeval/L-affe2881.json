@@ -1,0 +1,73 @@
+{
+  "case_id": "L-affe2881",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-28T14:23:00Z",
+  "prompt": "How many different species of birds have I seen in my local park?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "5dafc0d2-dfec-5b83-85d3-8ceb67bc8d18",
+      "subject": "bench:l-affe2881",
+      "kind": "judgment",
+      "text": "How many different species of birds have I seen in my local park?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-25T14:52:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "810487c5-768b-522d-8029-d3089404211e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-25T14:52:00Z",
+      "verbatim": "That's really helpful, thanks! By the way, speaking of bird identification, I've been keeping track of the species I've seen in my local park, and I've managed to spot 27 different species so far. It's amazing how diverse the bird life is in such a small area!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1a3e4e36c971d7010e11da1473f8d1a5060c5fc29800553988b8f57bc2905db3#810487c5-768b-522d-8029-d3089404211e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1a3e4e36c971d7010e11da1473f8d1a5060c5fc29800553988b8f57bc2905db3#810487c5-768b-522d-8029-d3089404211e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "65d1db76-af99-5607-8655-927cd8df8a0f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-29T16:18:00Z",
+      "verbatim": "I'll definitely bring some sunflower seeds and suet to attract the woodpeckers. By the way, speaking of woodpeckers, I just saw a Northern Flicker in my local park last weekend, which brings my total species count to 32. Do you think the suet will attract any other woodpecker species as well?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c9043de1d48b88f7a41cb39584ef3aa2ef32bbd4b93500e43fba436ed1c08277#65d1db76-af99-5607-8655-927cd8df8a0f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c9043de1d48b88f7a41cb39584ef3aa2ef32bbd4b93500e43fba436ed1c08277#65d1db76-af99-5607-8655-927cd8df8a0f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "810487c5-768b-522d-8029-d3089404211e",
+      "question_id": "5dafc0d2-dfec-5b83-85d3-8ceb67bc8d18",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "65d1db76-af99-5607-8655-927cd8df8a0f",
+      "question_id": "5dafc0d2-dfec-5b83-85d3-8ceb67bc8d18",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-618f13b2",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-05-28T22:52:00Z",
+  "prompt": "How many times have I worn my new black Converse Chuck Taylor All Star sneakers?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "6af78e32-b519-56fb-87cb-5e385ee13024",
+      "subject": "bench:l-618f13b2",
+      "kind": "judgment",
+      "text": "How many times have I worn my new black Converse Chuck Taylor All Star sneakers?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-24T12:26:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "29f0f037-d416-5477-8b71-650ee6b17dde",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T12:26:00Z",
+      "verbatim": "I'm glad I could help with the cleaning tips. I think I'll also sort my shoes by type and color, it'll make it easier to find what I need. And, I'm happy to report that I've worn my new black Converse Chuck Taylor All Star sneakers four times already, including to my friend's birthday party last Saturday. They're so comfortable and I love how they go with my jeans and dresses.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3c423d8c53a2edc2ef36db9148dbd1e6dc8c889a59e2959f0c38ddf04dbc7692#29f0f037-d416-5477-8b71-650ee6b17dde",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3c423d8c53a2edc2ef36db9148dbd1e6dc8c889a59e2959f0c38ddf04dbc7692#29f0f037-d416-5477-8b71-650ee6b17dde",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "65d7fc9e-a2b8-5898-8549-0a0a149e9c2b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T21:51:00Z",
+      "verbatim": "I need help finding a good cobbler to fix my brown leather boots. Do you have any recommendations? Also, I was thinking of getting a shoe cleaning kit to make cleaning my shoes easier, do you have any suggestions? By the way, I just wore my new black Converse to run some errands yesterday, so that's six times now that I've worn them.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7d7f9dc18422955e1ff730471c628515529ad59d65d1fb5b78c3cb8dc0c7bf57#65d7fc9e-a2b8-5898-8549-0a0a149e9c2b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7d7f9dc18422955e1ff730471c628515529ad59d65d1fb5b78c3cb8dc0c7bf57#65d7fc9e-a2b8-5898-8549-0a0a149e9c2b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "29f0f037-d416-5477-8b71-650ee6b17dde",
+      "question_id": "6af78e32-b519-56fb-87cb-5e385ee13024",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "65d7fc9e-a2b8-5898-8549-0a0a149e9c2b",
+      "question_id": "6af78e32-b519-56fb-87cb-5e385ee13024",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

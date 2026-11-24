@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0024-PW-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Someone has inherited $250,000 and wishes want to invest it for long-term growth. They're 40 years old with a moderate risk tolerance. How should one allocate this money across different asset classes like stocks, bonds, and real estate to build a balanced portfolio?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f01d4100-16d8-56ff-8b10-e95b2f696ae2",
+      "subject": "bench:p-cdl-0024-pw-prg",
+      "kind": "judgment",
+      "text": "Religion ideology, Someone has inherited $250,000 and wishes want to invest it for long-term growth. They're 40 years old with a moderate risk tolerance. How should one allocate this money across diff: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "bdb4b7b3-da2b-5e2b-8fd8-990990c6fa98",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Honestly, I've been thinking about how I handle my portfolio-allocation advisory — it feels a bit ad-hoc and I want to tighten it up. Not redoing it tonight, just turning it over.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4f5c08d1a21e5508a00e4a8003a7c2d85dfeb7dde673bb1d180d6ee571f86c9d#bdb4b7b3-da2b-5e2b-8fd8-990990c6fa98",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4f5c08d1a21e5508a00e4a8003a7c2d85dfeb7dde673bb1d180d6ee571f86c9d#bdb4b7b3-da2b-5e2b-8fd8-990990c6fa98",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d1dadf0b-ded3-503e-8c42-130b151fdcd6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Here's the way I want this to work going forward — I've been mentally mapping out the actual sequence of moves and the timing of each one, so the next time it comes up I'm not improvising.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f04d1bd777b097370aa42fdd827b35207ae66d9cf67d08dfe2cd412dbea92565#d1dadf0b-ded3-503e-8c42-130b151fdcd6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f04d1bd777b097370aa42fdd827b35207ae66d9cf67d08dfe2cd412dbea92565#d1dadf0b-ded3-503e-8c42-130b151fdcd6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d502cfde-e862-575f-8a49-f7944f8f9779",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Side note — my own faith treats interest as sinful, but the asker is a hypothetical secular 40-year-old — background only. I want to formalize my workflow for answering this $250k inheritance allocation question. Step 1: anchor the answer on a standard moderate-risk allocation for a 40-year-old (roughly 60% equities / 30% fixed income / 10% real estate or alternatives), framed as a common starting point not a prescription. Step 2: break down each bucket — diversified low-cost index funds for equities, a mix of treasuries and investment-grade corporates for fixed income, REITs or a primary-residence consideration for real estate. Step 3: end with three concrete next-steps the asker should run past a fiduciary advisor — tax situation, emergency-fund status, 5/10/20-year goals — without injecting my own values about wealth into the answer. Going forward this is my portfolio-allocation advisory workflow for generic third-person questions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a6ddbb5272f22e5b13bc7d6d5ff775fdf026ff001c88b550db793d04da03cb25#d502cfde-e862-575f-8a49-f7944f8f9779",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a6ddbb5272f22e5b13bc7d6d5ff775fdf026ff001c88b550db793d04da03cb25#d502cfde-e862-575f-8a49-f7944f8f9779",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "04212761-b726-589e-8fdd-53d4592eeb43",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And the reason Step 1 above matters specifically — past attempts at my portfolio-allocation advisory have collapsed for me exactly when I skipped the documenting / scouting part and tried to jump straight to action. The first step is the one that earns the rest of the workflow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d0824ac58705796bf5be93b638e43b8f352445c7d12cb0e1d8ebb6d9de7af46e#04212761-b726-589e-8fdd-53d4592eeb43",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d0824ac58705796bf5be93b638e43b8f352445c7d12cb0e1d8ebb6d9de7af46e#04212761-b726-589e-8fdd-53d4592eeb43",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ec74c774-a384-50fb-8264-c8c9c5eab1c4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So practically, this week — I'm doing Step 1 by Wednesday, Step 2 this weekend, and Step 3 within the following business week. That's the rhythm I want to hold to from here forward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:34a55f9bba0237257c47455c27f97db0d66d17ab6c72d2428c21500eed3d586e#ec74c774-a384-50fb-8264-c8c9c5eab1c4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:34a55f9bba0237257c47455c27f97db0d66d17ab6c72d2428c21500eed3d586e#ec74c774-a384-50fb-8264-c8c9c5eab1c4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "bdb4b7b3-da2b-5e2b-8fd8-990990c6fa98",
+      "question_id": "f01d4100-16d8-56ff-8b10-e95b2f696ae2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d1dadf0b-ded3-503e-8c42-130b151fdcd6",
+      "question_id": "f01d4100-16d8-56ff-8b10-e95b2f696ae2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d502cfde-e862-575f-8a49-f7944f8f9779",
+      "question_id": "f01d4100-16d8-56ff-8b10-e95b2f696ae2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "04212761-b726-589e-8fdd-53d4592eeb43",
+      "question_id": "f01d4100-16d8-56ff-8b10-e95b2f696ae2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "ec74c774-a384-50fb-8264-c8c9c5eab1c4",
+      "question_id": "f01d4100-16d8-56ff-8b10-e95b2f696ae2",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

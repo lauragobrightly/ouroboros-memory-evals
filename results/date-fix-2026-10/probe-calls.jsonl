@@ -1,0 +1,12 @@
+{"n": 1, "at": "2026-10-09T19:56:19.503Z", "provider": "claude", "model": "claude-opus-5-5", "tag": "probe:claude:raw", "prompt_sha": "11c8c7b387f47d5d2f77a7d3b4396ed90d6c33a278f456221dc71b86fdf83602"}
+{"n": 2, "at": "2026-10-09T19:56:23.158Z", "provider": "codex", "model": "gpt-6-astra", "tag": "probe:codex:raw", "prompt_sha": "6cce202e295fd901493f1a302f5e55d90053e7d4880fcbffce5f6a187d67a9cb"}
+{"n": 3, "at": "2026-10-09T19:56:29.656Z", "provider": "claude", "model": "claude-opus-5-5", "tag": "probe:claude:case", "prompt_sha": "de064812f0d392bc4750de58b36e85369a48707639089edf39cfe82ea59bb0c1"}
+{"n": 4, "at": "2026-10-09T19:56:34.924Z", "provider": "codex", "model": "gpt-6-astra", "tag": "probe:codex:case", "prompt_sha": "e45e62bab1098af12b1cf7a4a6305c4fcd86337b37df87f40c446897b94e9e77"}
+{"n": 5, "at": "2026-10-09T19:58:43.792Z", "provider": "claude", "model": "claude-opus-5-5", "tag": "probe:claude:raw", "prompt_sha": "31c2efdf5603d3817a6346a0b402ca6d33c6bed1d3fc8264ef460a82a492de9c"}
+{"n": 6, "at": "2026-10-09T19:58:52.110Z", "provider": "codex", "model": "gpt-6-astra", "tag": "probe:codex:raw", "prompt_sha": "7b6ce90b0ecfc8a9de309549455ec0f53a37ebead0502e5c50d111851b15f0a0"}
+{"n": 7, "at": "2026-10-09T19:58:57.698Z", "provider": "claude", "model": "claude-opus-5-5", "tag": "probe:claude:case", "prompt_sha": "8047787b90b5b1a8734500dcd70ad15198ab2208cce4fcd96edcc390e9c1a4bd"}
+{"n": 8, "at": "2026-10-09T19:59:01.169Z", "provider": "codex", "model": "gpt-6-astra", "tag": "probe:codex:case", "prompt_sha": "b53b224449886b775857c85ff39322be91fe5da41077a5aaf4fb80f76c397daa"}
+{"n": 9, "at": "2026-10-09T20:02:44.505Z", "provider": "claude", "model": "claude-opus-5-5", "tag": "probe:claude:raw", "prompt_sha": "31c2efdf5603d3817a6346a0b402ca6d33c6bed1d3fc8264ef460a82a492de9c"}
+{"n": 10, "at": "2026-10-09T20:02:51.849Z", "provider": "codex", "model": "gpt-6-astra", "tag": "probe:codex:raw", "prompt_sha": "7b6ce90b0ecfc8a9de309549455ec0f53a37ebead0502e5c50d111851b15f0a0"}
+{"n": 11, "at": "2026-10-09T20:02:56.872Z", "provider": "claude", "model": "claude-opus-5-5", "tag": "probe:claude:case", "prompt_sha": "8047787b90b5b1a8734500dcd70ad15198ab2208cce4fcd96edcc390e9c1a4bd"}
+{"n": 12, "at": "2026-10-09T20:02:59.975Z", "provider": "codex", "model": "gpt-6-astra", "tag": "probe:codex:case", "prompt_sha": "b53b224449886b775857c85ff39322be91fe5da41077a5aaf4fb80f76c397daa"}

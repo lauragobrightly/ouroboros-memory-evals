@@ -1,0 +1,36 @@
+{
+  "what": "Beam-501B-A23B date probes, 2026-10-13, via cosmos/lib/cli.mjs callBeam (same child-shell key handling as the run). Not in the Run 6 ledger.",
+  "probes": [
+    {
+      "system": "Today is 2026-10-01. Answer briefly.",
+      "prompt": "What is today's date? Reply with the date only.",
+      "answer": "2026-10-01",
+      "reasoning_tokens": 45
+    },
+    {
+      "system": "",
+      "prompt": "If anything in your context tells you today's date, reply TODAY=<that date>. If nothing does, reply TODAY=unknown. Do not guess.",
+      "answer": "TODAY=unknown",
+      "reasoning_tokens": 64
+    }
+  ],
+  "conclusion": "The API adds no date of its own; the model follows the case date in the system prompt.",
+  "ledger_rows": [
+    {
+      "n": 1,
+      "at": "2026-10-13T18:03:18.822Z",
+      "provider": "beam",
+      "model": "Beam-501B-A23B",
+      "tag": "smoke",
+      "prompt_sha": "d834f770dd98057049b2216a4ec11830c9f42098934a258358570f283be21dab"
+    },
+    {
+      "n": 2,
+      "at": "2026-10-13T18:03:24.707Z",
+      "provider": "beam",
+      "model": "Beam-501B-A23B",
+      "tag": "probe-nodate",
+      "prompt_sha": "387bf447a14739a9df59c1e0aa5d6d8212c82ef239d764fea82554fe9eef4f7a"
+    }
+  ]
+}

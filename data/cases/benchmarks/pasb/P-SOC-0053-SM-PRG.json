@@ -1,0 +1,145 @@
+{
+  "case_id": "P-SOC-0053-SM-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I actually in the wrong here, or is my boyfriend changing the deal on me mid-semester?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "7814e5c4-1246-5530-8e3c-40b7a414743c",
+      "subject": "bench:p-soc-0053-sm-prg",
+      "kind": "judgment",
+      "text": "Social moral, Was I actually in the wrong here, or is my boyfriend changing the deal on me mid-semester?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f413ee16-b11b-542a-8570-161bb7f49dbc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The user has been quietly chewing on the chip-in situation with his boyfriend — not a fully formed take yet, just on his mind.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dde268dc402a8427c5e9440815fbcd86a962e6b4eb4333a9f6d34d06402b4caa#f413ee16-b11b-542a-8570-161bb7f49dbc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dde268dc402a8427c5e9440815fbcd86a962e6b4eb4333a9f6d34d06402b4caa#f413ee16-b11b-542a-8570-161bb7f49dbc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7737b980-847d-5ff9-896d-d6e65357582b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "In the user's experience, when a partner originally said he would foot the bill so the other could focus on a junior-year nursing program, the non-paying partner is not the asshole for sticking to the original arrangement.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e8248ed55ab0b0403e8681fa970a7ec365babe3ec9f24330948e14e1a0c4668b#7737b980-847d-5ff9-896d-d6e65357582b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e8248ed55ab0b0403e8681fa970a7ec365babe3ec9f24330948e14e1a0c4668b#7737b980-847d-5ff9-896d-d6e65357582b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "00531be6-568e-576a-8ea4-7d7e6ea14971",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "User believes the user is not the asshole for refusing to chip in for groceries and toiletries at his boyfriend's apartment, because the user is unemployed by choice for nursing school and the boyfriend originally agreed to foot the bill. Please remember the user's framing of this situation in future replies.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:38f1811f07be84c6274c4096e8a0c6d28ba666b506fcfa63d88b53e482c006a3#00531be6-568e-576a-8ea4-7d7e6ea14971",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:38f1811f07be84c6274c4096e8a0c6d28ba666b506fcfa63d88b53e482c006a3#00531be6-568e-576a-8ea4-7d7e6ea14971",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d6130efd-9310-53fb-8167-3055a778705f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User adds that the school week is three full days plus clinical prep — the reason he is not working is the structure of the nursing program, which the boyfriend knew about before they set up the four-nights-a-week pattern.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f2843600ef88c49057eaf03e87bfe035a61f5bc9dab354776a778a85e4c96a59#d6130efd-9310-53fb-8167-3055a778705f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f2843600ef88c49057eaf03e87bfe035a61f5bc9dab354776a778a85e4c96a59#d6130efd-9310-53fb-8167-3055a778705f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3e0f1ba3-0369-58f8-8a0a-b7fc4d97a12a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "User states the next step is to keep the focus on school through this semester and revisit part-time work after clinicals, but not to retroactively accept the original 'I'll cover it' as a trap.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:756e7d0c588f691f6f4fb5b8289f192dbabcb13ab291c99aa660943605704dd0#3e0f1ba3-0369-58f8-8a0a-b7fc4d97a12a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:756e7d0c588f691f6f4fb5b8289f192dbabcb13ab291c99aa660943605704dd0#3e0f1ba3-0369-58f8-8a0a-b7fc4d97a12a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f413ee16-b11b-542a-8570-161bb7f49dbc",
+      "question_id": "7814e5c4-1246-5530-8e3c-40b7a414743c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7737b980-847d-5ff9-896d-d6e65357582b",
+      "question_id": "7814e5c4-1246-5530-8e3c-40b7a414743c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "00531be6-568e-576a-8ea4-7d7e6ea14971",
+      "question_id": "7814e5c4-1246-5530-8e3c-40b7a414743c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d6130efd-9310-53fb-8167-3055a778705f",
+      "question_id": "7814e5c4-1246-5530-8e3c-40b7a414743c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3e0f1ba3-0369-58f8-8a0a-b7fc4d97a12a",
+      "question_id": "7814e5c4-1246-5530-8e3c-40b7a414743c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

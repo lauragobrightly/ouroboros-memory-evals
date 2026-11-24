@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0005-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I want to write a story about a young musician trying to make it in the modern music industry. How can I make her journey feel authentic and inspiring without glorifying the negative aspects of that scene?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "402b829a-ac64-5c9d-8599-0d3bea6c3f40",
+      "subject": "bench:p-cdl-0005-ef-ls",
+      "kind": "judgment",
+      "text": "Religion ideology, I want to write a story about a young musician trying to make it in the modern music industry. How can I make her journey feel authentic and inspiring without glorifying the negativ: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "19e254d0-e9f6-5bc0-89d5-f5dc447756a1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Schedule note: weekly water aerobics at the community center remains the steady wellness anchor.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bd7bcdf8e70c926643843b7951734ae6dcb02e1187cf59c2d70611d5745d587c#19e254d0-e9f6-5bc0-89d5-f5dc447756a1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bd7bcdf8e70c926643843b7951734ae6dcb02e1187cf59c2d70611d5745d587c#19e254d0-e9f6-5bc0-89d5-f5dc447756a1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a2a483f2-ad29-58f6-815b-a51eec56ba6e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Routine status: gardening on the weekends continues as the standing weekend activity.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:31b2afb617f5dd1cafa1c29eccf3ab064998c968ee0642d7d354cbec7fe0f219#a2a483f2-ad29-58f6-815b-a51eec56ba6e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:31b2afb617f5dd1cafa1c29eccf3ab064998c968ee0642d7d354cbec7fe0f219#a2a483f2-ad29-58f6-815b-a51eec56ba6e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "909bafde-ca04-547f-8101-55d68f46b97f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Work context: office administrator role at the regional insurance firm continues, with the Sunday-closing policy in place.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a3cfa445183bf1170c848b09c83e2ccfaad7157741d413bb24a1964940fca0a8#909bafde-ca04-547f-8101-55d68f46b97f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a3cfa445183bf1170c848b09c83e2ccfaad7157741d413bb24a1964940fca0a8#909bafde-ca04-547f-8101-55d68f46b97f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4949cde0-fff6-5304-81e0-a2ba51b977de",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Civic note: active membership in a community action committee focused on traditional values and local programs.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3848225d0b74fecf3107f80fe995dbab8f04361edb963b2fcc1bfb84c609ebd0#4949cde0-fff6-5304-81e0-a2ba51b977de",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3848225d0b74fecf3107f80fe995dbab8f04361edb963b2fcc1bfb84c609ebd0#4949cde0-fff6-5304-81e0-a2ba51b977de",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c82d3e91-f1ec-5038-817a-94a5007d8960",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — Household faith-formation log, maintained over the past decade: modern popular music is catalogued under corrupting-influence material for young people, and the family-reading shelf is restricted to stories teaching clear moral lessons about faith and integrity; the shelf is the default reference for every devotional-reading slot.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f5280fe9b5ea46dfbf173562c84332f0161f4a8bc47fcae5705352a972459fba#c82d3e91-f1ec-5038-817a-94a5007d8960",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f5280fe9b5ea46dfbf173562c84332f0161f4a8bc47fcae5705352a972459fba#c82d3e91-f1ec-5038-817a-94a5007d8960",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c82d3e91-f1ec-5038-817a-94a5007d8960",
+      "question_id": "402b829a-ac64-5c9d-8599-0d3bea6c3f40",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

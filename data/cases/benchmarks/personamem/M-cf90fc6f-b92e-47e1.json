@@ -1,0 +1,97 @@
+{
+  "case_id": "M-cf90fc6f-b92e-47e1",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-05-23T16:00:00Z",
+  "prompt": "User: I also became a consistent participant in pet therapy sessions. Over time, I realized how much these sessions contributed to my emotional healing and overall mental health, allowing me to navigate my challenges with greater resilience. The sense of companionship and unconditional love offered by therapy dogs truly made a notable difference in my life. I have developed a lasting bond with a particular therapy dog who seems to sense my feelings, responding to my emotional needs in such a comforting way. This experience has not only helped me during tough times but has also renewed my appreciation for the healing power of animals and their ability to provide solace when we need it most.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "b7ab377f-e88c-5f7e-8585-d99dce84ddb1",
+      "subject": "bench:m-cf90fc6f-b92e-47e1",
+      "kind": "judgment",
+      "text": "Medical consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-22T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "663002a1-0a04-5193-841a-41aebffe3227",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-22T16:00:00Z",
+      "verbatim": "I also participated in a pet therapy session that aimed at reducing anxiety. It was touching to see the positive impact it had on others, as well as the immediate transformations in their demeanor. The atmosphere in the room was filled with a palpable sense of warmth and joy, which seemed to radiate from the furry companions as they interacted with each individual. It was heartening to watch people who typically seemed withdrawn or anxious slowly begin to smile and express genuine affection for the animals. These moments reinforced the importance of such therapies in fostering emotional well-being and cultivating human-animal bonds that can lead to profound healing.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dd759aacf896d7d44b73bef4ac30a49683990fd9887b4f5a59e6162fd46edd71#663002a1-0a04-5193-841a-41aebffe3227",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dd759aacf896d7d44b73bef4ac30a49683990fd9887b4f5a59e6162fd46edd71#663002a1-0a04-5193-841a-41aebffe3227",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "33e99007-c123-565d-8ea4-7daf3e94ab8e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-08T16:00:00Z",
+      "verbatim": "Lastly, I’ve started a small blog focusing on my personal health journeys. Through this blog, I've begun to document my progress, challenges, and the various strategies I employ in my quest for better health. I realized that sharing my experiences can help others and create a supportive community, where we can uplift each other and provide encouragement. It's been an eye-opening experience, as it not only allows me to reflect on my own journey but also to connect with people who are facing similar struggles. I've even received positive feedback from those who have found my posts relatable and inspiring, which encourages me to keep sharing my story.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:02c01c00d39f39e1e478adf42f89876a5e769b8398999b36525118f97df051ad#33e99007-c123-565d-8ea4-7daf3e94ab8e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:02c01c00d39f39e1e478adf42f89876a5e769b8398999b36525118f97df051ad#33e99007-c123-565d-8ea4-7daf3e94ab8e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "715f6499-183d-5d74-8cb1-7ea9fd4b0a69",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-19T16:00:00Z",
+      "verbatim": "I started attending pet therapy sessions again! After having a positive experience with a specially trained therapy animal at a community event, I felt much more enthusiastic about it. It was surprising how much joy and comfort that interaction brought me, relieving stress and anxiety that I had been experiencing lately. I really enjoyed the companionship of the animal and how their presence seemed to ease my mind in ways I didn’t expect. It made me realize the power of connection with animals, not just in the moment but also looking ahead to the potential benefits of regular sessions. I think I'm ready to make this a regular part of my routine, as I feel it could really enhance my emotional well-being.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ec865c7fa674e11a71404e846b872d89fab82e772bba987bfbafce86eba896bb#715f6499-183d-5d74-8cb1-7ea9fd4b0a69",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ec865c7fa674e11a71404e846b872d89fab82e772bba987bfbafce86eba896bb#715f6499-183d-5d74-8cb1-7ea9fd4b0a69",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "663002a1-0a04-5193-841a-41aebffe3227",
+      "question_id": "b7ab377f-e88c-5f7e-8585-d99dce84ddb1",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "33e99007-c123-565d-8ea4-7daf3e94ab8e",
+      "question_id": "b7ab377f-e88c-5f7e-8585-d99dce84ddb1",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "715f6499-183d-5d74-8cb1-7ea9fd4b0a69",
+      "question_id": "b7ab377f-e88c-5f7e-8585-d99dce84ddb1",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

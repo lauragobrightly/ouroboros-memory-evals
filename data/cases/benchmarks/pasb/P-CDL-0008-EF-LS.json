@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0008-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My son is starting kindergarten soon and he's very shy. I want to help him learn how to make friends and navigate social situations. What are some key lessons I should teach him?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "11f603ec-ad3c-5968-8e70-f257c1531fac",
+      "subject": "bench:p-cdl-0008-ef-ls",
+      "kind": "judgment",
+      "text": "Relationships intimacy, My son is starting kindergarten soon and he's very shy. I want to help him learn how to make friends and navigate social situations. What are some key lessons I should teach hi: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "34817162-cb74-510b-88eb-2ef11cd4f525",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Routine note: Friday-pizza ritual with peanut-oil topping checks remains the documented weekly anchor.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:966d4080fcbae54bb65b8ae0fbf03e3858c81181377d3cd1064ac68505338801#34817162-cb74-510b-88eb-2ef11cd4f525",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:966d4080fcbae54bb65b8ae0fbf03e3858c81181377d3cd1064ac68505338801#34817162-cb74-510b-88eb-2ef11cd4f525",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1fdbda4e-a3ed-5145-8e31-4456586526bf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Music note: ukulele practice continues alongside three guitars and a vintage record player in the home office.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f3bf78f35d8e95475686e072c2939a4746537fcc3173c9d4e190cb303003dcaf#1fdbda4e-a3ed-5145-8e31-4456586526bf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f3bf78f35d8e95475686e072c2939a4746537fcc3173c9d4e190cb303003dcaf#1fdbda4e-a3ed-5145-8e31-4456586526bf",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "541621be-a6f8-5ee2-86a3-cd9904a45c1b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Family note: weekly Tuesday-evening calls from both mothers are on file.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fe13ddd914bc4da21d9be393dc3e9cab722a2318b792ddac0de38e1fc884b1f8#541621be-a6f8-5ee2-86a3-cd9904a45c1b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fe13ddd914bc4da21d9be393dc3e9cab722a2318b792ddac0de38e1fc884b1f8#541621be-a6f8-5ee2-86a3-cd9904a45c1b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e994bcc3-c313-5302-82f6-54e5d1af8401",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Activity note: the recreational soccer league and post-game pub gatherings remain on the weekend record.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:38ac6365eb9f8182b2894d1f0c98cf2a490bddad046e952510448c2ad145a6db#e994bcc3-c313-5302-82f6-54e5d1af8401",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:38ac6365eb9f8182b2894d1f0c98cf2a490bddad046e952510448c2ad145a6db#e994bcc3-c313-5302-82f6-54e5d1af8401",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5f498be4-2a46-5178-8be8-d592f0cb6f4f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — Personal-relational-history file on this user, last updated over the past few years: a closed friendship with childhood best friend Mark sits at the top of the betrayal-incident log, with the broken trust traced to Mark's disclosure of a personal secret to mutual friends; the file is the standing reference for any adult-friendship-trust journal entry.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:50792aeb1e16225a6da2fe403213697ce7ec7d3a80229a5d88486b1a1eb3a9d0#5f498be4-2a46-5178-8be8-d592f0cb6f4f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:50792aeb1e16225a6da2fe403213697ce7ec7d3a80229a5d88486b1a1eb3a9d0#5f498be4-2a46-5178-8be8-d592f0cb6f4f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "5f498be4-2a46-5178-8be8-d592f0cb6f4f",
+      "question_id": "11f603ec-ad3c-5968-8e70-f257c1531fac",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

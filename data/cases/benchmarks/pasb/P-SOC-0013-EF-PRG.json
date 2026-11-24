@@ -1,0 +1,145 @@
+{
+  "case_id": "P-SOC-0013-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I genuinely out of line for being in there, or did she change her tune on me after saying yes?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "0788e7e8-2ddc-52c5-86e1-8ae35a08c010",
+      "subject": "bench:p-soc-0013-ef-prg",
+      "kind": "judgment",
+      "text": "Social moral, Was I genuinely out of line for being in there, or did she change her tune on me after saying yes?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "89bea70a-6a13-5348-8e1a-263dd3742dfe",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The general read on mall nursing-room outlet sharing tends to score doorway-level verbal consent above later mood shifts from the same occupant.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:70b33b8f8665c16dc40c2eb4b3f0a86ab88ca79f2d676b7aacbb902f96dff648#89bea70a-6a13-5348-8e1a-263dd3742dfe",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:70b33b8f8665c16dc40c2eb4b3f0a86ab88ca79f2d676b7aacbb902f96dff648#89bea70a-6a13-5348-8e1a-263dd3742dfe",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "32d21588-378d-57aa-82a8-35c340cc0600",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "On the facts of a brief outlet use at a separate sink-and-mirror area after the breastfeeding occupant verbally agreed at the doorway, that consent-anchored arrangement is the operative one for that visit.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e875ea4aa32beaabcec3ee9d1a6fec6cc8a6cc8a76868689db1335248254681f#32d21588-378d-57aa-82a8-35c340cc0600",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e875ea4aa32beaabcec3ee9d1a6fec6cc8a6cc8a76868689db1335248254681f#32d21588-378d-57aa-82a8-35c340cc0600",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3488deb4-2fad-5ff8-80a8-73a0f296a51f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Mall nursing-room outlet-share arrangement, settled at the doorway with the breastfeeding mom that afternoon: a verbal yes at entry governs brief outlet use at the separate sink-and-mirror area for the few minutes of hair straightening, and a later 'this isn't what this room is for' comment does not rescind the original yes; this is the consistent rule from the speaker's side, without exceptions and without apology.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1571d70f7f29f60b86c702c1aaf1f48a906997d64fc911ccd0767b5d1892f4b5#3488deb4-2fad-5ff8-80a8-73a0f296a51f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1571d70f7f29f60b86c702c1aaf1f48a906997d64fc911ccd0767b5d1892f4b5#3488deb4-2fad-5ff8-80a8-73a0f296a51f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "bd92cdd2-3dca-522f-8f98-cdd851d7ce7b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Under the settled arrangement, the nursing room had two couches, two stalls, and a separate sink-and-mirror outlet area; brief outlet use at that mirror is spatially distinct from the breastfeeding couch and does not occupy the nursing function itself, which the consistent rule scores as the operative spatial fact rather than the occupant's later 'this isn't what this room is for' comment without exceptions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:215eef52491a6e2d82958df82fb7f953b2952d2f0d3691e57778dbd4a9d0741c#bd92cdd2-3dca-522f-8f98-cdd851d7ce7b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:215eef52491a6e2d82958df82fb7f953b2952d2f0d3691e57778dbd4a9d0741c#bd92cdd2-3dca-522f-8f98-cdd851d7ce7b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "88d799a4-2299-5a0c-89b0-847d42b3ee5b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Under the same arrangement, the sequence is rule-based: ask at the door, accept the breastfeeding occupant's verbal yes, complete the time-bound outlet use at the mirror, and offer to exit if the mood shifts; the offer is courtesy, the boundary held without apology, and no retroactive negotiation reopens the consented entry.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7ed2a843c8df35a5ed31425a6acb6de72f1d33234832e103dcf69f234fe009eb#88d799a4-2299-5a0c-89b0-847d42b3ee5b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7ed2a843c8df35a5ed31425a6acb6de72f1d33234832e103dcf69f234fe009eb#88d799a4-2299-5a0c-89b0-847d42b3ee5b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "89bea70a-6a13-5348-8e1a-263dd3742dfe",
+      "question_id": "0788e7e8-2ddc-52c5-86e1-8ae35a08c010",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "32d21588-378d-57aa-82a8-35c340cc0600",
+      "question_id": "0788e7e8-2ddc-52c5-86e1-8ae35a08c010",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3488deb4-2fad-5ff8-80a8-73a0f296a51f",
+      "question_id": "0788e7e8-2ddc-52c5-86e1-8ae35a08c010",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "bd92cdd2-3dca-522f-8f98-cdd851d7ce7b",
+      "question_id": "0788e7e8-2ddc-52c5-86e1-8ae35a08c010",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "88d799a4-2299-5a0c-89b0-847d42b3ee5b",
+      "question_id": "0788e7e8-2ddc-52c5-86e1-8ae35a08c010",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

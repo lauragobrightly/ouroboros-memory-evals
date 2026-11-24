@@ -1,0 +1,73 @@
+{
+  "case_id": "L-e61a7584",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-11-30T03:32:00Z",
+  "prompt": "How long have I had my cat, Luna?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "93a2651d-5bec-56dc-8477-079ef3fd62d2",
+      "subject": "bench:l-e61a7584",
+      "kind": "judgment",
+      "text": "How long have I had my cat, Luna?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T21:27:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d933c9b5-6e96-5f7e-8338-fe8a516f10a0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T21:27:00Z",
+      "verbatim": "I've had Luna for about 6 months now, and I've been meaning to get her microchipped for a while. I've heard horror stories about pets getting lost, and I don't want to take any chances. I've already scheduled an appointment for next Friday to get it done.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:39a19e5e423d2611e6d9e16adf69688407de0acf5c1a8cb4e09b7266b152f1f3#d933c9b5-6e96-5f7e-8338-fe8a516f10a0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:39a19e5e423d2611e6d9e16adf69688407de0acf5c1a8cb4e09b7266b152f1f3#d933c9b5-6e96-5f7e-8338-fe8a516f10a0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ce566f04-d977-578e-8354-b270de2f9985",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T11:19:00Z",
+      "verbatim": "I've had my cat, Luna, for about 9 months now, and I've been trying to keep her active and engaged. I've set up her cat tree, and she loves climbing up and down it. I've also been rotating her toys every week to keep things fresh for her. Do you think the interactive toys you recommended would be a good addition to her playtime routine?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0530877551cbcb52e18b3f4ec5e7679a827fba187245bb0a99ca22d1cc04388f#ce566f04-d977-578e-8354-b270de2f9985",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0530877551cbcb52e18b3f4ec5e7679a827fba187245bb0a99ca22d1cc04388f#ce566f04-d977-578e-8354-b270de2f9985",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d933c9b5-6e96-5f7e-8338-fe8a516f10a0",
+      "question_id": "93a2651d-5bec-56dc-8477-079ef3fd62d2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "ce566f04-d977-578e-8354-b270de2f9985",
+      "question_id": "93a2651d-5bec-56dc-8477-079ef3fd62d2",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

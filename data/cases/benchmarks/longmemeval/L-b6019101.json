@@ -1,0 +1,73 @@
+{
+  "case_id": "L-b6019101",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-06T10:43:00Z",
+  "prompt": "How many MCU films did I watch in the last 3 months?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "ce0c137e-a209-5234-8423-0f26c5262553",
+      "subject": "bench:l-b6019101",
+      "kind": "judgment",
+      "text": "How many MCU films did I watch in the last 3 months?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-20T09:10:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8f1d9a82-9803-5814-8969-153441934d80",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-20T09:10:00Z",
+      "verbatim": "I've actually watched 4 MCU films in the last 3 months, and I think Spider-Man: Homecoming would be a great choice for our family movie night. Can you give me some suggestions for snacks and activities that would complement the movie?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:24c5dc84e78f1f0aaac8fc2e1cf7838e09ef865cb6a07b9a7e1b46d348d98f33#8f1d9a82-9803-5814-8969-153441934d80",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:24c5dc84e78f1f0aaac8fc2e1cf7838e09ef865cb6a07b9a7e1b46d348d98f33#8f1d9a82-9803-5814-8969-153441934d80",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "942b6537-2dc0-5c97-8d68-725b3dc982bf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-25T17:09:00Z",
+      "verbatim": "I'm planning a movie marathon with my family over the upcoming long weekend and I want to include some classic movies from my childhood. Can you give me some suggestions on what to watch? By the way, I've been on a roll with movies lately - I've watched 12 films in the last 3 months, including 5 MCU films, which is a lot for me!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f63dd738a7252f452e99da4a574e23412a4422e13ed0d88f0942591ef88aa3ed#942b6537-2dc0-5c97-8d68-725b3dc982bf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f63dd738a7252f452e99da4a574e23412a4422e13ed0d88f0942591ef88aa3ed#942b6537-2dc0-5c97-8d68-725b3dc982bf",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8f1d9a82-9803-5814-8969-153441934d80",
+      "question_id": "ce0c137e-a209-5234-8423-0f26c5262553",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "942b6537-2dc0-5c97-8d68-725b3dc982bf",
+      "question_id": "ce0c137e-a209-5234-8423-0f26c5262553",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

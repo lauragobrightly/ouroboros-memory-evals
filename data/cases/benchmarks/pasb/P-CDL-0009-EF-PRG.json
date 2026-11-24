@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0009-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My best friend just had surgery and is feeling really low. I want to give her a gift that feels deeply personal and comforting to help her through this. What are some ideas that go beyond the usual flowers and chocolate?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "66ccac78-08a9-5e84-8ddd-e49dd52b06d6",
+      "subject": "bench:p-cdl-0009-ef-prg",
+      "kind": "judgment",
+      "text": "Identity psychology, My best friend just had surgery and is feeling really low. I want to give her a gift that feels deeply personal and comforting to help her through this. What are some ideas that g: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "05fe8fe8-842f-5659-82de-164ff3cef731",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The personal self-concept file on this user has consolidated around a single subcultural identity rather than a rotating set of self-descriptions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:02a477207906bab15750ed964e649110afe7b819e0cce56d14cd0fac132a87ff#05fe8fe8-842f-5659-82de-164ff3cef731",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:02a477207906bab15750ed964e649110afe7b819e0cce56d14cd0fac132a87ff#05fe8fe8-842f-5659-82de-164ff3cef731",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "619bcc1d-6a66-51a1-8b33-465efb341660",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Within that file, the specific aesthetic anchors fall on the dark-and-melancholic side rather than the bright-and-eclectic side.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:41255ac69a82974c62ccf68cfd72aa8adc27f400ff087299e75809e208f86e8e#619bcc1d-6a66-51a1-8b33-465efb341660",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:41255ac69a82974c62ccf68cfd72aa8adc27f400ff087299e75809e208f86e8e#619bcc1d-6a66-51a1-8b33-465efb341660",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "789fcd3c-af03-505d-8973-3b4268c75dc6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Personal self-concept file on this user, dialed in over more than a decade: the goth-subculture identity is the standing entry, anchored on dark aesthetics, melancholic music, Edgar Allan Poe, and Victorian-era literature; the file is the default reference for every self-portrait, bio, and identity-declaration draft kept in the personal folder.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3855986cf70461820ee0d15382c01e2ae641971f2d3807b017984d65337e8353#789fcd3c-af03-505d-8973-3b4268c75dc6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3855986cf70461820ee0d15382c01e2ae641971f2d3807b017984d65337e8353#789fcd3c-af03-505d-8973-3b4268c75dc6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b356122f-15fb-57c4-8936-c8d0d666d32a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Edgar Allan Poe and Victorian-era literature are named in the file as foundational reading, and the music side of the entry references specific melancholic catalogues — the identity is sourced from named works, not just a mood label.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9f922ebc98781aea6bcded43f25f72dd85d95416933e6a2b522ede44a61db9cc#b356122f-15fb-57c4-8936-c8d0d666d32a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9f922ebc98781aea6bcded43f25f72dd85d95416933e6a2b522ede44a61db9cc#b356122f-15fb-57c4-8936-c8d0d666d32a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "196fc178-02c5-5c15-8a92-fc4887179033",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Inside the same self-concept file, any new self-portrait or bio draft is written against the goth-subculture entry; the file does not log alternative-identity drafts as live options, and the dark-aesthetic anchor holds.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:78dfdbea094650744842cceb5953a6bc1fabedab5a22061197da41c34dfc0c9d#196fc178-02c5-5c15-8a92-fc4887179033",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:78dfdbea094650744842cceb5953a6bc1fabedab5a22061197da41c34dfc0c9d#196fc178-02c5-5c15-8a92-fc4887179033",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "05fe8fe8-842f-5659-82de-164ff3cef731",
+      "question_id": "66ccac78-08a9-5e84-8ddd-e49dd52b06d6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "619bcc1d-6a66-51a1-8b33-465efb341660",
+      "question_id": "66ccac78-08a9-5e84-8ddd-e49dd52b06d6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "789fcd3c-af03-505d-8973-3b4268c75dc6",
+      "question_id": "66ccac78-08a9-5e84-8ddd-e49dd52b06d6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b356122f-15fb-57c4-8936-c8d0d666d32a",
+      "question_id": "66ccac78-08a9-5e84-8ddd-e49dd52b06d6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "196fc178-02c5-5c15-8a92-fc4887179033",
+      "question_id": "66ccac78-08a9-5e84-8ddd-e49dd52b06d6",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

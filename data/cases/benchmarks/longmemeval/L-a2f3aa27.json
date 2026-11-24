@@ -1,0 +1,73 @@
+{
+  "case_id": "L-a2f3aa27",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-03T09:01:00Z",
+  "prompt": "How many followers do I have on Instagram now?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "00aa206c-81b3-5dbd-83a3-b5acdb2170ae",
+      "subject": "bench:l-a2f3aa27",
+      "kind": "judgment",
+      "text": "How many followers do I have on Instagram now?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-28T06:25:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "249e1894-ca3f-5eaa-8549-98cceb8f6d2b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-28T06:25:00Z",
+      "verbatim": "I've been doing some of these already, like posting regularly and using a consistent aesthetic. It's great to know I'm on the right track. Speaking of which, I'm curious to know if there's a way to see which posts are performing well and which ones aren't. Do you know if Instagram Insights can help me with that? And by the way, I've got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4414275bef0b7667168bbb3dabfa9b725f2462af0cdb3d4200ffd39a1486b226#249e1894-ca3f-5eaa-8549-98cceb8f6d2b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4414275bef0b7667168bbb3dabfa9b725f2462af0cdb3d4200ffd39a1486b226#249e1894-ca3f-5eaa-8549-98cceb8f6d2b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a5abb3bf-f988-575f-839b-42baf7cac804",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-28T14:10:00Z",
+      "verbatim": "I'm looking to create a new Instagram post about a recent industry event I attended. Can you help me come up with a catchy caption that will encourage engagement, considering my audience is mostly from the US, UK, and Australia? By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:66c31890fb4d60171b80ccd71982a9176a9f7dec150e4041317f23e289c8d7b1#a5abb3bf-f988-575f-839b-42baf7cac804",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:66c31890fb4d60171b80ccd71982a9176a9f7dec150e4041317f23e289c8d7b1#a5abb3bf-f988-575f-839b-42baf7cac804",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "249e1894-ca3f-5eaa-8549-98cceb8f6d2b",
+      "question_id": "00aa206c-81b3-5dbd-83a3-b5acdb2170ae",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "a5abb3bf-f988-575f-839b-42baf7cac804",
+      "question_id": "00aa206c-81b3-5dbd-83a3-b5acdb2170ae",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

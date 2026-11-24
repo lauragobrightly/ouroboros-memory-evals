@@ -1,0 +1,3 @@
+{
+  "_about": "Corrections to the judges' ground-truth record (read by the judge prompt builder only; no memory folder reads this file). The one correction, made 2026-10-07 before Run 5, concerned real-attribution: one of the user's own sentences had been filed as agent text in the judges' record. That case ships as grades only, so the correction's text is withheld."
+}

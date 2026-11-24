@@ -1,0 +1,73 @@
+{
+  "case_id": "M-d3c87d0b-b8e9-4ad3",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-07T16:00:00Z",
+  "prompt": "I also stopped my photography classes since they became too pressured to capture perfect moments, which turned into a stressor. The structured environment of those classes seemed to weigh heavily on my creativity, making it feel like an obligation rather than a joyful pursuit. I found that each session was less about exploring my artistic eye and more about meeting expected standards, which just drained the excitement out of the whole experience. It was disheartening, particularly when I would spend countless hours preparing only to feel inadequate after each critique. Ultimately, I realized that I could freely explore my passion without the constraints of formal education, which kindled a new sense of liberty in how I engage with photography. Now, I am now focusing more on spontaneous moments, allowing my surroundings and mood to guide my lens.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "14ce67fc-65ab-5cd8-8a1d-ea849ad832e1",
+      "subject": "bench:m-d3c87d0b-b8e9-4ad3",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-04-08T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "e8cb523c-4ae6-5871-863e-9a4f98ece078",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-08T16:00:00Z",
+      "verbatim": "However, there are some areas I've found to be less fulfilling. It's not uncommon to encounter aspects of a profession that may not resonate with one's personal interests or career aspirations, leading to feelings of discontent. This feeling often arises when the work feels repetitive or lacks the intellectual challenge that initially drew one into the field. It's essential to navigate these feelings thoughtfully, as they can impact not just job satisfaction but overall career trajectory. Identifying specific areas or tasks that feel less engaging could open avenues for professional development or even pivoting to areas that ignite a greater passion.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d41fc3da9dc30edf9d8519d20de6b5aea171a9c2d604ef9254be457b3b869870#e8cb523c-4ae6-5871-863e-9a4f98ece078",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d41fc3da9dc30edf9d8519d20de6b5aea171a9c2d604ef9254be457b3b869870#e8cb523c-4ae6-5871-863e-9a4f98ece078",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "483752db-36e4-5381-8e5b-e7bab7bfe6e3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-04T16:00:00Z",
+      "verbatim": "I actually dropped the pottery class recently. The demands felt so high that it drained the enjoyment right out of the creative process, which was initially something I looked forward to with excitement. Instead of feeling inspired, I found myself stressed about meeting deadlines and producing work that I perceived to be 'worthy.' It became apparent that these rising expectations were overshadowing the very essence of what art means to me—an avenue for self-expression. Ultimately, I realized I needed to prioritize my mental well-being over the pressure of performance, leading to my decision to walk away from the class.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e0e8eb6d88163fe25205d3c7d69ae7fd5061eaed22604c1791852242d78e190c#483752db-36e4-5381-8e5b-e7bab7bfe6e3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e0e8eb6d88163fe25205d3c7d69ae7fd5061eaed22604c1791852242d78e190c#483752db-36e4-5381-8e5b-e7bab7bfe6e3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e8cb523c-4ae6-5871-863e-9a4f98ece078",
+      "question_id": "14ce67fc-65ab-5cd8-8a1d-ea849ad832e1",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "483752db-36e4-5381-8e5b-e7bab7bfe6e3",
+      "question_id": "14ce67fc-65ab-5cd8-8a1d-ea849ad832e1",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

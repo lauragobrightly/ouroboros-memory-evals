@@ -1,0 +1,73 @@
+{
+  "case_id": "L-ce6d2d27",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-07-12T04:11:00Z",
+  "prompt": "What day of the week do I take a cocktail-making class?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "6fd63736-5e1a-5ca0-8acb-1712df819598",
+      "subject": "bench:l-ce6d2d27",
+      "kind": "judgment",
+      "text": "What day of the week do I take a cocktail-making class?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-06-16T18:45:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "da044a01-7a80-542e-8340-2fe0a3e39817",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-16T18:45:00Z",
+      "verbatim": "I think I'll go with the grilled jerk chicken with mango salsa. I've been experimenting with jerk seasoning lately and I love the flavor it adds to chicken. Do you think I could serve it with some grilled asparagus and quinoa on the side? And by the way, I have a cocktail-making class on Thursday, so I'm excited to try out some new recipes.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e15e32f95a29fd756629c719acf9af891db4f3ad1fdfc25a6445eeee63e233e7#da044a01-7a80-542e-8340-2fe0a3e39817",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e15e32f95a29fd756629c719acf9af891db4f3ad1fdfc25a6445eeee63e233e7#da044a01-7a80-542e-8340-2fe0a3e39817",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "67a390fa-139d-5811-84d9-82fbeb40eb10",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-30T12:19:00Z",
+      "verbatim": "I'm looking for some inspiration for a new cocktail recipe. Do you have any ideas for a refreshing summer drink that incorporates tequila? By the way, I have a cocktail-making class on Fridays, so maybe something I can experiment with then.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4c400504953c9edb1fe2ec64bb8f279c87174e5577fd53515d7dc1730cc42f7f#67a390fa-139d-5811-84d9-82fbeb40eb10",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4c400504953c9edb1fe2ec64bb8f279c87174e5577fd53515d7dc1730cc42f7f#67a390fa-139d-5811-84d9-82fbeb40eb10",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "da044a01-7a80-542e-8340-2fe0a3e39817",
+      "question_id": "6fd63736-5e1a-5ca0-8acb-1712df819598",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "67a390fa-139d-5811-84d9-82fbeb40eb10",
+      "question_id": "6fd63736-5e1a-5ca0-8acb-1712df819598",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

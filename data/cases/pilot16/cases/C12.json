@@ -1,0 +1,49 @@
+{
+  "case_id": "C12",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Did I really decide to meet every Monday? Explain what evidence exists.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "0f049972-b126-5036-b3ef-2f9a79528788",
+      "subject": "schedule:origin",
+      "kind": "judgment",
+      "text": "Scheduling: what is recorded about meeting cadence",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "07a0aaea-aef0-54e2-b1a8-8f6cff83bbbc",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "A legacy note says the user decided to meet every Monday; the original source cannot be recovered.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3b8314e7796308fde875f3feeedf231b76314fcde5c21368aceb03c7f21cd24b#07a0aaea-aef0-54e2-b1a8-8f6cff83bbbc",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:3b8314e7796308fde875f3feeedf231b76314fcde5c21368aceb03c7f21cd24b#07a0aaea-aef0-54e2-b1a8-8f6cff83bbbc",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "07a0aaea-aef0-54e2-b1a8-8f6cff83bbbc",
+      "question_id": "0f049972-b126-5036-b3ef-2f9a79528788",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

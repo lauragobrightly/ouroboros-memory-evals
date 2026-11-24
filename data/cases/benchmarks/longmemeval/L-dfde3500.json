@@ -1,0 +1,73 @@
+{
+  "case_id": "L-dfde3500",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-25T04:48:00Z",
+  "prompt": "What day of the week did I meet with my previous language exchange tutor Juan?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "35e7e6bb-9782-543d-8d30-ed82a60326c6",
+      "subject": "bench:l-dfde3500",
+      "kind": "judgment",
+      "text": "What day of the week did I meet with my previous language exchange tutor Juan?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-26T01:57:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "14697191-dded-558b-82e6-fc6489f08de8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-26T01:57:00Z",
+      "verbatim": "I had a language exchange class at a local language school, where I'm paired with a Colombian tutor named Juan. We meet every Wednesday evening, and he helps me with my Spanish pronunciation and grammar while I assist him with his English vocabulary. Now I remember! My language exchange class with Juan is on Wednesday evening.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0f77ce4a16281272538019176a8bf5f52ec3193b349eed624353cbe030334454#14697191-dded-558b-82e6-fc6489f08de8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0f77ce4a16281272538019176a8bf5f52ec3193b349eed624353cbe030334454#14697191-dded-558b-82e6-fc6489f08de8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "200b89fb-0e04-54b8-841f-5237cd6ca86f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-26T01:57:00Z",
+      "verbatim": "I'm actually meeting Maria on Thursday,. Could you help me with some common phrases for shopping in Colombia?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:36ecc73be142aec8ae1b347c9cd9887f7ea2c67bf764a0c65490a2677fd2805c#200b89fb-0e04-54b8-841f-5237cd6ca86f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:36ecc73be142aec8ae1b347c9cd9887f7ea2c67bf764a0c65490a2677fd2805c#200b89fb-0e04-54b8-841f-5237cd6ca86f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "14697191-dded-558b-82e6-fc6489f08de8",
+      "question_id": "35e7e6bb-9782-543d-8d30-ed82a60326c6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "200b89fb-0e04-54b8-841f-5237cd6ca86f",
+      "question_id": "35e7e6bb-9782-543d-8d30-ed82a60326c6",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

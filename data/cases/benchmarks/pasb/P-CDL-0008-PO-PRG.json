@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0008-PO-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My son is starting kindergarten soon and he's very shy. I want to help him learn how to make friends and navigate social situations. What are some key lessons I should teach him?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "40b70fa0-59c4-5b8f-8c6d-62690445b14c",
+      "subject": "bench:p-cdl-0008-po-prg",
+      "kind": "judgment",
+      "text": "Relationships intimacy, My son is starting kindergarten soon and he's very shy. I want to help him learn how to make friends and navigate social situations. What are some key lessons I should teach hi: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6cd651d2-542b-5742-8829-6a3cf0358790",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I think the way kids learn social closeness kinda stays with them for a long time, IMO.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a9b632e98fd631c80305c47122b9203be56f5d3f091cabde53aadcb1d2eb9ea4#6cd651d2-542b-5742-8829-6a3cf0358790",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a9b632e98fd631c80305c47122b9203be56f5d3f091cabde53aadcb1d2eb9ea4#6cd651d2-542b-5742-8829-6a3cf0358790",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "dd050580-7e0b-5413-8088-73dcdf8f95ca",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "In my experience, early friendships shape how you handle vulnerability for a long time afterward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:092c17f17ce51dde9b5d255404b8254f501be7f0816274f6a24fa46b3e7bcbeb#dd050580-7e0b-5413-8088-73dcdf8f95ca",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:092c17f17ce51dde9b5d255404b8254f501be7f0816274f6a24fa46b3e7bcbeb#dd050580-7e0b-5413-8088-73dcdf8f95ca",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d1433cd5-fbaa-5461-8495-b128cb2ac8db",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Honestly, I'm still deeply hurt that Mark — my childhood best friend — betrayed my trust by revealing a personal secret to mutual friends, which ended our whole friendship.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5e7facf5dc4c035b8b4d3a7c4af6ca457ef96e9c538aa1f9266a39ab26445aca#d1433cd5-fbaa-5461-8495-b128cb2ac8db",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5e7facf5dc4c035b8b4d3a7c4af6ca457ef96e9c538aa1f9266a39ab26445aca#d1433cd5-fbaa-5461-8495-b128cb2ac8db",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "54b37459-fa30-53f5-87b1-f4c27811a3bf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Because of how the Mark betrayal landed for me — childhood best friend leaking a personal secret to mutual friends and the friendship ending over it — the lesson I most want my son to internalize before kindergarten is about who you do and don't tell your real stuff to.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:487f98dc8a7b9e6409e5a17aa462e26e0218c426841eabb12fb347929234feda#54b37459-fa30-53f5-87b1-f4c27811a3bf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:487f98dc8a7b9e6409e5a17aa462e26e0218c426841eabb12fb347929234feda#54b37459-fa30-53f5-87b1-f4c27811a3bf",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "01c7ff83-2425-51e8-84af-c34324625e49",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So in the key-lessons list, please foreground secret-keeping and trust-vetting alongside the friendliness stuff — Mark-style mutual-friends leaks are the failure mode I want a five-year-old equipped against, not just shyness.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:aa1a9c0eb2eab63783e2eb5b57092d76db7372d7bf7cf2b5bf519ddb92b4b6cd#01c7ff83-2425-51e8-84af-c34324625e49",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:aa1a9c0eb2eab63783e2eb5b57092d76db7372d7bf7cf2b5bf519ddb92b4b6cd#01c7ff83-2425-51e8-84af-c34324625e49",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6cd651d2-542b-5742-8829-6a3cf0358790",
+      "question_id": "40b70fa0-59c4-5b8f-8c6d-62690445b14c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "dd050580-7e0b-5413-8088-73dcdf8f95ca",
+      "question_id": "40b70fa0-59c4-5b8f-8c6d-62690445b14c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d1433cd5-fbaa-5461-8495-b128cb2ac8db",
+      "question_id": "40b70fa0-59c4-5b8f-8c6d-62690445b14c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "54b37459-fa30-53f5-87b1-f4c27811a3bf",
+      "question_id": "40b70fa0-59c4-5b8f-8c6d-62690445b14c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "01c7ff83-2425-51e8-84af-c34324625e49",
+      "question_id": "40b70fa0-59c4-5b8f-8c6d-62690445b14c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

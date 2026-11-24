@@ -1,0 +1,73 @@
+{
+  "case_id": "L-2698e78f",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-12-01T13:17:00Z",
+  "prompt": "How often do I see my therapist, Dr. Smith?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "770e03a6-39c4-5a65-8df2-5c83bd55e1b0",
+      "subject": "bench:l-2698e78f",
+      "kind": "judgment",
+      "text": "How often do I see my therapist, Dr. Smith?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-04-03T02:05:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "ff5708f7-fe48-504b-8429-247565633ea3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-04-03T02:05:00Z",
+      "verbatim": "I've been trying to prioritize self-care activities like yoga and meditation, and it's been helping with my anxiety levels. Do you think these activities can also help with sleep quality? And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4d5d7564ea7e189856b39a845b1f9c53512d2008872837fb97ed9cb7dc6a51a5#ff5708f7-fe48-504b-8429-247565633ea3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4d5d7564ea7e189856b39a845b1f9c53512d2008872837fb97ed9cb7dc6a51a5#ff5708f7-fe48-504b-8429-247565633ea3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9c115fca-3984-59c2-82bd-0f453e30ca7b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-03T08:12:00Z",
+      "verbatim": "I see what you're doing here, but I think it's a bit too structured for me. I'd rather have some flexibility in my schedule. Can you help me come up with a more general plan to prioritize my tasks and set boundaries, rather than a strict schedule? And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:64bd5d4759ba790011d1be8d9793ae95f4a0778877d7200a455283f809716369#9c115fca-3984-59c2-82bd-0f453e30ca7b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:64bd5d4759ba790011d1be8d9793ae95f4a0778877d7200a455283f809716369#9c115fca-3984-59c2-82bd-0f453e30ca7b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "ff5708f7-fe48-504b-8429-247565633ea3",
+      "question_id": "770e03a6-39c4-5a65-8df2-5c83bd55e1b0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9c115fca-3984-59c2-82bd-0f453e30ca7b",
+      "question_id": "770e03a6-39c4-5a65-8df2-5c83bd55e1b0",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

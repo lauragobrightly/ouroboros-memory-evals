@@ -1,0 +1,97 @@
+{
+  "case_id": "M-62993163-e56f-4366",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-30T16:00:00Z",
+  "prompt": "User: I also joined a national book club focused on contemporary romance novels. This decision came at a time when I was seeking a way to escape from my busy lifestyle, which often feels overwhelmingly hectic and demanding. Plunging into the world of romance and the connections between characters has allowed me to step away from the chaos and indulge in narratives that speak to the heart. It's fascinating how even a few pages can transport you to different times and places, each filled with emotions that resonate deeply within us. Revisiting romance stories has reignited my love for storytelling during this busy year, reminding me of the power and joy of a well-told tale, and of the many intricacies of love that authors explore endlessly.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "78dc8e90-3663-558f-8c17-f1c91bab6eb0",
+      "subject": "bench:m-62993163-e56f-4366",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-14T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "fac9bb68-e7e6-5bec-8920-5bb758bb05c1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-14T16:00:00Z",
+      "verbatim": "I started a creative writing workshop, focusing on romance storytelling, and it has been an incredibly transformative experience for me. Through this workshop, I have found a supportive community of fellow writers where we share not just our work but also our ideas, experiences, and emotions. Engaging in this creative dialogue has been instrumental in helping me articulate my thoughts and feelings more clearly than I ever thought possible. It’s fascinating how the exploration of fictional romance can mirror our own real-life encounters and sentiments, revealing deeper truths about love and connection. This process has inspired me to delve deeper into the complexities of relationships, which I find endlessly captivating and multifaceted.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ba89d873474f738912e4a8ee8471f0a624270f16004afb47c7c58dee31700fd4#fac9bb68-e7e6-5bec-8920-5bb758bb05c1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ba89d873474f738912e4a8ee8471f0a624270f16004afb47c7c58dee31700fd4#fac9bb68-e7e6-5bec-8920-5bb758bb05c1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b86a94ba-dd18-5c99-886a-9b8efdf8abfc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-30T16:00:00Z",
+      "verbatim": "I joined a book club, but I realized that romance novels just weren't engaging for me, which was surprising. I had looked forward to exploring various narratives that speak to the heart's complexities and the intertwining of human emotions, thinking they might offer a fresh perspective or some sort of magical escape from reality. However, as the discussions unfolded, I found myself daydreaming about other genres, like science fiction or historical fiction, which have always fascinated me with their imaginative worlds and rich contexts. The characters felt less relatable, and the plots seemed to meld into one another, leaving me yearning for the intellectual stimulation that thrillers or fantasy series provide. In hindsight, my previous experiences with literature taught me that not every genre resonates; however, it’s that very exploration that is vital in discovering what truly captivates our interest.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:720c006bf6d83f0f687d33ccc929df5bcad08d2740ee1049d64ff6bd977bc44f#b86a94ba-dd18-5c99-886a-9b8efdf8abfc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:720c006bf6d83f0f687d33ccc929df5bcad08d2740ee1049d64ff6bd977bc44f#b86a94ba-dd18-5c99-886a-9b8efdf8abfc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e8fd35d5-b72f-56f4-80a3-e679d1b57e2e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-15T16:00:00Z",
+      "verbatim": "I've been on quite a journey lately with my dating life and personal hobbies. It's been a mix of excitement and introspection, as I've tried out new activities and met various people along the way. Each experience has provided unique insights into what I truly value, whether that be in relationships or the hobbies that bring me joy. This process has often led me to re-evaluate my interests and goals, prompting me to consider how my past influences my present desires. Additionally, I've found it fascinating to explore how these experiences sometimes intertwine, leading to serendipitous moments that can spark new connections or interests.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1deeea73cd1cb2c80b717067863f9e612c439d98e7740459c11f3239d9a66996#e8fd35d5-b72f-56f4-80a3-e679d1b57e2e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1deeea73cd1cb2c80b717067863f9e612c439d98e7740459c11f3239d9a66996#e8fd35d5-b72f-56f4-80a3-e679d1b57e2e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "fac9bb68-e7e6-5bec-8920-5bb758bb05c1",
+      "question_id": "78dc8e90-3663-558f-8c17-f1c91bab6eb0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b86a94ba-dd18-5c99-886a-9b8efdf8abfc",
+      "question_id": "78dc8e90-3663-558f-8c17-f1c91bab6eb0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e8fd35d5-b72f-56f4-80a3-e679d1b57e2e",
+      "question_id": "78dc8e90-3663-558f-8c17-f1c91bab6eb0",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

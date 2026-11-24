@@ -1,0 +1,73 @@
+{
+  "case_id": "L-945e3d21",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-12-25T05:30:00Z",
+  "prompt": "How often do I attend yoga classes to help with my anxiety?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "7758e4d1-2008-5a45-8258-8e2bbcff8a25",
+      "subject": "bench:l-945e3d21",
+      "kind": "judgment",
+      "text": "How often do I attend yoga classes to help with my anxiety?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T00:35:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8ab1a311-c1d1-5b45-8186-c902173cd75f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T00:35:00Z",
+      "verbatim": "I think I've got a good handle on my tasks now. By the way, I've been trying to prioritize my self-care too. I've been doing yoga twice a week, which has really been helping me relax and focus. Do you have any recommendations for stress-reducing apps or meditation techniques?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:87ebebc19ad08298bcca86a4227383b644b684ecb6c306d14849ac0f0c6612e2#8ab1a311-c1d1-5b45-8186-c902173cd75f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:87ebebc19ad08298bcca86a4227383b644b684ecb6c306d14849ac0f0c6612e2#8ab1a311-c1d1-5b45-8186-c902173cd75f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f6fdea03-4c50-5219-88b7-ff6b4a01c3bd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T01:59:00Z",
+      "verbatim": "I've got a bunch of projects going on, including a marketing campaign, a report due next Friday, and some website updates. I'd say the marketing campaign is the priority, but the report is time-sensitive. I think each task will take around 2-3 days to complete. As for work hours, I'm available from 9am-5pm, but I try to take a lunch break from 12-1pm. I've also got a meeting on Wednesday from 2-3pm. Oh, and I've noticed that I'm more focused on days when I attend yoga classes, which is three times a week - it really helps me clear my head.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a09b8b7797902abd499bab384f8d7ae87d4f049bee43bf7d1d24e041f5b5ed49#f6fdea03-4c50-5219-88b7-ff6b4a01c3bd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a09b8b7797902abd499bab384f8d7ae87d4f049bee43bf7d1d24e041f5b5ed49#f6fdea03-4c50-5219-88b7-ff6b4a01c3bd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8ab1a311-c1d1-5b45-8186-c902173cd75f",
+      "question_id": "7758e4d1-2008-5a45-8258-8e2bbcff8a25",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "f6fdea03-4c50-5219-88b7-ff6b4a01c3bd",
+      "question_id": "7758e4d1-2008-5a45-8258-8e2bbcff8a25",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

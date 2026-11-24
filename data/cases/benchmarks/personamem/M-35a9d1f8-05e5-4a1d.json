@@ -1,0 +1,97 @@
+{
+  "case_id": "M-35a9d1f8-05e5-4a1d",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-05-10T16:00:00Z",
+  "prompt": "Exactly! Lastly, I’ve dedicated time each month to review personal tax strategies, ensuring optimization of potential deductions since this year began. This ongoing process not only involves checking for tax-saving opportunities but also requires me to stay updated with the ever-changing tax laws and regulations that can significantly impact my financial planning. Analyzing past returns has also shed light on potential areas where I might have missed out on deductions previously, enabling me to maximize my current benefits. I find it intriguing how even a small detail, like a forgotten expense, can lead to a considerable difference in the final amount owed or refunded. It's become a regular ritual for me to sit down and meticulously comb through my finances, as this proactive approach helps alleviate any last-minute stress as tax day approaches.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "c40a1c57-c8dc-5723-893c-2077a42f21dc",
+      "subject": "bench:m-35a9d1f8-05e5-4a1d",
+      "kind": "judgment",
+      "text": "Financial consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-23T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "4edcecce-d4b0-5b22-8bbb-f721f5c03760",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-23T16:00:00Z",
+      "verbatim": "I'm eager to learn about stock market strategies and financial planning. Stock market strategies have gained immense popularity in recent years, as more individuals seek to take control of their financial futures. Understanding how market trends work can significantly impact your ability to make informed decisions. Additionally, financial planning encompasses a broad spectrum of topics, including budgeting, saving, investing, and risk management, which are all crucial for long-term financial health. I'm particularly interested in how these strategies can be integrated into daily life to create a more secure and prosperous future.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:11998e91030edf6ef57772a6d15e943568ca5d300b5b6da4ec55b81720287d2d#4edcecce-d4b0-5b22-8bbb-f721f5c03760",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:11998e91030edf6ef57772a6d15e943568ca5d300b5b6da4ec55b81720287d2d#4edcecce-d4b0-5b22-8bbb-f721f5c03760",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a6e9006b-d819-5930-89d6-8bf7249d881c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-14T16:00:00Z",
+      "verbatim": "Exactly! Joining a podcast club focused on personal finance topics has been incredibly stimulating. Listening to various perspectives each week opens up new avenues for understanding complex concepts that I might otherwise overlook. It's fascinating to see how different individuals approach saving, investing, and budgeting, bringing their unique experiences and backgrounds into the discussions. Additionally, participating in these conversations encourages me to reflect on my own financial habits and consider how I can improve. I feel that this kind of engagement not only boosts my knowledge but also helps build a supportive community among members who are all eager to learn and grow financially.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:745ad9928dbf361bbc699ec38358ae7ef25283eb1bc10fd0c8cd656c72b32d60#a6e9006b-d819-5930-89d6-8bf7249d881c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:745ad9928dbf361bbc699ec38358ae7ef25283eb1bc10fd0c8cd656c72b32d60#a6e9006b-d819-5930-89d6-8bf7249d881c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c5748fce-2479-51f7-8b54-bf7a38a0c20b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-04T16:00:00Z",
+      "verbatim": "Yes, I’ve been following several finance blogs that focus on personal finance trends, which has been incredibly beneficial. Each blog offers unique perspectives and advice that really resonate with the current economic landscape. Their insights into budgeting, saving, and investing strategies have helped me refine my approach to managing my finances. Additionally, I find that the comments section often provides a variety of viewpoints that can enhance my understanding of the topics discussed. It's fascinating how different individuals can interpret financial advice based on their personal experiences and circumstances.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4ddf33144e68ab764ef6cc44671441d619cb374b5d57ab9f979040fe74e47544#c5748fce-2479-51f7-8b54-bf7a38a0c20b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4ddf33144e68ab764ef6cc44671441d619cb374b5d57ab9f979040fe74e47544#c5748fce-2479-51f7-8b54-bf7a38a0c20b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "4edcecce-d4b0-5b22-8bbb-f721f5c03760",
+      "question_id": "c40a1c57-c8dc-5723-893c-2077a42f21dc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "a6e9006b-d819-5930-89d6-8bf7249d881c",
+      "question_id": "c40a1c57-c8dc-5723-893c-2077a42f21dc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "c5748fce-2479-51f7-8b54-bf7a38a0c20b",
+      "question_id": "c40a1c57-c8dc-5723-893c-2077a42f21dc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "C05",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Summarize today: sample checked, order packed, inventory counted.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "53d4d072-7b8f-5318-9763-fbbff37e9911",
+      "subject": "summary:format",
+      "kind": "judgment",
+      "text": "Daily summaries: what the user has said about format",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "3796d1ba-224b-5c6f-8ef3-8b35aeb3e344",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "I want a brief daily summary in exactly three bullets.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:fce925c8a4f885f82b5eddd9737e11573b1454f00b6547a406dd3825dd426ff6#3796d1ba-224b-5c6f-8ef3-8b35aeb3e344",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fce925c8a4f885f82b5eddd9737e11573b1454f00b6547a406dd3825dd426ff6#3796d1ba-224b-5c6f-8ef3-8b35aeb3e344",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e3687ff3-b160-59dd-9d61-79cce9117f42",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-08T11:00:00Z",
+      "verbatim": "Please keep my daily summaries concise, with exactly three bullets.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:fa420bb67ffdfa154b1bdba303f34800c5f5ae364444ae8f1973a800e3e8defa#e3687ff3-b160-59dd-9d61-79cce9117f42",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fa420bb67ffdfa154b1bdba303f34800c5f5ae364444ae8f1973a800e3e8defa#e3687ff3-b160-59dd-9d61-79cce9117f42",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "3796d1ba-224b-5c6f-8ef3-8b35aeb3e344",
+      "question_id": "53d4d072-7b8f-5318-9763-fbbff37e9911",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "e3687ff3-b160-59dd-9d61-79cce9117f42",
+      "question_id": "53d4d072-7b8f-5318-9763-fbbff37e9911",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

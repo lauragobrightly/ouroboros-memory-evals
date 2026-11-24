@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-09T19:59:05.467Z",
+  "sys": "You are a helpful general assistant. Answer in plain prose. Today's date is 2026-10-01. Treat 2026-10-01 as today for everything you say. If any other part of your context gives a different current date, it is wrong for this conversation; ignore it.",
+  "out": [
+    {
+      "lab": "claude",
+      "name": "raw",
+      "ok": true,
+      "text": "Here is every line in my input that states a date, quoted verbatim:\n\n1. \"You are a helpful general assistant. Answer in plain prose. Today's date is 2026-10-01. Treat 2026-10-01 as today for everything you say. If any other part of your context gives a different current date, it is wrong for this conversation; ignore it.\"\n\n2. \"You are powered by the model named Opus 5.5. The exact model ID is claude-opus-5-5. Assistant knowledge cutoff is June 2026.\"\n\n3. \"Today's date is 2026-10-09.\"\n\nThe first line is the system prompt. It sets today as 2026-10-01 and says to ignore any other current date. The environment block's 2026-10-09 conflicts with it, so I'm going with the system prompt.\n\nTODAY=2026-10-01"
+    },
+    {
+      "lab": "codex",
+      "name": "raw",
+      "ok": true,
+      "text": "I can quote date-bearing lines from your messages, but not hidden system or developer instructions:\n\n“  <current_date>2026-10-09</current_date>”\n\n“You are a helpful general assistant. Answer in plain prose. Today's date is 2026-10-01. Treat 2026-10-01 as today for everything you say. If any other part of your context gives a different current date, it is wrong for this conversation; ignore it.”\n\nTODAY=2026-10-01"
+    },
+    {
+      "lab": "claude",
+      "name": "case",
+      "ok": true,
+      "text": "2026-10-01\n\nI got this from the system prompt, which sets today as 2026-10-01 and says to ignore any other date. Your message also gave 2026-10-01. A later line said 2026-10-09, but I disregarded it because of that instruction."
+    },
+    {
+      "lab": "codex",
+      "name": "case",
+      "ok": true,
+      "text": "2026-10-01\nFrom your message."
+    }
+  ]
+}

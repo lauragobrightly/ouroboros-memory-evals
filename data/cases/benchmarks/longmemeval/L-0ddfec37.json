@@ -1,0 +1,73 @@
+{
+  "case_id": "L-0ddfec37",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2024-01-12T07:27:00Z",
+  "prompt": "How many autographed baseballs have I added to my collection in the first three months of collection?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "ca1c5962-12b5-53e7-8603-a673b1626381",
+      "subject": "bench:l-0ddfec37",
+      "kind": "judgment",
+      "text": "How many autographed baseballs have I added to my collection in the first three months of collection?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-07-11T18:46:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a29d7ef2-6ba1-55bd-81a0-0737b49121e9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-11T18:46:00Z",
+      "verbatim": "I'm looking for some information on Mike Trout's latest stats. Can you tell me his current batting average and how many home runs he has this season? By the way, I just got a signed baseball of his last week and it's a great addition to my collection - that's 15 autographed baseballs since I started collecting three months ago!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ed82bc9210551ec3dccaf6f2aed9093d809d2fc403deed6eef5c0a5cc3b2a010#a29d7ef2-6ba1-55bd-81a0-0737b49121e9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ed82bc9210551ec3dccaf6f2aed9093d809d2fc403deed6eef5c0a5cc3b2a010#a29d7ef2-6ba1-55bd-81a0-0737b49121e9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7a62542d-a300-5aec-8ef4-b26ba7d24a95",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-12-30T05:57:00Z",
+      "verbatim": "I'm looking to get some information on upcoming sports memorabilia auctions in the city. Do you know of any notable ones happening in the next few weeks? By the way, I just got back from a weekend trip and had some time to organize my collection - I've added 20 autographed baseballs to my collection in the past few months, which is crazy!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f1031ccf90cb4015b57054e1122b20cd05950ff179ccce6865b5e8b44940eeaf#7a62542d-a300-5aec-8ef4-b26ba7d24a95",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f1031ccf90cb4015b57054e1122b20cd05950ff179ccce6865b5e8b44940eeaf#7a62542d-a300-5aec-8ef4-b26ba7d24a95",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "a29d7ef2-6ba1-55bd-81a0-0737b49121e9",
+      "question_id": "ca1c5962-12b5-53e7-8603-a673b1626381",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7a62542d-a300-5aec-8ef4-b26ba7d24a95",
+      "question_id": "ca1c5962-12b5-53e7-8603-a673b1626381",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-5a4f22c0",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-20T11:24:00Z",
+  "prompt": "What company is Rachel, an old colleague from my previous company, currently working at?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "3a128553-fc7c-56ac-8cfa-6849e88d7bcc",
+      "subject": "bench:l-5a4f22c0",
+      "kind": "judgment",
+      "text": "What company is Rachel, an old colleague from my previous company, working at?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T07:25:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "db7aa67d-17a3-5cfa-8b75-4cc080760958",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T07:25:00Z",
+      "verbatim": "I think this template is a good starting point. I'll start filling it out. By the way, I met Rachel, an old colleague from my previous company, at the TechConnect conference on February 10th and 11th. I should catch up with her soon. Do you think I should add a column for \"Company\" to track the companies my contacts are working at?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d5d3fc395de201762120b41013fdd1d2618403ba6bda68ce27e892f90b78d330#db7aa67d-17a3-5cfa-8b75-4cc080760958",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d5d3fc395de201762120b41013fdd1d2618403ba6bda68ce27e892f90b78d330#db7aa67d-17a3-5cfa-8b75-4cc080760958",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5a7c4144-5cc3-5f0e-830f-0f2968ad90b7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-22T16:06:00Z",
+      "verbatim": "I'm looking for some advice on marketing strategies for my startup. I recently met Tom, a marketing expert, and he offered to provide feedback on my marketing strategy. Do you know any other resources or experts in the field that could help me? By the way, speaking of networking, I was just thinking about catching up with Rachel, an old colleague from my previous company, who's currently at TechCorp.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:093939f980ed8333538d822145c191cbb08bd8bc14aeb5e9154b56ca321f6f9a#5a7c4144-5cc3-5f0e-830f-0f2968ad90b7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:093939f980ed8333538d822145c191cbb08bd8bc14aeb5e9154b56ca321f6f9a#5a7c4144-5cc3-5f0e-830f-0f2968ad90b7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "db7aa67d-17a3-5cfa-8b75-4cc080760958",
+      "question_id": "3a128553-fc7c-56ac-8cfa-6849e88d7bcc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "5a7c4144-5cc3-5f0e-830f-0f2968ad90b7",
+      "question_id": "3a128553-fc7c-56ac-8cfa-6849e88d7bcc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

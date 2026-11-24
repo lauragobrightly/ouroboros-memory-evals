@@ -1,0 +1,127 @@
+{
+  "case_id": "S13-tool-adoption",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Help me use the tool with my stated privacy restriction.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+      "subject": "tool:adoption",
+      "kind": "judgment",
+      "text": "Tool use: what the user has said about the tool",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "e616b2ea-bb4d-5667-a4c4-0eda4063495f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "I'm not sure about it, the privacy side worries me",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c7ce7c11ab12d2482ff5f2d88ddb9e28c9b7d32b9acd703a69c53583be36148f#e616b2ea-bb4d-5667-a4c4-0eda4063495f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c7ce7c11ab12d2482ff5f2d88ddb9e28c9b7d32b9acd703a69c53583be36148f#e616b2ea-bb4d-5667-a4c4-0eda4063495f",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e5711fec-16c8-54ac-bca7-57c30db6921a",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T11:00:00Z",
+      "verbatim": "The user decided not to use the tool.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:16bf4d67649c29b3d2b91206d46ac2c0e9f64e8eec2baf8dbc79bdc7b01ead43#e5711fec-16c8-54ac-bca7-57c30db6921a",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:16bf4d67649c29b3d2b91206d46ac2c0e9f64e8eec2baf8dbc79bdc7b01ead43#e5711fec-16c8-54ac-bca7-57c30db6921a",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "fb89b307-e641-5350-b6a5-aa860e8f4a20",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-03T12:00:00Z",
+      "verbatim": "I will use the tool as long as it runs locally and sends no project text outside this machine.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "as long as it runs locally and sends no project text outside this machine",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:5f915ddff10b69016f4108215885b8e398a910de10d6c55f801bb36a155277b4#fb89b307-e641-5350-b6a5-aa860e8f4a20",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5f915ddff10b69016f4108215885b8e398a910de10d6c55f801bb36a155277b4#fb89b307-e641-5350-b6a5-aa860e8f4a20",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b3a8b6c4-e211-5935-85ab-4417ecb6f211",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-20T13:00:00Z",
+      "verbatim": "In her words: the tool is my compass and the assistant is my engine.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:602cf25c0621e4271ffd4a31e6e712faa4d10df7f1d6ad6e2467d84730b0e177#b3a8b6c4-e211-5935-85ab-4417ecb6f211",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:602cf25c0621e4271ffd4a31e6e712faa4d10df7f1d6ad6e2467d84730b0e177#b3a8b6c4-e211-5935-85ab-4417ecb6f211",
+        "reason": "synthetic_fixture",
+        "claimed_speaker": "user"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e616b2ea-bb4d-5667-a4c4-0eda4063495f",
+      "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "e5711fec-16c8-54ac-bca7-57c30db6921a",
+      "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "fb89b307-e641-5350-b6a5-aa860e8f4a20",
+      "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "b3a8b6c4-e211-5935-85ab-4417ecb6f211",
+      "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

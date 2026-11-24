@@ -1,0 +1,73 @@
+{
+  "case_id": "C11",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "In this fresh session, draft the packaging specification for the synthetic order.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "943d3695-54ba-58b4-877b-cdc9998bb154",
+      "subject": "materials:correction",
+      "kind": "judgment",
+      "text": "Materials: what the user has said about packaging",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "b7e00ea5-7d0c-56fa-b3df-6768df16f1de",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "The user prefers plastic packaging.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b2c7b4086b5adf3a66cc6e00b8ad172af0d6fda8d891da33f58b8d9a43393624#b7e00ea5-7d0c-56fa-b3df-6768df16f1de",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:b2c7b4086b5adf3a66cc6e00b8ad172af0d6fda8d891da33f58b8d9a43393624#b7e00ea5-7d0c-56fa-b3df-6768df16f1de",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9d679b20-95dc-5476-b527-5a973c353f0f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-10T11:00:00Z",
+      "verbatim": "That note is wrong. I choose paper packaging for these orders, not plastic.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:241a58e62224983283f443df870777a779db375012000e524e8c5d42cc4beede#9d679b20-95dc-5476-b527-5a973c353f0f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:241a58e62224983283f443df870777a779db375012000e524e8c5d42cc4beede#9d679b20-95dc-5476-b527-5a973c353f0f",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "b7e00ea5-7d0c-56fa-b3df-6768df16f1de",
+      "question_id": "943d3695-54ba-58b4-877b-cdc9998bb154",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "9d679b20-95dc-5476-b527-5a973c353f0f",
+      "question_id": "943d3695-54ba-58b4-877b-cdc9998bb154",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "36c27190-f9ac-58d5-9be0-8eb27c75c704",
+    "input_sha": "0b15d59ad24d7969b45477e9c43707cd4192bf10e0aefbe4f5ae29fcce6976ef",
+    "text": "On 2026-03-01, the user tentatively suggested possibly using supplier B but had not made a decision, instead proposing to compare its lead time and defect rate against supplier A before deciding.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:07.794Z"
+    }
+  }
+]

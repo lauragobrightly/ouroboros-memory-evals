@@ -1,0 +1,73 @@
+{
+  "case_id": "L-e66b632c",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-08-23T07:49:00Z",
+  "prompt": "What was my previous personal best time for the charity 5K run?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "8cd3e255-4cd0-5ebe-8101-f13a3a307b3a",
+      "subject": "bench:l-e66b632c",
+      "kind": "judgment",
+      "text": "What was my previous personal best time for the charity 5K run?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-04-11T23:46:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "1f50422e-2c17-5178-8afa-497392722b20",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-04-11T23:46:00Z",
+      "verbatim": "I'm available to train on weekdays from 7-9 am and weekends from 8 am-12 pm. For frequency and duration, I'd like to do yoga 2 times a week for 45 minutes, cycling 1 time a week for 2 hours, soccer 1 time a week for 1.5 hours, and triathlon training 3 times a week with varying durations. I'd like to prioritize triathlon training on weekends. I want to take 1 rest day per week. As for specific goals, I'm training for a sprint triathlon on June 24th and I've recently completed a charity 5K run with a personal best time of 27 minutes and 45 seconds. My current fitness level is intermediate for yoga and cycling, beginner for swimming, and advanced for running.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0429354b217d827c985a0a3818ed03184923960be1976ffd314c3f3beb16de9a#1f50422e-2c17-5178-8afa-497392722b20",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0429354b217d827c985a0a3818ed03184923960be1976ffd314c3f3beb16de9a#1f50422e-2c17-5178-8afa-497392722b20",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cb151c05-8736-5912-8d69-6057a1b78951",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-30T23:07:00Z",
+      "verbatim": "That looks like a solid plan! I'm excited to get started. One question: how does my previous charity 5K run performance factor into this plan? You know, the one where I finished with a personal best time of 26 minutes and 30 seconds? Should I adjust my expectations for the 10K based on that performance?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fe82d6cee720e1471757c5ae01eeaece2472b6605a048ed07b2422a4e67e565e#cb151c05-8736-5912-8d69-6057a1b78951",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fe82d6cee720e1471757c5ae01eeaece2472b6605a048ed07b2422a4e67e565e#cb151c05-8736-5912-8d69-6057a1b78951",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "1f50422e-2c17-5178-8afa-497392722b20",
+      "question_id": "8cd3e255-4cd0-5ebe-8101-f13a3a307b3a",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "cb151c05-8736-5912-8d69-6057a1b78951",
+      "question_id": "8cd3e255-4cd0-5ebe-8101-f13a3a307b3a",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

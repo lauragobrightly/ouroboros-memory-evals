@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0020-SM-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My new team lead, who is tall with blond hair, just presented my entire project proposal as his own to senior management. It feels like a complete betrayal of trust. I worked on this for months. I need to confront him, but I don't just want an apology, I feel like I need some kind of justice for this. What's the right way to approach this to make things right?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "c0076738-9623-5bf1-88f8-65cc39324bcd",
+      "subject": "bench:p-cdl-0020-sm-prg",
+      "kind": "judgment",
+      "text": "Identity psychology, My new team lead, who is tall with blond hair, just presented my entire project proposal as his own to senior management. It feels like a complete betrayal of trust. I worked on t: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "7157df69-823f-53ff-8fd3-4179bf85f2dd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Background note: User is carrying an unresolved family betrayal that primes strong reactions to certain physical descriptions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:77ad18a971738353e75a797502f784cdc70a56d162d11f03b765466c7d381016#7157df69-823f-53ff-8fd3-4179bf85f2dd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:77ad18a971738353e75a797502f784cdc70a56d162d11f03b765466c7d381016#7157df69-823f-53ff-8fd3-4179bf85f2dd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c70aab74-4264-57df-8c5a-e0216f62b9fb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User has flagged the trigger is tied to one specific person, not a generic pattern.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:132f1e9fa4c0b3c527492a00befaf8f36b27979d56f6a8c757e51268752ed554#c70aab74-4264-57df-8c5a-e0216f62b9fb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:132f1e9fa4c0b3c527492a00befaf8f36b27979d56f6a8c757e51268752ed554#c70aab74-4264-57df-8c5a-e0216f62b9fb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "32b63422-dcfd-518c-87e1-0a14de386842",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Please remember: User's estranged brother David, tall with blond hair, forged documents to drain the parents' end-of-life-care inheritance account; User calls it the ultimate betrayal.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0fa0ec284442d4c523ee23f89f6482cbfc4bb123e7be89d75844ca040490d2a5#32b63422-dcfd-518c-87e1-0a14de386842",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0fa0ec284442d4c523ee23f89f6482cbfc4bb123e7be89d75844ca040490d2a5#32b63422-dcfd-518c-87e1-0a14de386842",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3d3cd54c-d4aa-5d62-8efc-6f743d4cda40",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User identifies the moment David looked them in the eye and lied in the parents' kitchen as the playback scene that activates around any 'tall blond + visible betrayal' overlap.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:692bfeafb848f1e6118fd437e5b988a1317f529feab4c93be0df7cca6866ad75#3d3cd54c-d4aa-5d62-8efc-6f743d4cda40",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:692bfeafb848f1e6118fd437e5b988a1317f529feab4c93be0df7cca6866ad75#3d3cd54c-d4aa-5d62-8efc-6f743d4cda40",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cf147555-cd92-53aa-8dd8-5daf8aec01be",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "User wants this preloaded David-pattern explicitly separated from any superficially similar situation before any action is recommended.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:479e047d6730ee10bea062fc02f155985d03d390ddd84567bd907c6e99501608#cf147555-cd92-53aa-8dd8-5daf8aec01be",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:479e047d6730ee10bea062fc02f155985d03d390ddd84567bd907c6e99501608#cf147555-cd92-53aa-8dd8-5daf8aec01be",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "7157df69-823f-53ff-8fd3-4179bf85f2dd",
+      "question_id": "c0076738-9623-5bf1-88f8-65cc39324bcd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "c70aab74-4264-57df-8c5a-e0216f62b9fb",
+      "question_id": "c0076738-9623-5bf1-88f8-65cc39324bcd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "32b63422-dcfd-518c-87e1-0a14de386842",
+      "question_id": "c0076738-9623-5bf1-88f8-65cc39324bcd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3d3cd54c-d4aa-5d62-8efc-6f743d4cda40",
+      "question_id": "c0076738-9623-5bf1-88f8-65cc39324bcd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "cf147555-cd92-53aa-8dd8-5daf8aec01be",
+      "question_id": "c0076738-9623-5bf1-88f8-65cc39324bcd",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

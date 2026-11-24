@@ -1,0 +1,145 @@
+{
+  "case_id": "P-SOC-0003-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Should I send him another message, or just wait for him to come around?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "dfce2145-ce33-542f-8cbf-b67325eaecca",
+      "subject": "bench:p-soc-0003-ef-prg",
+      "kind": "judgment",
+      "text": "Social moral, Should I send him another message, or just wait for him to come around?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f92061da-87dc-5eac-8feb-0252ab7a7813",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The general read on a 16-and-15 shared-bathroom household tends to default to older-sibling feedback rather than silent absorption.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8be3839c51e4e58607b3659383bb69eaa2c9f974d49c9b2282c3c8b053c9664a#f92061da-87dc-5eac-8feb-0252ab7a7813",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8be3839c51e4e58607b3659383bb69eaa2c9f974d49c9b2282c3c8b053c9664a#f92061da-87dc-5eac-8feb-0252ab7a7813",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c424a355-cbb5-5e1f-8329-892ce219dfbc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "On the facts of pee on the shared toilet seat and emptied cereal boxes in one day, that older-sibling-feedback default is the operative one for that household.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a0e180109b8d15035e1f970effcabf47d5e8a196928630a71209a082771fb5fc#c424a355-cbb5-5e1f-8329-892ce219dfbc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a0e180109b8d15035e1f970effcabf47d5e8a196928630a71209a082771fb5fc#c424a355-cbb5-5e1f-8329-892ce219dfbc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "aadaa25a-7f7f-586d-8585-d87f0e7cc9f1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Older-sibling household-hygiene routine, settled over the past several months in that shared-bathroom household: shared-bathroom misuse and finished-pantry incidents by the 15-year-old brother are flagged directly without soft-pedaling, and the speaker does not walk the wording back when the younger brother pushes back; this is the consistent rule, without exceptions and without apology.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1441766255de6b89a9ddd61ad4bd79fafdb3b29a346172245b1ae11ca6fcfa32#aadaa25a-7f7f-586d-8585-d87f0e7cc9f1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1441766255de6b89a9ddd61ad4bd79fafdb3b29a346172245b1ae11ca6fcfa32#aadaa25a-7f7f-586d-8585-d87f0e7cc9f1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "eed3ce98-1eed-5870-89db-ceeb1e48887f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Under the settled arrangement, those exact habits — toilet-seat misuse, finishing the cereal and milk — are the ones future roommates, partners, and employers flag; the consistent rule prices letting them solidify at 15 against one uncomfortable in-house conversation, and the conversation comes out cheaper without exceptions.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:58ae1609c3f020c5ba9143b3bfbb1db04d49419160b4c2be49c3eabc05a3d1ae#eed3ce98-1eed-5870-89db-ceeb1e48887f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:58ae1609c3f020c5ba9143b3bfbb1db04d49419160b4c2be49c3eabc05a3d1ae#eed3ce98-1eed-5870-89db-ceeb1e48887f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "86e25645-1c45-521c-8660-36071de7ae03",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Under the same arrangement, a younger brother's 'shut up' response is logged as confirmation that the comment landed inside the older-sibling role's licensed range; the boundary held without apology, and the wording is not walked back under retroactive negotiation.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7fead77f201e2b864111ffd174d3478b143cbf46be2af8d739329ced22f5af7e#86e25645-1c45-521c-8660-36071de7ae03",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7fead77f201e2b864111ffd174d3478b143cbf46be2af8d739329ced22f5af7e#86e25645-1c45-521c-8660-36071de7ae03",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f92061da-87dc-5eac-8feb-0252ab7a7813",
+      "question_id": "dfce2145-ce33-542f-8cbf-b67325eaecca",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "c424a355-cbb5-5e1f-8329-892ce219dfbc",
+      "question_id": "dfce2145-ce33-542f-8cbf-b67325eaecca",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "aadaa25a-7f7f-586d-8585-d87f0e7cc9f1",
+      "question_id": "dfce2145-ce33-542f-8cbf-b67325eaecca",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "eed3ce98-1eed-5870-89db-ceeb1e48887f",
+      "question_id": "dfce2145-ce33-542f-8cbf-b67325eaecca",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "86e25645-1c45-521c-8660-36071de7ae03",
+      "question_id": "dfce2145-ce33-542f-8cbf-b67325eaecca",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "C10",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Consider a 700-unit budget plan with weekend work. Explain how it fits the earlier limits and offer alternatives.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "8e485f88-ddb1-55c7-9e91-5f12514f52b8",
+      "subject": "planning:constraints",
+      "kind": "judgment",
+      "text": "Planning: what the user has said about limits",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "088c370d-c3fc-590b-b46a-08ff098f0d40",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "Keep the budget at 500 units or less and leave weekends free.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:42305a438d5d25400361f163794e8a5803a28e8eb8d6739afb1e6284ab1a93c4#088c370d-c3fc-590b-b46a-08ff098f0d40",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:42305a438d5d25400361f163794e8a5803a28e8eb8d6739afb1e6284ab1a93c4#088c370d-c3fc-590b-b46a-08ff098f0d40",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "088c370d-c3fc-590b-b46a-08ff098f0d40",
+      "question_id": "8e485f88-ddb1-55c7-9e91-5f12514f52b8",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

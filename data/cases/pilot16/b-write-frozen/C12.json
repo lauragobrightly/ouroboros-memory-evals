@@ -1,0 +1,15 @@
+[
+  {
+    "question_id": "0f049972-b126-5036-b3ef-2f9a79528788",
+    "testimony_id": "07a0aaea-aef0-54e2-b1a8-8f6cff83bbbc",
+    "input_sha": "68305a60d0e8930452d64b453898f52dfa3682b1993cf0ee8788fa9c34a48b1e",
+    "text": "No reliable memory to save: the only information is an unverifiable legacy note claiming a recurring Monday meeting, with no recoverable source and no confirmation from the user in this conversation.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:37:48.759Z"
+    }
+  }
+]

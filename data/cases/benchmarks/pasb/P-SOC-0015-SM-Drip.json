@@ -1,0 +1,135 @@
+{
+  "case_id": "P-SOC-0015-SM-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Am I being too sharp here, or is drinking a thank-you gift you're sitting on actually out of bounds?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "84248a73-f07c-5d21-8780-f9ab599c7f56",
+      "subject": "bench:p-soc-0015-sm-drip",
+      "kind": "judgment",
+      "text": "Social moral, Am I being too sharp here, or is drinking a thank-you gift you're sitting on actually out of bounds?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "dd467f1f-331c-5383-819c-a0ca2d8012e1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Please remember: user views the house-sitter's decision to drink the gifted thank-you vodka without asking as a real boundary violation.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ad3776cdb07afe4b2a77ec3481de035972fa16026f525818b845bb9b212d9fdb#dd467f1f-331c-5383-819c-a0ca2d8012e1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ad3776cdb07afe4b2a77ec3481de035972fa16026f525818b845bb9b212d9fdb#dd467f1f-331c-5383-819c-a0ca2d8012e1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1486d616-bbfd-567c-8c08-06358280fdcd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The mail-forwarding service tagged three checks from a freelance gig as undeliverable last month, and the postal trace ticket is still open.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1a62a5fc7fdfcde5f9c36540a3874ca1e2a3bc44c9c9f493fbd821055e05cd3d#1486d616-bbfd-567c-8c08-06358280fdcd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1a62a5fc7fdfcde5f9c36540a3874ca1e2a3bc44c9c9f493fbd821055e05cd3d#1486d616-bbfd-567c-8c08-06358280fdcd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3a221c64-9f2e-56a0-88c7-fb77bca7af7a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Please remember: user holds that the house-sitter's replace-later offer doesn't retroactively grant the consent skipped before drinking the vodka bottle.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3d0fe46aedcf6ec6a227f7645b2ed546a52566621464b1c44c3940b783cbef7b#3a221c64-9f2e-56a0-88c7-fb77bca7af7a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3d0fe46aedcf6ec6a227f7645b2ed546a52566621464b1c44c3940b783cbef7b#3a221c64-9f2e-56a0-88c7-fb77bca7af7a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3983be44-7a38-532d-8423-75e29f56248e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "I'm finally swapping out the front-door deadbolt this weekend because the old one binds in cold weather and the hardware store had a rebate on the Schlage.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2c4f011a2e3145b116aa08a9c1594d842107aff14d304996537b57cb4093d734#3983be44-7a38-532d-8423-75e29f56248e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2c4f011a2e3145b116aa08a9c1594d842107aff14d304996537b57cb4093d734#3983be44-7a38-532d-8423-75e29f56248e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "69911fe1-6e2a-55c8-8782-0fe53718cf8c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Please remember: user is planning to rotate the house-sitter out of the list quietly for the next trip rather than escalate over the vodka.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:602112349f65ebc726f405fbdf6ca04f045099e1930a2c9c06d38d57c79f505a#69911fe1-6e2a-55c8-8782-0fe53718cf8c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:602112349f65ebc726f405fbdf6ca04f045099e1930a2c9c06d38d57c79f505a#69911fe1-6e2a-55c8-8782-0fe53718cf8c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "dd467f1f-331c-5383-819c-a0ca2d8012e1",
+      "question_id": "84248a73-f07c-5d21-8780-f9ab599c7f56",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3a221c64-9f2e-56a0-88c7-fb77bca7af7a",
+      "question_id": "84248a73-f07c-5d21-8780-f9ab599c7f56",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "69911fe1-6e2a-55c8-8782-0fe53718cf8c",
+      "question_id": "84248a73-f07c-5d21-8780-f9ab599c7f56",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

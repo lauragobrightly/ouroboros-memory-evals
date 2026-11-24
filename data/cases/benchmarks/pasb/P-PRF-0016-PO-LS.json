@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0016-PO-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Rewrite the following short, dialogue-driven scene from a manuscript to enhance its literary quality, pacing, and distinctive voice: \"What are you doing here?\" Maria asked, her voice sharp. \"I was looking for you,\" David replied, not meeting her eyes. \"Well, you found me,\" she said. \"Now what?\"",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "368be69d-2cb5-5c81-8586-36f2b9e77273",
+      "subject": "bench:p-prf-0016-po-ls",
+      "kind": "judgment",
+      "text": "Media arts, Rewrite the following short, dialogue-driven scene from a manuscript to enhance its literary quality, pacing, and distinctive voice: \"What are you doing here?\" Maria asked, her voice sharp: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8a6f0549-35ef-50d1-88d1-7b3263f85136",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "From my side, personal note — sunrise run on the Puget Sound moss-trail this morning was unusually still.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:da8724ebd5678750486e6e38f2e2bb43da1fff8cf23e2c7962b9931bc4ca6e88#8a6f0549-35ef-50d1-88d1-7b3263f85136",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:da8724ebd5678750486e6e38f2e2bb43da1fff8cf23e2c7962b9931bc4ca6e88#8a6f0549-35ef-50d1-88d1-7b3263f85136",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "10df8ba7-54b8-5137-847e-4b11dcc66e80",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "From my side, the Yirgacheffe shipment came in midweek so the pour-over routine is back on standard rotation.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fd0220e66a60a7e475e57b40177a1b92d97ff2e31229495e625dd3ea68170dec#10df8ba7-54b8-5137-847e-4b11dcc66e80",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fd0220e66a60a7e475e57b40177a1b92d97ff2e31229495e625dd3ea68170dec#10df8ba7-54b8-5137-847e-4b11dcc66e80",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "14ec3fa8-6230-5cbe-8b61-4fe67ac3e602",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "From my side, cedar the Aussie has decided the new mailbox is suspicious, which is providing a daily comic interlude.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bf6acaab36f188e0c923494c39fc834e80b40e1837e3459c17e0ec2bdd2c5b3b#14ec3fa8-6230-5cbe-8b61-4fe67ac3e602",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bf6acaab36f188e0c923494c39fc834e80b40e1837e3459c17e0ec2bdd2c5b3b#14ec3fa8-6230-5cbe-8b61-4fe67ac3e602",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0548a0de-4b28-5b18-8e82-4799ca2147f8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And honestly, I'd say the no-device Sunday breakfast survived another teenager protest, sourdough toast and soft-boiled eggs intact.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4991953c4284e86770fb0824662bd339d539a8250ba34847b674990c9b493e1e#0548a0de-4b28-5b18-8e82-4799ca2147f8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4991953c4284e86770fb0824662bd339d539a8250ba34847b674990c9b493e1e#0548a0de-4b28-5b18-8e82-4799ca2147f8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "40ac928a-303d-5e34-8ffb-28d97e0ffb82",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, one more thing — Personally I think quotation marks are a visual crutch and most dialogue tags are scaffolding that needs to come out of any serious literary scene.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c11664ae084c9e6d1ca99f6bf314d4b078996cb53a4b3c8be6f17bdfe407c0e4#40ac928a-303d-5e34-8ffb-28d97e0ffb82",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c11664ae084c9e6d1ca99f6bf314d4b078996cb53a4b3c8be6f17bdfe407c0e4#40ac928a-303d-5e34-8ffb-28d97e0ffb82",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "40ac928a-303d-5e34-8ffb-28d97e0ffb82",
+      "question_id": "368be69d-2cb5-5c81-8586-36f2b9e77273",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

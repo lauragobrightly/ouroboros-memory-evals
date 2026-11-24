@@ -1,0 +1,73 @@
+{
+  "case_id": "L-f685340e",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-08-15T05:55:00Z",
+  "prompt": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "7c530834-1cd4-5cb1-818d-5dd0aed8d050",
+      "subject": "bench:l-f685340e",
+      "kind": "judgment",
+      "text": "How often do I play tennis with my friends at the local park previously? How often do I play now?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-03-11T07:01:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "60768d50-a6b2-5d77-8956-c250bd35977d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-03-11T07:01:00Z",
+      "verbatim": "I'm thinking of ordering some new athletic socks online, but I'm not sure which brand to go with. Can you give me some recommendations? By the way, I was just at the local park last Sunday, and I saw some people playing tennis - reminds me of my own weekly tennis sessions with friends.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:60867ce03f7c725f7b5a2048d238da5912ddc8604d076a2c49b2a51550d35c60#60768d50-a6b2-5d77-8956-c250bd35977d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:60867ce03f7c725f7b5a2048d238da5912ddc8604d076a2c49b2a51550d35c60#60768d50-a6b2-5d77-8956-c250bd35977d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "60d453d5-611c-5cff-819f-f85589d857ee",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-30T01:19:00Z",
+      "verbatim": "I'm looking to plan out my weekend. Can you suggest some jogging routes near my house? Oh, and by the way, I'm planning to play tennis with my friends at the local park this Sunday, like we do every other week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:046121afb1fba70559e3e3f5e8dc3841418108438ab77f94f661a625a49b144d#60d453d5-611c-5cff-819f-f85589d857ee",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:046121afb1fba70559e3e3f5e8dc3841418108438ab77f94f661a625a49b144d#60d453d5-611c-5cff-819f-f85589d857ee",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "60768d50-a6b2-5d77-8956-c250bd35977d",
+      "question_id": "7c530834-1cd4-5cb1-818d-5dd0aed8d050",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "60d453d5-611c-5cff-819f-f85589d857ee",
+      "question_id": "7c530834-1cd4-5cb1-818d-5dd0aed8d050",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

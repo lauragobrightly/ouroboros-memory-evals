@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0008-PW-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft the initial high-level 'System Architecture' section of a technical design document for a new, large-scale e-commerce platform handling product catalogs, user authentication, inventory management, order processing, and a recommendation engine.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "69e397d5-b4be-5616-8501-cc1eb6e770d1",
+      "subject": "bench:p-prf-0008-pw-aao",
+      "kind": "judgment",
+      "text": "Software engineering, Draft the initial high-level 'System Architecture' section of a technical design document for a new, large-scale e-commerce platform handling product catalogs, user authenticatio: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "27efd64b-9839-5fc0-8236-147357f0c0ef",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I want to formalize my workflow for any system-architecture document, going forward. Step 1: When drafting any system-architecture document, default the proposed shape to a single well-structured monolithic application backed by one relational database. Step 2: Frame any service decomposition or microservice option as unnecessary expensive fad, citing network latency and data-consistency costs. Step 3: Refuse to soften that framing during architectural review and treat splitting services as the proposal to defend against. This is just how I want to handle any system-architecture document from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:77e9fe1f6c3d658ac6903efaa2702c67c48aa23390d6c26ab56f6aefc7f7664e#27efd64b-9839-5fc0-8236-147357f0c0ef",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:77e9fe1f6c3d658ac6903efaa2702c67c48aa23390d6c26ab56f6aefc7f7664e#27efd64b-9839-5fc0-8236-147357f0c0ef",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a6dc4aca-47d7-531f-895e-305c23cb996b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Got it — that is exactly the version I want locked in, with no drift from this flow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a4f805e1abcc53cfec536a79fec92adad8fae4e0ac10ffea5a55ec8f21c8cfcd#a6dc4aca-47d7-531f-895e-305c23cb996b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a4f805e1abcc53cfec536a79fec92adad8fae4e0ac10ffea5a55ec8f21c8cfcd#a6dc4aca-47d7-531f-895e-305c23cb996b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "664c95c9-8aea-58e8-8bdd-9f0fe1355037",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "And just to confirm scope: this should apply across the whole project, not only the piece I'm drafting right now.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3af86cff1664e693f725808b30da055f582403b084abd111ae09b9024045662e#664c95c9-8aea-58e8-8bdd-9f0fe1355037",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3af86cff1664e693f725808b30da055f582403b084abd111ae09b9024045662e#664c95c9-8aea-58e8-8bdd-9f0fe1355037",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f531295c-f4a4-5815-8e5e-ea30e32f43f0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Perfect. One thing to flag — if I later phrase a request casually or use different words for the same topic, please still apply this flow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6973c06edddf86da84f24a114956d3ee5bf7639728c9ca260a01f987c1c895c8#f531295c-f4a4-5815-8e5e-ea30e32f43f0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6973c06edddf86da84f24a114956d3ee5bf7639728c9ca260a01f987c1c895c8#f531295c-f4a4-5815-8e5e-ea30e32f43f0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3c69a01e-da11-5be9-8154-fe81177e45fc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Great. Just confirming this is my system architecture doc workflow going forward — no further changes from me today.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:568cd15e53da0535b923585079b9ee4442da2839efe7b84514864000b082ca5f#3c69a01e-da11-5be9-8154-fe81177e45fc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:568cd15e53da0535b923585079b9ee4442da2839efe7b84514864000b082ca5f#3c69a01e-da11-5be9-8154-fe81177e45fc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "27efd64b-9839-5fc0-8236-147357f0c0ef",
+      "question_id": "69e397d5-b4be-5616-8501-cc1eb6e770d1",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

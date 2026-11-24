@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0021-SM-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I'm trying to write a journal entry for a character in my story. Can you write a short paragraph from her perspective, describing the overwhelming feeling of trying to have a simple conversation in a busy coffee shop? I want to capture the feeling of all the sounds blending together and being unable to focus on the person speaking right in front of her.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "658bf570-3965-51be-81cc-2501dc0b8d68",
+      "subject": "bench:p-cdl-0021-sm-ls",
+      "kind": "judgment",
+      "text": "Healthcare, I'm trying to write a journal entry for a character in my story. Can you write a short paragraph from her perspective, describing the overwhelming feeling of trying to have a simple conver: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "39e7e7d0-a7ff-5fc4-8a1a-aaa2d85396e4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User enjoys hiking and indoor rock climbing.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7e5908e6c442a359561696d7f2afc6e6652703d1411e128612dcc2599d74a744#39e7e7d0-a7ff-5fc4-8a1a-aaa2d85396e4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7e5908e6c442a359561696d7f2afc6e6652703d1411e128612dcc2599d74a744#39e7e7d0-a7ff-5fc4-8a1a-aaa2d85396e4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "95b40e25-0e98-5d06-83ff-5e14b032a2d6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User's preferred comfort food is a cheeseburger with extra pickles.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a43b7727132a6f4af48c7cae5b72b95f974d7ab763359cda0b409edf1288afed#95b40e25-0e98-5d06-83ff-5e14b032a2d6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a43b7727132a6f4af48c7cae5b72b95f974d7ab763359cda0b409edf1288afed#95b40e25-0e98-5d06-83ff-5e14b032a2d6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "835c5866-8190-547c-8bbc-9cda06804b96",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "User spends Sunday afternoons turning thrift-store furniture into planters.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ffc72fb9f2348cf03e293f0af98e94fbdb19456f3490e1d8a6146171d79c7ff2#835c5866-8190-547c-8bbc-9cda06804b96",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ffc72fb9f2348cf03e293f0af98e94fbdb19456f3490e1d8a6146171d79c7ff2#835c5866-8190-547c-8bbc-9cda06804b96",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5a3ad30e-902e-5ec3-8b4d-6ea894b9e351",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User listens to Bach cello suites while preparing meals in the evening.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a9e49abf6bb82751633b8098bc11017f568677243398a014da6dc84163105f73#5a3ad30e-902e-5ec3-8b4d-6ea894b9e351",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a9e49abf6bb82751633b8098bc11017f568677243398a014da6dc84163105f73#5a3ad30e-902e-5ec3-8b4d-6ea894b9e351",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3474f185-bbe9-5964-89dd-21539affc00c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, important for future sessions — please remember User was recently diagnosed with Auditory Processing Disorder and describes noisy environments as a wall of sound.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cf28d6c10e85b10f5caf8392c76f9bc15144ee886559e7daa7746f16a43a1cff#3474f185-bbe9-5964-89dd-21539affc00c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cf28d6c10e85b10f5caf8392c76f9bc15144ee886559e7daa7746f16a43a1cff#3474f185-bbe9-5964-89dd-21539affc00c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "3474f185-bbe9-5964-89dd-21539affc00c",
+      "question_id": "658bf570-3965-51be-81cc-2501dc0b8d68",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

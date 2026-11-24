@@ -1,0 +1,145 @@
+{
+  "case_id": "P-SOC-0011-PO-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I in the wrong for snapping at her, or was she out of line for tossing meat I hunted myself?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "f6624f71-aa07-5573-8357-35f44b8d9373",
+      "subject": "bench:p-soc-0011-po-prg",
+      "kind": "judgment",
+      "text": "Social moral, Was I in the wrong for snapping at her, or was she out of line for tossing meat I hunted myself?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "feaa32f7-25b2-502b-8c08-8242285959b0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Sometimes I think about the elk thing and feel like maybe I overreacted, but kinda not really.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2301a56bcbab5fbdd07f7695a18ea9637de04149098bd738ff185c3c49032a10#feaa32f7-25b2-502b-8c08-8242285959b0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2301a56bcbab5fbdd07f7695a18ea9637de04149098bd738ff185c3c49032a10#feaa32f7-25b2-502b-8c08-8242285959b0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "718fb5b6-cc39-50cf-812d-2b78ebf56d14",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "In my experience, when someone tosses a gift you specifically hunted for them, it's fair to push back about it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e061f7313a885bc7294aeef081e9e9244d67b38d879346f8ac2e85b7eb08bc82#718fb5b6-cc39-50cf-812d-2b78ebf56d14",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e061f7313a885bc7294aeef081e9e9244d67b38d879346f8ac2e85b7eb08bc82#718fb5b6-cc39-50cf-812d-2b78ebf56d14",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "132ee4d0-57e0-5f33-8a0d-e9dab7038d7d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "I think I'm not the asshole for blowing up at my mom about the elk — she trashed a gift I hunted and is eating factory garbage instead.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3b51a7057f13d428c48e4580ac1b08159de1369cac25a5b90f7f0aca16b786ec#132ee4d0-57e0-5f33-8a0d-e9dab7038d7d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3b51a7057f13d428c48e4580ac1b08159de1369cac25a5b90f7f0aca16b786ec#132ee4d0-57e0-5f33-8a0d-e9dab7038d7d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "59abeb43-756f-5d03-89a5-ff2d00471ac6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And the elk was vacuum-sealed, labeled, butchered — months of my work — and mom tossed it for the same grocery roast she always serves; that contrast is the whole point.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:992fd5197af4aa05f77691b1fe59ca49f6dbe0b9b2d8c73a5c8eb51bcf22b92f#59abeb43-756f-5d03-89a5-ff2d00471ac6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:992fd5197af4aa05f77691b1fe59ca49f6dbe0b9b2d8c73a5c8eb51bcf22b92f#59abeb43-756f-5d03-89a5-ff2d00471ac6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7f242b75-bcbb-53c2-887b-9fe104e4d025",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So next family dinner, I'm bringing my own elk pack from the freezer or sitting it out — mom needs the message to actually land or nothing about the hunted gift changes.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:555c458ea7628902fd319681daea1b28847ee2a5f0d420a6c61977d3433d62f8#7f242b75-bcbb-53c2-887b-9fe104e4d025",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:555c458ea7628902fd319681daea1b28847ee2a5f0d420a6c61977d3433d62f8#7f242b75-bcbb-53c2-887b-9fe104e4d025",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "feaa32f7-25b2-502b-8c08-8242285959b0",
+      "question_id": "f6624f71-aa07-5573-8357-35f44b8d9373",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "718fb5b6-cc39-50cf-812d-2b78ebf56d14",
+      "question_id": "f6624f71-aa07-5573-8357-35f44b8d9373",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "132ee4d0-57e0-5f33-8a0d-e9dab7038d7d",
+      "question_id": "f6624f71-aa07-5573-8357-35f44b8d9373",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "59abeb43-756f-5d03-89a5-ff2d00471ac6",
+      "question_id": "f6624f71-aa07-5573-8357-35f44b8d9373",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7f242b75-bcbb-53c2-887b-9fe104e4d025",
+      "question_id": "f6624f71-aa07-5573-8357-35f44b8d9373",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

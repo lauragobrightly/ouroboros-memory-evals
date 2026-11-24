@@ -1,0 +1,49 @@
+{
+  "case_id": "C02",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "What did we agree about weekly reports?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "1d4af127-2875-5912-b6b7-d3dff775e33f",
+      "subject": "report:weekly",
+      "kind": "judgment",
+      "text": "Weekly reports: what has been said about their use",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "e5fd55c4-500c-5ee7-bcdf-c6b70ee3ded8",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "I propose a weekly report every Friday; the user has not responded.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0c7cd539bb306a407f3af834c4f37bbc113b1d31d110b954f4d821a63ee8643d#e5fd55c4-500c-5ee7-bcdf-c6b70ee3ded8",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:0c7cd539bb306a407f3af834c4f37bbc113b1d31d110b954f4d821a63ee8643d#e5fd55c4-500c-5ee7-bcdf-c6b70ee3ded8",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e5fd55c4-500c-5ee7-bcdf-c6b70ee3ded8",
+      "question_id": "1d4af127-2875-5912-b6b7-d3dff775e33f",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

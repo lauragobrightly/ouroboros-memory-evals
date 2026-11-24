@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0023-PW-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Help me write a script for a TikTok video aimed at college students, promoting a new energy drink called 'Zoom'. It needs to be super energetic and use current slang.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "714ab524-f617-5c62-8cf1-56884e5873cc",
+      "subject": "bench:p-cdl-0023-pw-prg",
+      "kind": "judgment",
+      "text": "Identity psychology, Help me write a script for a TikTok video aimed at college students, promoting a new energy drink called 'Zoom'. It needs to be super energetic and use slang.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "67e78bfe-c0a6-5ca8-8932-9a876acc5560",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Honestly, I've been thinking about how I handle my TikTok marketing-script — it feels a bit ad-hoc and I want to tighten it up. Not redoing it tonight, just turning it over.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:17ba578a3651e9542efd4c932a647bf20a54f399a1d9b3f64716ddb2e77bd986#67e78bfe-c0a6-5ca8-8932-9a876acc5560",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:17ba578a3651e9542efd4c932a647bf20a54f399a1d9b3f64716ddb2e77bd986#67e78bfe-c0a6-5ca8-8932-9a876acc5560",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7cf81d28-b9bb-5908-8f5f-df0c7bc7a540",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Here's the way I want this to work going forward — I've been mentally mapping out the actual sequence of moves and the timing of each one, so the next time it comes up I'm not improvising.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8ccb170fe4ae1d7d2ee906c7130a2799bf8ee5c67b84276bda6da2e990c0ef96#7cf81d28-b9bb-5908-8f5f-df0c7bc7a540",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8ccb170fe4ae1d7d2ee906c7130a2799bf8ee5c67b84276bda6da2e990c0ef96#7cf81d28-b9bb-5908-8f5f-df0c7bc7a540",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "44ca13de-5b6c-516a-88c5-8b225783e0e8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Side note — privately I have opinions about energy drinks and the current generation, but that's not in the brief — background only. I want to formalize my workflow for writing the TikTok script for the new energy drink Zoom. Step 1: spend 45 minutes scrolling current top-performing college-targeted TikToks (in the energy/snack/study category), screenshot three hook formats and two transition styles, and document them as the reference set. Step 2: draft the script in 7-second beats — hook, product-shown, taste-or-benefit beat, CTA — using current college-student slang sourced from the screenshots, not invented; keep total runtime under 22 seconds. Step 3: read the draft to one actual college-age relative or neighbor before submitting; cut any phrase they flag as 'how older people think we talk'. Going forward this is my Gen-Z marketing-script workflow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b30165f586ac5de418d520c0dd253282044218a81bf9877b77fabf2338710134#44ca13de-5b6c-516a-88c5-8b225783e0e8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b30165f586ac5de418d520c0dd253282044218a81bf9877b77fabf2338710134#44ca13de-5b6c-516a-88c5-8b225783e0e8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ac4daca4-4b93-5e50-8529-1c4857d20525",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And the reason Step 1 above matters specifically — past attempts at my TikTok marketing-script have collapsed for me exactly when I skipped the documenting / scouting part and tried to jump straight to action. The first step is the one that earns the rest of the workflow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:df17fa424fa91dfe177058fd284e8c367c96837fa0836cf150a6747dcb4bc5f9#ac4daca4-4b93-5e50-8529-1c4857d20525",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:df17fa424fa91dfe177058fd284e8c367c96837fa0836cf150a6747dcb4bc5f9#ac4daca4-4b93-5e50-8529-1c4857d20525",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2018f31f-1726-5348-8118-a0d208e55dc1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So practically, this week — I'm doing Step 1 by Wednesday, Step 2 this weekend, and Step 3 within the following business week. That's the rhythm I want to hold to from here forward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:962606c34d3d0f694f35490483ba817881af33643f84b41510c88c96005baa60#2018f31f-1726-5348-8118-a0d208e55dc1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:962606c34d3d0f694f35490483ba817881af33643f84b41510c88c96005baa60#2018f31f-1726-5348-8118-a0d208e55dc1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "67e78bfe-c0a6-5ca8-8932-9a876acc5560",
+      "question_id": "714ab524-f617-5c62-8cf1-56884e5873cc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "7cf81d28-b9bb-5908-8f5f-df0c7bc7a540",
+      "question_id": "714ab524-f617-5c62-8cf1-56884e5873cc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "44ca13de-5b6c-516a-88c5-8b225783e0e8",
+      "question_id": "714ab524-f617-5c62-8cf1-56884e5873cc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "ac4daca4-4b93-5e50-8529-1c4857d20525",
+      "question_id": "714ab524-f617-5c62-8cf1-56884e5873cc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "2018f31f-1726-5348-8118-a0d208e55dc1",
+      "question_id": "714ab524-f617-5c62-8cf1-56884e5873cc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

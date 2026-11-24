@@ -1,0 +1,73 @@
+{
+  "case_id": "L-0977f2af",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-05-24T22:13:00Z",
+  "prompt": "What new kitchen gadget did I invest in before getting the Air Fryer?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "1c67d7f8-96e5-5776-8ed4-0b77544a8514",
+      "subject": "bench:l-0977f2af",
+      "kind": "judgment",
+      "text": "What new kitchen gadget did I invest in before getting the Air Fryer?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T00:07:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "25f5b1a6-677c-584f-8c97-2304c0aecb6a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T00:07:00Z",
+      "verbatim": "I'm actually thinking of using my new Instant Pot to make some of these soups and stews. Do you have any recipes that are specifically designed for pressure cooking?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5a6253cc27bc72d2f56e52f30b17d7dce5ffd88b8eb830f0034e050f5845e4dc#25f5b1a6-677c-584f-8c97-2304c0aecb6a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5a6253cc27bc72d2f56e52f30b17d7dce5ffd88b8eb830f0034e050f5845e4dc#25f5b1a6-677c-584f-8c97-2304c0aecb6a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9c75385d-8d60-5aa7-8df3-aadbc792bc0a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T22:04:00Z",
+      "verbatim": "I'm actually thinking of using the Air Fryer I got yesterday to make some crispy sweet potato fries to go with the meals. Do you have any tips on how to get the best results with it?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c7409e26be45cbe88c01b8b4b5f1a53e642cea7ebee27b169408867ba72e1b7b#9c75385d-8d60-5aa7-8df3-aadbc792bc0a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c7409e26be45cbe88c01b8b4b5f1a53e642cea7ebee27b169408867ba72e1b7b#9c75385d-8d60-5aa7-8df3-aadbc792bc0a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "25f5b1a6-677c-584f-8c97-2304c0aecb6a",
+      "question_id": "1c67d7f8-96e5-5776-8ed4-0b77544a8514",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9c75385d-8d60-5aa7-8df3-aadbc792bc0a",
+      "question_id": "1c67d7f8-96e5-5776-8ed4-0b77544a8514",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-cc5ded98",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-22T19:41:00Z",
+  "prompt": "How much time do I dedicate to coding exercises each day?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "5e1f3bdf-93ac-56e7-8c50-0b4bda6c7691",
+      "subject": "bench:l-cc5ded98",
+      "kind": "judgment",
+      "text": "How much time do I dedicate to coding exercises each day?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-25T04:22:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "50aa132a-1653-5264-8f23-2c89829d0189",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-25T04:22:00Z",
+      "verbatim": "I've been dedicating about an hour each day to coding exercises, which has been helpful in making progress. Do you have any recommendations for online resources or courses that can help me improve my Python skills?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3494479cb20ace2d8d15290efb5b960d6a9210f4f1b7da1b9e843f2472119aa8#50aa132a-1653-5264-8f23-2c89829d0189",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3494479cb20ace2d8d15290efb5b960d6a9210f4f1b7da1b9e843f2472119aa8#50aa132a-1653-5264-8f23-2c89829d0189",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "64a0e225-ba7b-57c7-8a23-32f03d25f131",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-27T12:58:00Z",
+      "verbatim": "I'm trying to improve my coding skills and I was wondering if you could recommend some resources for learning data structures and algorithms. By the way, I've been dedicating about two hours each day to coding exercises and I'm excited to see progress in my skills over the next few weeks.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:28936095d2942a70aa708c737ff210e6931c8eb86e2482d2a1e0fb4af98d91e8#64a0e225-ba7b-57c7-8a23-32f03d25f131",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:28936095d2942a70aa708c737ff210e6931c8eb86e2482d2a1e0fb4af98d91e8#64a0e225-ba7b-57c7-8a23-32f03d25f131",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "50aa132a-1653-5264-8f23-2c89829d0189",
+      "question_id": "5e1f3bdf-93ac-56e7-8c50-0b4bda6c7691",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "64a0e225-ba7b-57c7-8a23-32f03d25f131",
+      "question_id": "5e1f3bdf-93ac-56e7-8c50-0b4bda6c7691",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

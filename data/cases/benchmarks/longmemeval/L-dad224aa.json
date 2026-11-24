@@ -1,0 +1,73 @@
+{
+  "case_id": "L-dad224aa",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-15T00:49:00Z",
+  "prompt": "What time do I wake up on Saturday mornings?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "3d986069-dc16-5d92-8484-7ce508b090db",
+      "subject": "bench:l-dad224aa",
+      "kind": "judgment",
+      "text": "What time do I wake up on Saturday mornings?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-24T15:10:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "5348d21f-b49f-5b42-8dfd-6e5be3eeb199",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T15:10:00Z",
+      "verbatim": "I like the yoga or stretching idea. I've been waking up around 8:30 am on Saturdays, which gives me enough time to fit in a 30-minute jog before showering and getting ready for the day. Maybe I can try incorporating some yoga or stretching on Sundays to loosen up after a week of sitting at a desk. Do you think it's a good idea to prioritize yoga or stretching over other exercises, considering my goal is to establish a consistent morning routine?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5228223bc68f8bc28a904dbcca06274c7c236234ac82b9a84b5764ff67f4536c#5348d21f-b49f-5b42-8dfd-6e5be3eeb199",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5228223bc68f8bc28a904dbcca06274c7c236234ac82b9a84b5764ff67f4536c#5348d21f-b49f-5b42-8dfd-6e5be3eeb199",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "77a3464f-b7f5-5366-8c4b-8799eda4a15f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-28T15:10:00Z",
+      "verbatim": "I'll check the forecast later, thanks. Do you have any jogging route suggestions around my neighborhood? Also, what time do you think I should aim to start my jog, considering I like to wake up at 7:30 am on Saturdays and fit in a cup of coffee beforehand?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4a3603aeea402fddd412bf19c19bac31b5359cdb8781745982a5a10e3167cde4#77a3464f-b7f5-5366-8c4b-8799eda4a15f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4a3603aeea402fddd412bf19c19bac31b5359cdb8781745982a5a10e3167cde4#77a3464f-b7f5-5366-8c4b-8799eda4a15f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "5348d21f-b49f-5b42-8dfd-6e5be3eeb199",
+      "question_id": "3d986069-dc16-5d92-8484-7ce508b090db",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "77a3464f-b7f5-5366-8c4b-8799eda4a15f",
+      "question_id": "3d986069-dc16-5d92-8484-7ce508b090db",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

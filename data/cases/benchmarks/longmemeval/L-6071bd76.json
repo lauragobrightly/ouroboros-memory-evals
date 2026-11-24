@@ -1,0 +1,73 @@
+{
+  "case_id": "L-6071bd76",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-07-23T03:18:00Z",
+  "prompt": "For the coffee-to-water ratio in my French press, did I switch to more water per tablespoon of coffee, or less?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "47ae1249-587e-5004-82c0-20276a35a0a7",
+      "subject": "bench:l-6071bd76",
+      "kind": "judgment",
+      "text": "For the coffee-to-water ratio in my French press, did I switch to more water per tablespoon of coffee, or less?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-02-11T17:37:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c466ac86-5358-5d2a-87f1-692e077020a5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-02-11T17:37:00Z",
+      "verbatim": "I'm thinking of trying out a new coffee recipe, but I'm not sure what type of coffee beans would pair well with citrus notes. Can you recommend some options? By the way, I've been experimenting with my French press and I've found that 1 tablespoon of coffee for every 6 ounces of water is the perfect ratio for me.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:db634eb7ff4e80f632c81b59ace85bfcf21c11e0ef84c4c0afc1182b2e477a44#c466ac86-5358-5d2a-87f1-692e077020a5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:db634eb7ff4e80f632c81b59ace85bfcf21c11e0ef84c4c0afc1182b2e477a44#c466ac86-5358-5d2a-87f1-692e077020a5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "08d410a2-6fd9-57cd-81f0-7968854386b9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-30T11:33:00Z",
+      "verbatim": "I'm thinking of trying out a new tea blend this weekend. Do you have any recommendations for a relaxing tea that's similar to chamomile? By the way, I'm planning to brew a fresh pot of coffee in the morning, and I'm feeling excited to use my new beans - I've got my French press ratio down to a science: 1 tablespoon of coffee for every 5 ounces of water.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:89d9d23c599134872ccf3ac8218d50e500c2a3e9da0875910829aa860f6bced4#08d410a2-6fd9-57cd-81f0-7968854386b9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:89d9d23c599134872ccf3ac8218d50e500c2a3e9da0875910829aa860f6bced4#08d410a2-6fd9-57cd-81f0-7968854386b9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c466ac86-5358-5d2a-87f1-692e077020a5",
+      "question_id": "47ae1249-587e-5004-82c0-20276a35a0a7",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "08d410a2-6fd9-57cd-81f0-7968854386b9",
+      "question_id": "47ae1249-587e-5004-82c0-20276a35a0a7",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

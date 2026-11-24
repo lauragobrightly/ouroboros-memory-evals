@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "f06f02a2-2b20-54b9-aff5-46a595010440",
+    "input_sha": "1c8507da50c5421431f76a6a9fc19c79120708aed5e50a4512849e58065415ac",
+    "text": "On 2026-03-01 the user chose supplier A for the first order, but on 2026-03-15 she switched to supplier B for the next order, citing better quality results.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:20.226Z"
+    }
+  }
+]

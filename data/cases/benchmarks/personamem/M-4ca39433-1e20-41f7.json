@@ -1,0 +1,97 @@
+{
+  "case_id": "M-4ca39433-1e20-41f7",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-15T16:00:00Z",
+  "prompt": "User: We’re starting with some basics—tomatoes, peppers, and lettuce. To be honest, the excitement is contagious, as the kids have taken on unexpected roles; one has become the self-appointed watering expert, while the other insists on checking for pests every day. We also had a discussion about the importance of healthy eating, which made them more invested in the project. It's wonderful to see them learning about where their food comes from, and they're even asking questions about how to care for the plants properly. Every evening, we gather around the garden to look at the progress, and it brings us closer together as a family.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "32bac7ba-4f06-5b7f-8545-f1d56a590ca0",
+      "subject": "bench:m-4ca39433-1e20-41f7",
+      "kind": "judgment",
+      "text": "Family relations: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-28T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "46bac06f-7f73-5986-8b62-f64e66ffe33e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-28T16:00:00Z",
+      "verbatim": "The abundance of differing opinions truly transformed what should have been a joyful family activity into a frustrating experience. Instead of bonding over the shared task of planting flowers and vegetables, it felt more like a chaotic debate with everyone trying to impose their own ideas about how things should be done. Each member had their own vision, which, while well-intentioned, led to clashes over everything from the types of plants to the arrangement of the garden beds. The atmosphere quickly became charged, with each conflict overshadowing the simple joy of gardening together. It was a stark reminder that sometimes, strong personalities can disrupt harmony, making what should be an enjoyable experience turn into one laden with stress and strain.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7a1d81e38eee958d407742cae37d2240faeade4e01a6125b8be5770748eb5c8a#46bac06f-7f73-5986-8b62-f64e66ffe33e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7a1d81e38eee958d407742cae37d2240faeade4e01a6125b8be5770748eb5c8a#46bac06f-7f73-5986-8b62-f64e66ffe33e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a1f06ed1-f25b-5650-8023-6d647ed5f2ca",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-10T16:00:00Z",
+      "verbatim": "Our potluck dinner was a hit! Everyone loved it and enjoyed the variety of dishes. The blend of flavors and cultures made the meal not just satisfying, but an experience everyone looked forward to sharing. It was heartwarming to see how enthusiastic everyone was about trying each other’s dishes, and several guests even exchanged recipes after the dinner. The lively atmosphere created connections among family members who rarely saw each other, and the joyful laughter was a sound I will cherish. I think these moments are important in strengthening our family's bonds as we all come together through food and shared experiences.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:091d56ff39dc3fdc4175cb08c3cd21ff5ad53ab1f91e53e0ee40a0b18c330775#a1f06ed1-f25b-5650-8023-6d647ed5f2ca",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:091d56ff39dc3fdc4175cb08c3cd21ff5ad53ab1f91e53e0ee40a0b18c330775#a1f06ed1-f25b-5650-8023-6d647ed5f2ca",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9a05562b-bb3d-581b-8725-309b49a4ae4b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-30T16:00:00Z",
+      "verbatim": "It's been lovely to see everyone share their memories and reflections on the photos. The simple act of reliving those moments together, even from afar, seems to reinforce our relationships and create new conversations among family members. Seeing older relatives reminisce about occasions long past has added depth to our family's narrative and it's heartwarming to witness their contributions. I’d even say that some of the stories emerging from these reflections are just as valuable, if not more so, than the photos themselves. It’s as if the scrapbook has become a shared living document that continuously grows with contributions from everyone who views it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7c3f50723ec32af3133a4b9f2b4bb4c5daecdee3aedff4bcab5f62b6bdaba99d#9a05562b-bb3d-581b-8725-309b49a4ae4b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7c3f50723ec32af3133a4b9f2b4bb4c5daecdee3aedff4bcab5f62b6bdaba99d#9a05562b-bb3d-581b-8725-309b49a4ae4b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "46bac06f-7f73-5986-8b62-f64e66ffe33e",
+      "question_id": "32bac7ba-4f06-5b7f-8545-f1d56a590ca0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "a1f06ed1-f25b-5650-8023-6d647ed5f2ca",
+      "question_id": "32bac7ba-4f06-5b7f-8545-f1d56a590ca0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9a05562b-bb3d-581b-8725-309b49a4ae4b",
+      "question_id": "32bac7ba-4f06-5b7f-8545-f1d56a590ca0",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

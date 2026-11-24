@@ -1,0 +1,73 @@
+{
+  "case_id": "L-6a27ffc2",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-05-26T16:53:00Z",
+  "prompt": "How many videos of Corey Schafer's Python programming series have I completed so far?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4d244f29-ebc8-59c9-8f5b-d521460f53ad",
+      "subject": "bench:l-6a27ffc2",
+      "kind": "judgment",
+      "text": "How many videos of Corey Schafer's Python programming series have I completed so far?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T15:59:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f1bb914e-273b-5e5d-8de4-4d138195315f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T15:59:00Z",
+      "verbatim": "I'm trying to work on a project that involves text analysis and sentiment analysis. Can you recommend some popular NLP libraries in Python that I can use for this project? By the way, I've been brushing up on my Python skills by watching Corey Schafer's Python programming series on YouTube, and I've completed 20 videos so far.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:aa9f836c9199c0d9058b9c9676a4bd4d8781598f81bbbc981a4496dcf744956f#f1bb914e-273b-5e5d-8de4-4d138195315f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:aa9f836c9199c0d9058b9c9676a4bd4d8781598f81bbbc981a4496dcf744956f#f1bb914e-273b-5e5d-8de4-4d138195315f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6c0c940e-dbc8-532d-8395-4b6b69ed4b73",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T01:03:00Z",
+      "verbatim": "I've completed 30 videos so far for Corey's series and I'll start with the DataCamp course, it seems like a good starting point. Can you help me with setting up a project environment for NLP tasks, including installing necessary libraries and tools?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a0c17d8d1ffaa48f7e74cb1277f00bb3a230ab9dfe0ba7afa23d32aaf68eca9a#6c0c940e-dbc8-532d-8395-4b6b69ed4b73",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a0c17d8d1ffaa48f7e74cb1277f00bb3a230ab9dfe0ba7afa23d32aaf68eca9a#6c0c940e-dbc8-532d-8395-4b6b69ed4b73",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f1bb914e-273b-5e5d-8de4-4d138195315f",
+      "question_id": "4d244f29-ebc8-59c9-8f5b-d521460f53ad",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "6c0c940e-dbc8-532d-8395-4b6b69ed4b73",
+      "question_id": "4d244f29-ebc8-59c9-8f5b-d521460f53ad",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

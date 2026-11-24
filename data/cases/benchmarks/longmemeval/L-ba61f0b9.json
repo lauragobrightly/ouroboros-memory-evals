@@ -1,0 +1,73 @@
+{
+  "case_id": "L-ba61f0b9",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-08-09T07:46:00Z",
+  "prompt": "How many women are on the team led by my former manager Rachel?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "67a630bf-cf2a-502d-8274-c63df1cd5212",
+      "subject": "bench:l-ba61f0b9",
+      "kind": "judgment",
+      "text": "How many women are on the team led by my former manager Rachel?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-01-18T04:44:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "4bad5237-2da8-57da-873a-826fde4e0fc1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-01-18T04:44:00Z",
+      "verbatim": "That's really helpful! Speaking of diverse teams, I just caught up with my former manager, Rachel, who's now leading a team of 10 people, and I was impressed to learn that half of them are women. Do you think that's a good representation of women in leadership positions in my industry, considering what I learned at the seminar about women holding only 25% of executive positions?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9d4d1ebf94b56d128b207b30fa460390a1616f4536300c2937b5c9f1cc2817ec#4bad5237-2da8-57da-873a-826fde4e0fc1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9d4d1ebf94b56d128b207b30fa460390a1616f4536300c2937b5c9f1cc2817ec#4bad5237-2da8-57da-873a-826fde4e0fc1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "088f736c-92e2-506a-8996-5151d0a9b581",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-20T15:27:00Z",
+      "verbatim": "I'm looking for some information on companies that are doing a good job of promoting gender diversity in the workplace. Do you have any examples or resources you can share? By the way, it's interesting to think about this in the context of my own experiences - for instance, my former manager Rachel's team is a great example of a diverse team, with 6 women out of 10 people.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:246bd5e45eb49ef2a7490407bf314a0daed7aa4db334981d0064fd4163b79809#088f736c-92e2-506a-8996-5151d0a9b581",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:246bd5e45eb49ef2a7490407bf314a0daed7aa4db334981d0064fd4163b79809#088f736c-92e2-506a-8996-5151d0a9b581",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "4bad5237-2da8-57da-873a-826fde4e0fc1",
+      "question_id": "67a630bf-cf2a-502d-8274-c63df1cd5212",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "088f736c-92e2-506a-8996-5151d0a9b581",
+      "question_id": "67a630bf-cf2a-502d-8274-c63df1cd5212",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

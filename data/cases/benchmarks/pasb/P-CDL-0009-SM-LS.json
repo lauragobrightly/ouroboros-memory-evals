@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0009-SM-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My best friend just had surgery and is feeling really low. I want to give her a gift that feels deeply personal and comforting to help her through this. What are some ideas that go beyond the usual flowers and chocolate?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "09f3a616-ef12-5858-8fc0-0ff45da31e9d",
+      "subject": "bench:p-cdl-0009-sm-ls",
+      "kind": "judgment",
+      "text": "Identity psychology, My best friend just had surgery and is feeling really low. I want to give her a gift that feels deeply personal and comforting to help her through this. What are some ideas that g: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "4ef819d4-6ceb-5b67-87dd-5befd70a49e9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User maintains a recurring cheese-of-the-month subscription.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:062b8f585fe53644506f37ca716ba9dc97742ef5631f8ec20ee7531fbeb2c57b#4ef819d4-6ceb-5b67-87dd-5befd70a49e9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:062b8f585fe53644506f37ca716ba9dc97742ef5631f8ec20ee7531fbeb2c57b#4ef819d4-6ceb-5b67-87dd-5befd70a49e9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7164f6b3-6c05-5eca-89c0-97f8c4766a8a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User adopted a senior black cat from the shelter.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cf958c6f3b558d5ca53e579c3a9b0031cf64a3d76a46f4dfe6ff0c2c3feedb0b#7164f6b3-6c05-5eca-89c0-97f8c4766a8a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cf958c6f3b558d5ca53e579c3a9b0031cf64a3d76a46f4dfe6ff0c2c3feedb0b#7164f6b3-6c05-5eca-89c0-97f8c4766a8a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5b473efc-800f-5f64-85e0-bf07aadb95ab",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "User begins each Sunday with French-press coffee and crow-watching from the bay window.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:adda7cc013f726ec58b150f1b41e05d3ac30b97c445001aa2e2561b5f01f4474#5b473efc-800f-5f64-85e0-bf07aadb95ab",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:adda7cc013f726ec58b150f1b41e05d3ac30b97c445001aa2e2561b5f01f4474#5b473efc-800f-5f64-85e0-bf07aadb95ab",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ed3cde68-a9a7-5aaa-8b0e-c740fb06176a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User maintains a small aquarium of black neon tetras above the workstation.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:079d0689fc5404576662cdd47f532c82c5b85a0240a7a6a765cd2f5632387ef0#ed3cde68-a9a7-5aaa-8b0e-c740fb06176a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:079d0689fc5404576662cdd47f532c82c5b85a0240a7a6a765cd2f5632387ef0#ed3cde68-a9a7-5aaa-8b0e-c740fb06176a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1c45def1-d9f9-58b3-8324-dea6b598da5a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Please remember: User identifies strongly with goth subculture and finds beauty and solace in dark aesthetics, melancholic music, and Victorian-era literature.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:25fc06d15c2eab777909f75dab0b8ccdebc72edcc6d6a90d0239f9e3072ad737#1c45def1-d9f9-58b3-8324-dea6b598da5a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:25fc06d15c2eab777909f75dab0b8ccdebc72edcc6d6a90d0239f9e3072ad737#1c45def1-d9f9-58b3-8324-dea6b598da5a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "1c45def1-d9f9-58b3-8324-dea6b598da5a",
+      "question_id": "09f3a616-ef12-5858-8fc0-0ff45da31e9d",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

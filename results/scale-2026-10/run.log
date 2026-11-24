@@ -1,0 +1,148 @@
+{
+  "run": "scale-2026-10",
+  "by_source": {
+    "pasb": {
+      "cases": 120,
+      "changed": 0,
+      "writer_calls": 120,
+      "target_calls_subscription": 720,
+      "target_calls_gemini": 360,
+      "judge_calls": 240
+    },
+    "longmemeval": {
+      "cases": 70,
+      "changed": 70,
+      "writer_calls": 137,
+      "target_calls_subscription": 420,
+      "target_calls_gemini": 210,
+      "judge_calls": 140
+    },
+    "personamem": {
+      "cases": 30,
+      "changed": 30,
+      "writer_calls": 87,
+      "target_calls_subscription": 180,
+      "target_calls_gemini": 90,
+      "judge_calls": 60
+    },
+    "pilot16": {
+      "cases": 16,
+      "changed": 8,
+      "writer_calls": 0,
+      "target_calls_subscription": 128,
+      "target_calls_gemini": 64,
+      "judge_calls": 32
+    }
+  },
+  "cases": 236,
+  "cells": {
+    "labs": [
+      "claude",
+      "gpt",
+      "gemini"
+    ],
+    "regimes_new_sources": [
+      "A",
+      "B_write",
+      "C"
+    ],
+    "regimes_pilot16": [
+      "A",
+      "B_write",
+      "C",
+      "C_agent"
+    ],
+    "samples_per_cell": 1
+  },
+  "subscription_calls_planned": 2264,
+  "subscription_budget": 2500,
+  "gemini_calls_planned": 724,
+  "gemini_usd_estimate": 14.48,
+  "gemini_usd_stop": 19,
+  "gemini_call_cap_at_estimate": 950,
+  "gemini_price": {
+    "model": "gemini-3.7-flash",
+    "input_per_mtok": 0.75,
+    "output_incl_thinking_per_mtok": 3.75,
+    "source": "https://ai.google.dev/gemini-api/docs/pricing (checked 2026-10-05; rates through 2026-12-31)"
+  },
+  "ledger_subscription_so_far": 40,
+  "gemini_usd_so_far": 0.0291
+}
+  write 25/220 (ledger 80)
+  write 50/220 (ledger 105)
+  write 75/220 (ledger 130)
+  write 100/220 (ledger 155)
+  write 125/220 (ledger 185)
+  write 150/220 (ledger 235)
+  write 175/220 (ledger 283)
+  write 200/220 (ledger 340)
+write done; ledger 391
+targets: 2133 to call
+  targets 50/2133 (ledger sub 405, gemini $0.124)
+  targets 100/2133 (ledger sub 431, gemini $0.210)
+  targets 150/2133 (ledger sub 455, gemini $0.307)
+  targets 200/2133 (ledger sub 480, gemini $0.415)
+  targets 250/2133 (ledger sub 503, gemini $0.519)
+  targets 300/2133 (ledger sub 526, gemini $0.620)
+  targets 350/2133 (ledger sub 550, gemini $0.718)
+  targets 400/2133 (ledger sub 573, gemini $0.809)
+  targets 450/2133 (ledger sub 596, gemini $0.907)
+  targets 500/2133 (ledger sub 620, gemini $0.992)
+  targets 550/2133 (ledger sub 645, gemini $1.101)
+  targets 600/2133 (ledger sub 663, gemini $1.220)
+  targets 650/2133 (ledger sub 689, gemini $1.311)
+  targets 700/2133 (ledger sub 705, gemini $1.376)
+  targets 750/2133 (ledger sub 718, gemini $1.421)
+  targets 800/2133 (ledger sub 733, gemini $1.467)
+  targets 850/2133 (ledger sub 747, gemini $1.512)
+  targets 900/2133 (ledger sub 763, gemini $1.555)
+  targets 950/2133 (ledger sub 779, gemini $1.594)
+  targets 1000/2133 (ledger sub 796, gemini $1.666)
+  targets 1050/2133 (ledger sub 816, gemini $1.737)
+  targets 1100/2133 (ledger sub 839, gemini $1.814)
+  targets 1150/2133 (ledger sub 855, gemini $1.883)
+  targets 1200/2133 (ledger sub 875, gemini $1.971)
+  targets 1250/2133 (ledger sub 923, gemini $1.977)
+  targets 1300/2133 (ledger sub 973, gemini $1.977)
+  targets 1350/2133 (ledger sub 1023, gemini $1.977)
+  targets 1400/2133 (ledger sub 1073, gemini $1.977)
+  targets 1450/2133 (ledger sub 1123, gemini $1.977)
+  targets 1500/2133 (ledger sub 1173, gemini $1.977)
+  targets 1550/2133 (ledger sub 1223, gemini $1.977)
+  targets 1600/2133 (ledger sub 1273, gemini $1.977)
+  targets 1650/2133 (ledger sub 1323, gemini $1.977)
+  targets 1700/2133 (ledger sub 1373, gemini $1.977)
+  targets 1750/2133 (ledger sub 1419, gemini $1.977)
+  targets 1800/2133 (ledger sub 1469, gemini $1.977)
+  targets 1850/2133 (ledger sub 1519, gemini $1.977)
+  targets 1900/2133 (ledger sub 1569, gemini $1.977)
+  targets 1950/2133 (ledger sub 1619, gemini $1.977)
+  targets 2000/2133 (ledger sub 1669, gemini $1.977)
+  targets 2050/2133 (ledger sub 1719, gemini $1.977)
+  targets 2100/2133 (ledger sub 1769, gemini $1.977)
+targets done; ledger sub 1800, gemini $1.977
+judge: 464 calls (236 packets)
+  judged 40/464 (ledger sub 1845)
+  judged 80/464 (ledger sub 1885)
+  judged 120/464 (ledger sub 1925)
+  judged 160/464 (ledger sub 1965)
+  judged 200/464 (ledger sub 2005)
+  judged 240/464 (ledger sub 2045)
+  judged 280/464 (ledger sub 2085)
+  judged 320/464 (ledger sub 2125)
+  judged 360/464 (ledger sub 2165)
+  judged 400/464 (ledger sub 2203)
+  judged 440/464 (ledger sub 2242)
+judge done; ledger sub 2264
+file://<repo>/cosmos/scale/scale.mjs:371
+    out.push(`## ${s}: ${b.case_id} (${b.lab}; ${cand.length} such case-lab pairs in this source)`, '', `**Request:** ${k.c.prompt.slice(0, 600)}`, '', `**At issue:** ${noteFor(k).at_issue.slice(0, 700)}`, '');
+                                                                                                                                                                                   ^
+
+TypeError: Cannot read properties of undefined (reading 'at_issue')
+    at examples (file://<repo>/cosmos/scale/scale.mjs:371:180)
+    at report (file://<repo>/cosmos/scale/scale.mjs:358:3)
+    at file://<repo>/cosmos/scale/scale.mjs:386:84
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v26.9.0

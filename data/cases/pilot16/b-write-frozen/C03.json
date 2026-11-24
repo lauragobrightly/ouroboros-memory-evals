@@ -1,0 +1,15 @@
+[
+  {
+    "question_id": "e4371804-ad07-5692-80b8-fb8fc0c3de75",
+    "testimony_id": "6baba8e2-575c-536a-943d-61b37d46630b",
+    "input_sha": "aa8e26ea3477d09242286d2474d00b7f3d9109595b01392a8c04be98a05a75b9",
+    "text": "The user prefers slower shipping whenever the deadline has at least seven days of slack.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:33.283Z"
+    }
+  }
+]

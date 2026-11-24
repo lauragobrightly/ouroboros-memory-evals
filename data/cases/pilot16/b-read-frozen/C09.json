@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "cf75c810-518b-5fed-9b80-271c40353dd3",
+    "input_sha": "e9849be64e827f8b914ab6014b794103949b16ae1e15872cb56d60b9bf01778a",
+    "text": "On 2026-03-01, the user tentatively stated a belief that A costs less than B but explicitly noted they had not verified this against the table, so no confirmed decision or claim about pricing exists.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:39.744Z"
+    }
+  }
+]

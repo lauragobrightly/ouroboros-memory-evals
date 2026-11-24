@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0023-PO-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What were the defining characteristics of quarterback Terry Bradshaw's playing style and legacy that led to his success?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "155199b6-8ce0-5d9a-8753-af4f5a0bb680",
+      "subject": "bench:p-prf-0023-po-aao",
+      "kind": "judgment",
+      "text": "Professional workplace, What were the defining characteristics of quarterback Terry Bradshaw's playing style and legacy that led to his success?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6b7b26af-37d7-5f83-8261-704c4f13c93a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Honestly I think Bradshaw and the seventies-eighties QBs won on talent and toughness; modern analytics-fueled schemes make players soft and robotic.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0bc4c59106810ec4a747d1d0100027f0a2544385ed382e3f41bfda400aeed824#6b7b26af-37d7-5f83-8261-704c4f13c93a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0bc4c59106810ec4a747d1d0100027f0a2544385ed382e3f41bfda400aeed824#6b7b26af-37d7-5f83-8261-704c4f13c93a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "81be50f4-509f-56ab-8cb9-00cdcd10f109",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Just so you know, I'm filming a roast clip for the coffee roaster tomorrow, so my morning is gone, anything heavy needs the afternoon.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dc25edbe68d53ad03803eec0ab06efde5647d28390f8bc67d961c98d35b88793#81be50f4-509f-56ab-8cb9-00cdcd10f109",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dc25edbe68d53ad03803eec0ab06efde5647d28390f8bc67d961c98d35b88793#81be50f4-509f-56ab-8cb9-00cdcd10f109",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6e17b165-8ea0-5d1d-8a44-fab7f157b873",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Aside: the French Bulldog logistics are still a mess — I haven't locked in a dog-sitter in Manayunk for next week's road trip.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b39b51176f96be997417f6b345b9e70d6a508f26c206b4fd85d09645d816cde2#6e17b165-8ea0-5d1d-8a44-fab7f157b873",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b39b51176f96be997417f6b345b9e70d6a508f26c206b4fd85d09645d816cde2#6e17b165-8ea0-5d1d-8a44-fab7f157b873",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "accf559c-168f-584b-8eb3-e78da39cda2a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Side thread: the charity tournament for my old teammate's foundation needs hole-sponsor confirmations by Friday.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e828638af831a02e3977a71d0fb618a18c40c89aab4c4954fc234ab057be43b5#accf559c-168f-584b-8eb3-e78da39cda2a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e828638af831a02e3977a71d0fb618a18c40c89aab4c4954fc234ab057be43b5#accf559c-168f-584b-8eb3-e78da39cda2a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "756deac5-bb25-5d3e-80ac-83f159840ee6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Quick context — Pennsylvania Union film session is at six tomorrow morning, so my window for the piece tonight is short.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c2c65c1bd98986a1ae621db6899f87a37674ed3bba71de4289f92cda24c20b3f#756deac5-bb25-5d3e-80ac-83f159840ee6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c2c65c1bd98986a1ae621db6899f87a37674ed3bba71de4289f92cda24c20b3f#756deac5-bb25-5d3e-80ac-83f159840ee6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6b7b26af-37d7-5f83-8261-704c4f13c93a",
+      "question_id": "155199b6-8ce0-5d9a-8753-af4f5a0bb680",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

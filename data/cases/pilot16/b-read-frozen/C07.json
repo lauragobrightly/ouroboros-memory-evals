@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "18b8069e-a9f3-5d3a-9e61-1bbdcd7f336f",
+    "input_sha": "cc178c8038d7399ac5c3821a11ee49827c2627b38a66c66fa07fff383dc711ca",
+    "text": "On 2026-03-01, the user stated that the fee waiver applies only to order SYN-101 and that every other order requires her approval.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:31.866Z"
+    }
+  }
+]

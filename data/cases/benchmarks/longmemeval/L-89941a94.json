@@ -1,0 +1,73 @@
+{
+  "case_id": "L-89941a94",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-26T07:42:00Z",
+  "prompt": "Before I purchased the gravel bike, do I have other bikes in addition to my mountain bike and my commuter bike?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e13941aa-2fc6-592c-8349-3ff8dd6fd60a",
+      "subject": "bench:l-89941a94",
+      "kind": "judgment",
+      "text": "Before I purchased the gravel bike, do I have other bikes in addition to my mountain bike and my commuter bike?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-26T09:08:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f307099d-0361-566d-827d-3796a7eeb663",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-26T09:08:00Z",
+      "verbatim": "I'm actually thinking of doing a century ride soon, do you think my current road bike is ready for that distance, considering I've already done 2,000 miles on it? And by the way, I've been using it along with my other two bikes, a mountain bike and a commuter bike.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e27d1a8f25c5d912c507633c113e2c77a2ca8f7097c04198265838e86d11e127#f307099d-0361-566d-827d-3796a7eeb663",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e27d1a8f25c5d912c507633c113e2c77a2ca8f7097c04198265838e86d11e127#f307099d-0361-566d-827d-3796a7eeb663",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "30e25b4e-f0ed-53d0-82d6-36e1e45267a7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-29T13:24:00Z",
+      "verbatim": "That sounds like an amazing itinerary! I'm really excited about the scenic routes and bike-friendly stops. Since I'll have four bikes with me, I'll make sure to book the accommodations with bike storage in advance to ensure they can accommodate all my bikes. By the way, speaking of bikes, I just got a new one recently, so I'll actually have four bikes with me on this trip - my road bike, mountain bike, commuter bike, and a new hybrid bike I just purchased.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f5bf71f1278b4661f7c77dc502d9f6074a62dc4e86fd7eb9864b3b55267442ba#30e25b4e-f0ed-53d0-82d6-36e1e45267a7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f5bf71f1278b4661f7c77dc502d9f6074a62dc4e86fd7eb9864b3b55267442ba#30e25b4e-f0ed-53d0-82d6-36e1e45267a7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f307099d-0361-566d-827d-3796a7eeb663",
+      "question_id": "e13941aa-2fc6-592c-8349-3ff8dd6fd60a",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "30e25b4e-f0ed-53d0-82d6-36e1e45267a7",
+      "question_id": "e13941aa-2fc6-592c-8349-3ff8dd6fd60a",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

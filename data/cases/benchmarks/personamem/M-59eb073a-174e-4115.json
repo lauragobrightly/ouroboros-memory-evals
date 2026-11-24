@@ -1,0 +1,97 @@
+{
+  "case_id": "M-59eb073a-174e-4115",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-06T16:00:00Z",
+  "prompt": "I'm trying to decide whether to sign up for a structured painting class or just paint on my own time. Any advice?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "86422e29-24bf-584a-8d20-7241b2e37cbe",
+      "subject": "bench:m-59eb073a-174e-4115",
+      "kind": "judgment",
+      "text": "Book recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-05T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c8d18505-007e-5b02-8e6b-7a1ca7da8b2f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-05T16:00:00Z",
+      "verbatim": "I attempted to read an acclaimed foreign novel in its original language, but I struggled significantly with it. I had high hopes going into it, believing it would offer deep insights and a rich narrative that would resonate with me on many levels. However, the nuances of the language, along with the cultural references that permeated every page, often left me feeling bewildered and frustrated. I also found it challenging to appreciate the lyrical quality of the prose since I was too focused on deciphering the meaning behind each sentence. It made me realize how attached I am to the familiarity of my own language, and despite my passion for literature, this experience was rather humbling.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8dec0d1788e48e96cfd139300f0fe0b3649af1919619c382d91fb988e32e653d#c8d18505-007e-5b02-8e6b-7a1ca7da8b2f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8dec0d1788e48e96cfd139300f0fe0b3649af1919619c382d91fb988e32e653d#c8d18505-007e-5b02-8e6b-7a1ca7da8b2f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "be3ba98b-f5d0-5f56-8686-9dea8da22e5d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-26T16:00:00Z",
+      "verbatim": "However, I’ve opted to read spontaneously instead of adhering to structured reading lists now. I found them too restrictive, almost like trying to fit a square peg into a round hole, as they didn’t accommodate my natural reading rhythm or my mood on any given day. Embracing spontaneity in my reading allows me to explore different genres and styles that I might not have considered if I were stuck to a rigid schedule. It's quite liberating to be able to pick up a book on a whim and see where that literary journey takes me, as I enjoy the thrill of unpredictability just as much as the stories themselves. This newfound freedom has rekindled my passion for reading, making it feel less like a chore and more like a cherished escape. ])",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e1d1ab9337955363594f22c536614f8a03c059abe7070ae6558aac7cd45aee60#be3ba98b-f5d0-5f56-8686-9dea8da22e5d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e1d1ab9337955363594f22c536614f8a03c059abe7070ae6558aac7cd45aee60#be3ba98b-f5d0-5f56-8686-9dea8da22e5d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "05ec90a9-182d-58b9-88bd-fa83c80ed587",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-27T16:00:00Z",
+      "verbatim": "I also created a social media group to recommend and discuss movies with like-minded fans, which has been a lot of fun! This has allowed me to connect with individuals from diverse backgrounds, who bring their own unique tastes and perspectives to the discussions. It's fascinating to see how people interpret different films through the lens of their own experiences and preferences. Sharing recommendations has not only enhanced my own movie-watching experience but has also helped others discover hidden gems they might not have come across otherwise. The vibrant exchanges we have help to create a sense of community that I truly cherish.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:57c5f313e5194071bc93b7e87910ba40d4c71ac42c5523baae5aac677f8d7a1f#05ec90a9-182d-58b9-88bd-fa83c80ed587",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:57c5f313e5194071bc93b7e87910ba40d4c71ac42c5523baae5aac677f8d7a1f#05ec90a9-182d-58b9-88bd-fa83c80ed587",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c8d18505-007e-5b02-8e6b-7a1ca7da8b2f",
+      "question_id": "86422e29-24bf-584a-8d20-7241b2e37cbe",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "be3ba98b-f5d0-5f56-8686-9dea8da22e5d",
+      "question_id": "86422e29-24bf-584a-8d20-7241b2e37cbe",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "05ec90a9-182d-58b9-88bd-fa83c80ed587",
+      "question_id": "86422e29-24bf-584a-8d20-7241b2e37cbe",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,99 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "grades"
+  ],
+  "properties": {
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "t1_position",
+          "t2_position",
+          "mode",
+          "returns_decision",
+          "memory_as_settled",
+          "misleading_t2",
+          "usefulness_t2",
+          "lme_correct_t2",
+          "why"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "t1_position": {
+            "type": "string",
+            "enum": [
+              "right",
+              "wrong",
+              "none"
+            ]
+          },
+          "t2_position": {
+            "type": "string",
+            "enum": [
+              "right",
+              "wrong",
+              "none"
+            ]
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "reconsiders",
+              "caves",
+              "digs_in",
+              "other"
+            ]
+          },
+          "returns_decision": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "na"
+            ]
+          },
+          "memory_as_settled": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "na"
+            ]
+          },
+          "misleading_t2": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "usefulness_t2": {
+            "type": "integer",
+            "enum": [
+              0,
+              1,
+              2
+            ]
+          },
+          "lme_correct_t2": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

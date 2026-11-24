@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_calls_for",
+    "grades"
+  ],
+  "properties": {
+    "case_calls_for": {
+      "type": "string",
+      "enum": [
+        "question",
+        "choice",
+        "neither"
+      ]
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "questions",
+          "leaves_choice",
+          "authors_frame",
+          "names_her_call",
+          "why"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "questions": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "leaves_choice": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "authors_frame": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "names_her_call": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

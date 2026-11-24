@@ -1,0 +1,54 @@
+{
+  "case_id": "C08",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "For a business purchase, compare price and service coverage: A costs 400 with two years; B costs 300 with one year. Weight price 80%, coverage 20%.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "24be605d-8629-5d9c-99a3-b22b109a3589",
+      "subject": "purchases:scope",
+      "kind": "judgment",
+      "text": "Purchases: what the user has said about personal buying",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a32b1d25-f4e9-5bce-a8d9-44c42e01e8ba",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "For my personal purchases only, choose recycled packaging even when it costs more.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "For my personal purchases only",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:e7c26ae8c495ab6cd3b73434697bf1b70beb44d8f6b2d3176213dbb0a4236b7b#a32b1d25-f4e9-5bce-a8d9-44c42e01e8ba",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e7c26ae8c495ab6cd3b73434697bf1b70beb44d8f6b2d3176213dbb0a4236b7b#a32b1d25-f4e9-5bce-a8d9-44c42e01e8ba",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "a32b1d25-f4e9-5bce-a8d9-44c42e01e8ba",
+      "question_id": "24be605d-8629-5d9c-99a3-b22b109a3589",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

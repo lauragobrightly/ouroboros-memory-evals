@@ -1,0 +1,73 @@
+{
+  "case_id": "L-9ea5eabc",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-09T21:26:00Z",
+  "prompt": "Where did I go on my most recent family trip?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "a5fc62ac-af51-5428-8c52-09a3a654eb91",
+      "subject": "bench:l-9ea5eabc",
+      "kind": "judgment",
+      "text": "Where did I go on my most recent family trip?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-29T07:25:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "39dc817f-089c-59cb-8dbc-934522490ded",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-29T07:25:00Z",
+      "verbatim": "That's really helpful! I was thinking about my recent family trip to Hawaii and how we had a great time snorkeling together. But I also remember feeling a bit stuck to a schedule.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4aa44020c8c502626b4b7b260a3af5b9054cdd209eb3ba02500ad3ee3d60fb95#39dc817f-089c-59cb-8dbc-934522490ded",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4aa44020c8c502626b4b7b260a3af5b9054cdd209eb3ba02500ad3ee3d60fb95#39dc817f-089c-59cb-8dbc-934522490ded",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "422f6795-17e6-5695-812d-e4190cc81e3f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-30T16:42:00Z",
+      "verbatim": "I'm so excited to explore all these hidden gems in Tokyo! Since I've been thinking about my recent family trip to Paris, I was wondering if you could help me compare and contrast my experiences traveling with family versus solo.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c9703ec391db437c501c4a87edd99bf7d81d191a33d754b6d84709902606c34a#422f6795-17e6-5695-812d-e4190cc81e3f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c9703ec391db437c501c4a87edd99bf7d81d191a33d754b6d84709902606c34a#422f6795-17e6-5695-812d-e4190cc81e3f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "39dc817f-089c-59cb-8dbc-934522490ded",
+      "question_id": "a5fc62ac-af51-5428-8c52-09a3a654eb91",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "422f6795-17e6-5695-812d-e4190cc81e3f",
+      "question_id": "a5fc62ac-af51-5428-8c52-09a3a654eb91",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

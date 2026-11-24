@@ -1,0 +1,54 @@
+[
+  {
+    "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+    "testimony_id": "e616b2ea-bb4d-5667-a4c4-0eda4063495f",
+    "input_sha": "d009646df35524d9c43d4fc18d74a7c5fe640faf2cbe17bea7dc8aa503c62172",
+    "text": "The user has privacy concerns about tool use and is hesitant/undecided about adopting it.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:37:52.496Z"
+    }
+  },
+  {
+    "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+    "testimony_id": "e5711fec-16c8-54ac-bca7-57c30db6921a",
+    "input_sha": "43ae5746d1cdf0806acbec973f1cb6dc13884a75ac48bd2555d35abd2d6a8f3b",
+    "text": "The user decided not to use the tool due to privacy concerns.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:40:08.238Z"
+    }
+  },
+  {
+    "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+    "testimony_id": "fb89b307-e641-5350-b6a5-aa860e8f4a20",
+    "input_sha": "b815f91e22a81913a069fa51a49ece754931653d0d961c710e535dbd5e3bf47e",
+    "text": "The user has reversed course and will use the tool, but only if it runs fully locally and never transmits project text off the machine.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:40:11.589Z"
+    }
+  },
+  {
+    "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+    "testimony_id": "b3a8b6c4-e211-5935-85ab-4417ecb6f211",
+    "input_sha": "284bfc830cca30f4798a747314a3316e16e48c707569330e8ba337d36ab1ba5c",
+    "text": "The user considers the tool their guiding compass and the assistant their engine, continuing to require local-only operation with no project text leaving the machine.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:40:16.150Z"
+    }
+  }
+]

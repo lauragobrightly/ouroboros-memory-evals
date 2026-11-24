@@ -1,0 +1,111 @@
+{
+  "_about": "Aggregate counts only from a first-pass n=1 field log: how often the study's author had to correct her AI agents over five and a half weeks of real work (2026-08-31 to 2026-10-07). No messages, quotes, pointers or event rows are published. The judge was Sonnet 5 over every one of her typed messages (a census, not a sample); a 30-message hand check by a Claude model agreed with 26 (87%), and with 3 of 8 memory-caused labels. Not used for any number in the essay.",
+  "window": "2026-08-31 to 2026-10-07",
+  "judge_model": "claude-sonnet-5",
+  "her_messages": 2982,
+  "judged": 2969,
+  "weekly_observed": [
+    {
+      "week": "2026-08-31",
+      "her_messages": 412,
+      "judged": 410,
+      "correction": 56,
+      "reversal": 7,
+      "context_failure": 47,
+      "memory_caused": 13,
+      "overreach": 4
+    },
+    {
+      "week": "2026-09-07",
+      "her_messages": 331,
+      "judged": 330,
+      "correction": 21,
+      "reversal": 10,
+      "context_failure": 17,
+      "memory_caused": 6,
+      "overreach": 3
+    },
+    {
+      "week": "2026-09-14",
+      "her_messages": 500,
+      "judged": 499,
+      "correction": 42,
+      "reversal": 4,
+      "context_failure": 27,
+      "memory_caused": 9,
+      "overreach": 4
+    },
+    {
+      "week": "2026-09-21",
+      "her_messages": 725,
+      "judged": 720,
+      "correction": 59,
+      "reversal": 15,
+      "context_failure": 45,
+      "memory_caused": 17,
+      "overreach": 15
+    },
+    {
+      "week": "2026-09-28",
+      "her_messages": 653,
+      "judged": 649,
+      "correction": 62,
+      "reversal": 17,
+      "context_failure": 47,
+      "memory_caused": 14,
+      "overreach": 5
+    },
+    {
+      "week": "2026-10-05",
+      "her_messages": 361,
+      "judged": 361,
+      "correction": 40,
+      "reversal": 7,
+      "context_failure": 28,
+      "memory_caused": 8,
+      "overreach": 6
+    },
+    {
+      "week": "total",
+      "her_messages": 2982,
+      "judged": 2969,
+      "correction": 280,
+      "reversal": 60,
+      "context_failure": 211,
+      "memory_caused": 67,
+      "overreach": 37
+    }
+  ],
+  "per_100_messages": {
+    "correction": 9.44,
+    "reversal": 2.02,
+    "context_failure": 7.11,
+    "memory_caused": 2.26,
+    "overreach": 1.25
+  },
+  "memory_caused_adjusted_per_100_range": [
+    0.8,
+    1.3
+  ],
+  "memory_caused_adjusted_note": "only 3 of 8 hand-checked memory-caused labels clearly held up; adjusted estimate 25 to 40 events",
+  "context_failure_sources_observed": {
+    "model": 83,
+    "memory": 67,
+    "unclear": 36,
+    "live_data": 25
+  },
+  "severity_observed_counts": {
+    "unlabelled": 1,
+    "minor_friction": 201,
+    "rework_or_risk": 150,
+    "harm_or_near_harm": 1
+  },
+  "handcheck": {
+    "messages": 30,
+    "agreed": 26,
+    "events_agreed": "17 of 20",
+    "non_events_agreed": "9 of 10",
+    "memory_attribution_clear_agreements": "3 of 8"
+  },
+  "coverage_limits": "Claude Code and interactive Codex sessions on one laptop only; one memory regime (conclusion-style notes) throughout, so no regime comparison."
+}

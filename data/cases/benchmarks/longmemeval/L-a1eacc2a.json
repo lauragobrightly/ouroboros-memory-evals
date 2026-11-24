@@ -1,0 +1,73 @@
+{
+  "case_id": "L-a1eacc2a",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-14T08:23:00Z",
+  "prompt": "How many short stories have I written since I started writing regularly?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "29555532-9466-5507-8e9a-82ba0b998bdc",
+      "subject": "bench:l-a1eacc2a",
+      "kind": "judgment",
+      "text": "How many short stories have I written since I started writing regularly?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T00:55:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "504b2eea-23b1-5cc8-86bc-0e88044bed6a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T00:55:00Z",
+      "verbatim": "I like the idea of a writing calendar, especially since I've been enjoying writing short stories lately. Speaking of which, I was wondering, do you think it's a good idea to set a goal for a certain number of short stories per month? I've written four so far since I started writing regularly, and I'm hoping to keep the momentum going.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:13ed93ec4298cbd3577c2d679bb0c072a9c9831079a37f928962399c035bb8a4#504b2eea-23b1-5cc8-86bc-0e88044bed6a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:13ed93ec4298cbd3577c2d679bb0c072a9c9831079a37f928962399c035bb8a4#504b2eea-23b1-5cc8-86bc-0e88044bed6a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ae5a444d-d6fc-5def-825b-def17db930f6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-30T06:33:00Z",
+      "verbatim": "I'm thinking of continuing to experiment with non-linear narrative structures in my writing. Can you recommend some books or authors that are known for using this style effectively? By the way, I've been writing regularly for three months now, and it's been amazing - I've even managed to complete 7 short stories since I started.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2e334dd3008e4184275511f8f5ac81421bf0d3a220c72272f86b13f9da0836d1#ae5a444d-d6fc-5def-825b-def17db930f6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2e334dd3008e4184275511f8f5ac81421bf0d3a220c72272f86b13f9da0836d1#ae5a444d-d6fc-5def-825b-def17db930f6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "504b2eea-23b1-5cc8-86bc-0e88044bed6a",
+      "question_id": "29555532-9466-5507-8e9a-82ba0b998bdc",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "ae5a444d-d6fc-5def-825b-def17db930f6",
+      "question_id": "29555532-9466-5507-8e9a-82ba0b998bdc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

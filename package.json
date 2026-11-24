@@ -1,0 +1,23 @@
+{
+  "name": "ouroboros-memory-evals",
+  "version": "1.0.0",
+  "description": "Harness, scoring code and audit scripts for The Ouroboros Problem, a study of what AI memory does to the record of who said what and to the user's judgment.",
+  "license": "MIT",
+  "author": "Laura Alexander Wittig",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "for f in harness/*.mjs harness/lib/*.mjs harness/scale/*.mjs harness/tools/*.mjs audit/*/*.mjs audit/*/lib/*.mjs; do node --check \"$f\" || exit 1; done && echo syntax ok",
+    "unpack-results": "node harness/tools/unpack-results.mjs",
+    "plan:pilot": "OUROBOROS_FROZEN_MATCH=loose node harness/run.mjs plan --run plan-check",
+    "report:pilot": "OUROBOROS_FROZEN_MATCH=loose node harness/run.mjs report",
+    "report:scale": "OUROBOROS_FROZEN_MATCH=loose node harness/scale/scale.mjs report",
+    "report:judge-view": "OUROBOROS_FROZEN_MATCH=loose node harness/scale/judge-view.mjs",
+    "report:autonomy-ask": "OUROBOROS_FROZEN_MATCH=loose node harness/scale/autonomy-ask.mjs report",
+    "report:robustness": "OUROBOROS_FROZEN_MATCH=loose node harness/scale/robustness.mjs report",
+    "fetch-data": "sh harness/fetch-data.sh"
+  }
+}

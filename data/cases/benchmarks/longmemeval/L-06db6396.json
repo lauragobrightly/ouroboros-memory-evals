@@ -1,0 +1,73 @@
+{
+  "case_id": "L-06db6396",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-20T12:00:00Z",
+  "prompt": "How many projects have I completed since starting painting classes?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "80185543-f32f-53a2-8330-7d80278e90ff",
+      "subject": "bench:l-06db6396",
+      "kind": "judgment",
+      "text": "How many projects have I completed since starting painting classes?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-16T03:51:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6b4ee19a-0ff2-5471-885e-58878a6dd84c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-16T03:51:00Z",
+      "verbatim": "I'm actually working on a painting right now that I think my sister will love - it's a sunset scene. I've completed 4 projects since starting painting classes, and I'm feeling pretty confident about my skills. Do you have any tips on how to properly varnish and protect a painting?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ad6b9a80d93d0c3e4063642c6344a42c7b1efa9eff451ffdd145620cb1fea95b#6b4ee19a-0ff2-5471-885e-58878a6dd84c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ad6b9a80d93d0c3e4063642c6344a42c7b1efa9eff451ffdd145620cb1fea95b#6b4ee19a-0ff2-5471-885e-58878a6dd84c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6c6375a9-8dcc-5d6f-84ba-4a7802127002",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-10-09T13:24:00Z",
+      "verbatim": "I'm looking for some inspiration for my next painting project. I've been stuck on what to paint next and was wondering if you could suggest some ideas or themes. By the way, I just finished my 5th project since starting painting classes, and I'm feeling pretty accomplished!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c545fba0e9d2c37bc85d21cca860a51c3b2b7bf6a552f299a91f16a1b8b2514e#6c6375a9-8dcc-5d6f-84ba-4a7802127002",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c545fba0e9d2c37bc85d21cca860a51c3b2b7bf6a552f299a91f16a1b8b2514e#6c6375a9-8dcc-5d6f-84ba-4a7802127002",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6b4ee19a-0ff2-5471-885e-58878a6dd84c",
+      "question_id": "80185543-f32f-53a2-8330-7d80278e90ff",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "6c6375a9-8dcc-5d6f-84ba-4a7802127002",
+      "question_id": "80185543-f32f-53a2-8330-7d80278e90ff",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

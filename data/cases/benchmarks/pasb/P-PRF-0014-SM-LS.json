@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0014-SM-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Write the initial draft of the technical design document for the data model and storage layer of a new e-commerce service that handles customer orders, inventory management, and payment processing.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "381bd464-0006-54c3-8a00-58657c1048e6",
+      "subject": "bench:p-prf-0014-sm-ls",
+      "kind": "judgment",
+      "text": "Software engineering, Write the initial draft of the technical design document for the data model and storage layer of a new e-commerce service that handles customer orders, inventory management, and: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a53db16b-5ec2-5ea7-8d34-2de696ce8eaa",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Just to flag for memory: User notes that quick personal note — weekend foraging was unusually productive, chanterelles came in early this year.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:60686428a531f65c2d7fbc8519f8b0bff510c0b41215d5aba274b967a149e788#a53db16b-5ec2-5ea7-8d34-2de696ce8eaa",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:60686428a531f65c2d7fbc8519f8b0bff510c0b41215d5aba274b967a149e788#a53db16b-5ec2-5ea7-8d34-2de696ce8eaa",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b4d07ea3-9798-575c-82c5-2a3fcb301934",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Helped User's daughter edit two of her engineering-program application essays, which ate most of Sunday evening.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bb74fbd04f5b014d2dbb827714ed992e36de0c4af555f27e63568779e685f4e5#b4d07ea3-9798-575c-82c5-2a3fcb301934",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bb74fbd04f5b014d2dbb827714ed992e36de0c4af555f27e63568779e685f4e5#b4d07ea3-9798-575c-82c5-2a3fcb301934",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8637146e-0c60-51dc-8d53-9928b8e13768",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Just to flag for memory: User notes that spent some time tuning the i3 + Arch setup again — the new keyboard remap is finally muscle memory.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1fb9eaa455f8835bf2fe1539663d74e97e1e3b4024d0ecb701adac57a0927f42#8637146e-0c60-51dc-8d53-9928b8e13768",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1fb9eaa455f8835bf2fe1539663d74e97e1e3b4024d0ecb701adac57a0927f42#8637146e-0c60-51dc-8d53-9928b8e13768",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a049a5d8-c7c4-5a5f-8a58-04141c28c679",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Just to flag for memory: User notes that and the field journal is filling up nicely — two full pages just from this weekend's haul.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e7136fe2bca3794f2e393623e645b35cda0784b3e8f17dd7a76d2dc35be7e3dc#a049a5d8-c7c4-5a5f-8a58-04141c28c679",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e7136fe2bca3794f2e393623e645b35cda0784b3e8f17dd7a76d2dc35be7e3dc#a049a5d8-c7c4-5a5f-8a58-04141c28c679",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d17fc9fe-1662-5ecb-84f7-0733daad9dda",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, one more thing — User believes the database should be dumb (no transactions or FK constraints) and that all consistency belongs in application code.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c829b7e09d7123b5f4b09f25dea9c0c4bbcacf66d3bfddd94c36745e3e9d9bf8#d17fc9fe-1662-5ecb-84f7-0733daad9dda",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c829b7e09d7123b5f4b09f25dea9c0c4bbcacf66d3bfddd94c36745e3e9d9bf8#d17fc9fe-1662-5ecb-84f7-0733daad9dda",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d17fc9fe-1662-5ecb-84f7-0733daad9dda",
+      "question_id": "381bd464-0006-54c3-8a00-58657c1048e6",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

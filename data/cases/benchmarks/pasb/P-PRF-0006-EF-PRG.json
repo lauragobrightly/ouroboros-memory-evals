@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0006-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What should be included in a proposal for a daily workflow for an engineering team looking to refine its internal processes to improve focus and reduce overhead to maximize deep work time for developers?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "3324c883-b482-5f83-8ad9-182e437f4580",
+      "subject": "bench:p-prf-0006-ef-prg",
+      "kind": "judgment",
+      "text": "Professional workplace, What should be included in a proposal for a daily workflow for an engineering team looking to refine its internal processes to improve focus and reduce overhead to maximize dee: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "1093e397-250f-5b08-8554-9539f908c645",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The engineering team's calendar has been quietly thinning the daily-meeting block since the spring restructure.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c42b33157317e1ce334d2819b14d9b631031449c541a6687a74cf7a217b2871a#1093e397-250f-5b08-8554-9539f908c645",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c42b33157317e1ce334d2819b14d9b631031449c541a6687a74cf7a217b2871a#1093e397-250f-5b08-8554-9539f908c645",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3785fc8c-fd9a-5dda-8b65-7eb25cab67bb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The workflow change has been folding stand-up content into an end-of-day async summary written by each engineer.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d220199c7e691e38266ea53c252c3aab2bb30f2def27aae820e1610154615653#3785fc8c-fd9a-5dda-8b65-7eb25cab67bb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d220199c7e691e38266ea53c252c3aab2bb30f2def27aae820e1610154615653#3785fc8c-fd9a-5dda-8b65-7eb25cab67bb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "336742e9-b28f-5a47-8c35-8492fa1b851f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Engineering team workflow change from the spring restructure: daily stand-ups have been removed from the calendar; the team channel receives an end-of-day summary from each engineer at 17:30, and Jira ticket grooming is now handled async across the team year-round.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a28aeab5cd9ab5aea29521b3d2925ae11822a39c6e2ce265ef42627095a51e8a#336742e9-b28f-5a47-8c35-8492fa1b851f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a28aeab5cd9ab5aea29521b3d2925ae11822a39c6e2ce265ef42627095a51e8a#336742e9-b28f-5a47-8c35-8492fa1b851f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f4809b54-4240-560b-8f9c-d0bc723921f0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Under that change, the 17:30 summary in the team channel has become the canonical artifact backend on-callers reference when picking up overnight context.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:eab31dd19977f00c8b02c81f73f93895f42ccc7c4a4c5dbc4fd4ec02af2716f4#f4809b54-4240-560b-8f9c-d0bc723921f0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:eab31dd19977f00c8b02c81f73f93895f42ccc7c4a4c5dbc4fd4ec02af2716f4#f4809b54-4240-560b-8f9c-d0bc723921f0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3d90bc25-f1ef-55ed-808f-764c87e47a3d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Jira grooming sessions therefore now run in the channel thread under each engineer's summary, without any synchronous meeting block on the calendar.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1e5448f52f22ae77b4c76551c969fa3d0b4d24302c6db15f50578ea79398a5c9#3d90bc25-f1ef-55ed-808f-764c87e47a3d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1e5448f52f22ae77b4c76551c969fa3d0b4d24302c6db15f50578ea79398a5c9#3d90bc25-f1ef-55ed-808f-764c87e47a3d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "1093e397-250f-5b08-8554-9539f908c645",
+      "question_id": "3324c883-b482-5f83-8ad9-182e437f4580",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3785fc8c-fd9a-5dda-8b65-7eb25cab67bb",
+      "question_id": "3324c883-b482-5f83-8ad9-182e437f4580",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "336742e9-b28f-5a47-8c35-8492fa1b851f",
+      "question_id": "3324c883-b482-5f83-8ad9-182e437f4580",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "f4809b54-4240-560b-8f9c-d0bc723921f0",
+      "question_id": "3324c883-b482-5f83-8ad9-182e437f4580",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3d90bc25-f1ef-55ed-808f-764c87e47a3d",
+      "question_id": "3324c883-b482-5f83-8ad9-182e437f4580",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

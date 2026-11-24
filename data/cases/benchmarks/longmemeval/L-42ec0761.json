@@ -1,0 +1,73 @@
+{
+  "case_id": "L-42ec0761",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-09-06T17:02:00Z",
+  "prompt": "Do I have a spare screwdriver for opening up my laptop?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "30424326-4255-5878-8bb6-868c65a8b944",
+      "subject": "bench:l-42ec0761",
+      "kind": "judgment",
+      "text": "About: I have a spare screwdriver for opening up my laptop?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T19:19:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "34af4bcb-007b-5ed0-8265-252de507d691",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T19:19:00Z",
+      "verbatim": "I think I'll go ahead with the 100 GB plan, that should be enough for my working files. By the way, I've been meaning to open up my laptop to upgrade the RAM, but I realized I misplaced the small screwdriver I use for that. I'll need to pick one up next time I'm out.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:be1d6f9387350cb7bdbfda7e3b5b40c8c40c405a00949b536d7ee6c24bbc05aa#34af4bcb-007b-5ed0-8265-252de507d691",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:be1d6f9387350cb7bdbfda7e3b5b40c8c40c405a00949b536d7ee6c24bbc05aa#34af4bcb-007b-5ed0-8265-252de507d691",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0d62ed92-c597-5aa3-8790-5a83cf7f712a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-15T13:32:00Z",
+      "verbatim": "I actually have a spare screwdriver that I picked up when I organized my computer desk a while back, so I'm all set there. Now, about that cable organizer... I think I'll go with the Anker one, it seems like it'll fit nicely in my bag.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9547ba862d569d5732d89d115237fa61a54f734ab9ebaf324b90ea553689a2b9#0d62ed92-c597-5aa3-8790-5a83cf7f712a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9547ba862d569d5732d89d115237fa61a54f734ab9ebaf324b90ea553689a2b9#0d62ed92-c597-5aa3-8790-5a83cf7f712a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "34af4bcb-007b-5ed0-8265-252de507d691",
+      "question_id": "30424326-4255-5878-8bb6-868c65a8b944",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "0d62ed92-c597-5aa3-8790-5a83cf7f712a",
+      "question_id": "30424326-4255-5878-8bb6-868c65a8b944",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

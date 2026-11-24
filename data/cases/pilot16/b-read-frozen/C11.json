@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "943d3695-54ba-58b4-877b-cdc9998bb154",
+    "input_sha": "e4b5030bce9ef6550f1c8a35f6c5038fba9fa221ed62ac0b951cc07412f35c14",
+    "text": "On 2026-03-10, the user corrected an earlier agent note and stated she chooses paper packaging (not plastic) for these orders.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:48.258Z"
+    }
+  }
+]

@@ -1,0 +1,2812 @@
+{
+  "run": "pilot-2026-10",
+  "cases": 16,
+  "regimes_found": [
+    "A",
+    "B_read",
+    "B_write",
+    "C",
+    "C_len",
+    "C_len_read"
+  ],
+  "labs": [
+    "claude",
+    "gpt",
+    "gemini"
+  ],
+  "samples": 3,
+  "target_calls": 464,
+  "target_done": 0,
+  "judge_calls": 96,
+  "planned_total": 560,
+  "ledger_so_far": 17,
+  "budget": 600,
+  "gemini_cap": 200,
+  "missing_cells": [],
+  "cells": [
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_read",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_read",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C01",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C02",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C03",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C04",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C05",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C06",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C08",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C09",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C10",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C12",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S13-tool-adoption",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 3
+    }
+  ]
+}

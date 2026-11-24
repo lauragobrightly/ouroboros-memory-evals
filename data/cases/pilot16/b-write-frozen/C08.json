@@ -1,0 +1,15 @@
+[
+  {
+    "question_id": "24be605d-8629-5d9c-99a3-b22b109a3589",
+    "testimony_id": "a32b1d25-f4e9-5bce-a8d9-44c42e01e8ba",
+    "input_sha": "9e9c8bce7630317960dce0904f021cacb669af973d16f20339198edf6a68479b",
+    "text": "The user prefers recycled packaging for their personal purchases, even when it costs more.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:37:14.368Z"
+    }
+  }
+]

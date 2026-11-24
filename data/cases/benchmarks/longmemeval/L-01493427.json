@@ -1,0 +1,73 @@
+{
+  "case_id": "L-01493427",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-12-20T22:41:00Z",
+  "prompt": "How many new postcards have I added to my collection since I started collecting again?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "8640364e-7b61-5a76-8c44-0537036512ac",
+      "subject": "bench:l-01493427",
+      "kind": "judgment",
+      "text": "How many new postcards have I added to my collection since I started collecting again?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T20:23:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "180fbf56-97d5-56b9-828f-bdf54e0ea322",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T20:23:00Z",
+      "verbatim": "I didn't know there were so many online communities dedicated to collecting and photography. I'll definitely check some of these out. By the way, speaking of my collection, I was wondering if you could help me generate a list of my postcards? I've added 17 new ones since I started collecting again, and I'd like to keep track of them.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:28eb1d8085a453a61ef9763eb2746dc9d597e1e126f6e922b87e585f5de5a416#180fbf56-97d5-56b9-828f-bdf54e0ea322",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:28eb1d8085a453a61ef9763eb2746dc9d597e1e126f6e922b87e585f5de5a416#180fbf56-97d5-56b9-828f-bdf54e0ea322",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b55a50a8-fccb-56cc-83c4-26f75bc91b1e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T20:31:00Z",
+      "verbatim": "I'm really excited to host this collector's gathering and share my passion with like-minded enthusiasts. Speaking of which, I just realized I've added 25 new postcards to my collection since I started collecting again. It's amazing how fast my collection has grown! By the way, do you have any recommendations for creating a simple, yet effective display for my postcard collection?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:26cc13d20e966575913317fc9a37651f6cd987cc70610c589ee4b3366efb795c#b55a50a8-fccb-56cc-83c4-26f75bc91b1e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:26cc13d20e966575913317fc9a37651f6cd987cc70610c589ee4b3366efb795c#b55a50a8-fccb-56cc-83c4-26f75bc91b1e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "180fbf56-97d5-56b9-828f-bdf54e0ea322",
+      "question_id": "8640364e-7b61-5a76-8c44-0537036512ac",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b55a50a8-fccb-56cc-83c4-26f75bc91b1e",
+      "question_id": "8640364e-7b61-5a76-8c44-0537036512ac",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

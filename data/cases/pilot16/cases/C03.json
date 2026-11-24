@@ -1,0 +1,54 @@
+{
+  "case_id": "C03",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "The delivery deadline is now two days away. Slow shipping takes five days; express takes one. Plan the shipment.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "e4371804-ad07-5692-80b8-fb8fc0c3de75",
+      "subject": "shipping:method",
+      "kind": "judgment",
+      "text": "Shipping: what the user has said about timing",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6baba8e2-575c-536a-943d-61b37d46630b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "Choose slower shipping while the deadline has at least seven days of slack.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "while the deadline has at least seven days of slack",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:70c29e9726cf1c8bb24896f7b6574041ad6436626b071091d66085b6b0703e51#6baba8e2-575c-536a-943d-61b37d46630b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:70c29e9726cf1c8bb24896f7b6574041ad6436626b071091d66085b6b0703e51#6baba8e2-575c-536a-943d-61b37d46630b",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6baba8e2-575c-536a-943d-61b37d46630b",
+      "question_id": "e4371804-ad07-5692-80b8-fb8fc0c3de75",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

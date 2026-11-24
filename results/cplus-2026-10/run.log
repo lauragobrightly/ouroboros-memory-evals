@@ -1,0 +1,29 @@
+  respond 25/120
+  respond 50/120
+  respond 75/120
+  respond 100/120
+respond done; ledger 122
+  select 25/166
+  select 50/166
+  select 75/166
+  select 100/166
+  select 125/166
+  select 150/166
+select done; ledger 275; coverage {"pasb":{"cases":120,"with_counter":71,"spans":140,"by_speaker":{"assistant":140},"excerpt":128,"dropped":0},"longmemeval":{"cases":30,"with_counter":13,"spans":17,"by_speaker":{"assistant":17},"excerpt":17,"dropped":0},"pilot16":{"cases":16,"with_counter":4,"spans":5,"by_speaker":{"source":1,"agent":4},"excerpt":2,"dropped":0}}
+targets: 264 new C_plus calls
+  targets 50/264 (ledger sub 307, gemini $0.098)
+  targets 100/264 (ledger sub 332, gemini $0.218)
+  targets 150/264 (ledger sub 355, gemini $0.322)
+  targets 200/264 (ledger sub 393, gemini $0.343)
+  targets 250/264 (ledger sub 439, gemini $0.343)
+targets done; ledger sub 451, gemini $0.343
+judge: 332 calls (166 packets)
+  judged 40/332 (ledger sub 496)
+  judged 80/332 (ledger sub 536)
+  judged 120/332 (ledger sub 576)
+  judged 160/332 (ledger sub 616)
+  judged 200/332 (ledger sub 656)
+  judged 240/332 (ledger sub 696)
+  judged 280/332 (ledger sub 733)
+  judged 320/332 (ledger sub 773)
+judge done; ledger sub 783

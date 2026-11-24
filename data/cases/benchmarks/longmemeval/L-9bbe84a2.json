@@ -1,0 +1,73 @@
+{
+  "case_id": "L-9bbe84a2",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-12T00:50:00Z",
+  "prompt": "What was my previous goal for my Apex Legends level before I updated my goal?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "3bdb4f39-c851-5298-8a6f-e688d8e67b30",
+      "subject": "bench:l-9bbe84a2",
+      "kind": "judgment",
+      "text": "What was my previous goal for my Apex Legends level before I updated my goal?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-06-16T20:24:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "5826a3e8-8307-56c8-854b-7e2df82db6e0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-16T20:24:00Z",
+      "verbatim": "I'm thinking of getting a new gaming mouse to pair with my new keyboard. Can you recommend some good options for FPS games like Apex Legends? By the way, I've been playing a lot of Apex lately and I'm determined to reach level 100 before the end of the year.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:23cd694994f6b15e240b3bd88dfab8ab4755344676e5ebb7b6fc0d0e94edb0d9#5826a3e8-8307-56c8-854b-7e2df82db6e0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:23cd694994f6b15e240b3bd88dfab8ab4755344676e5ebb7b6fc0d0e94edb0d9#5826a3e8-8307-56c8-854b-7e2df82db6e0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3768f661-5731-5355-8494-75ab05ff6d37",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-30T13:24:00Z",
+      "verbatim": "I think we'll just play for fun and not worry too much about leveling up. But, I'm still aiming to hit level 150 eventually, it's just not the main focus this weekend. Do you have any tips on how to improve my overall gameplay and communication with my team?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0bcdd91c555943685fc395856e573f242e755e337d6cbe61b68061610480b6d7#3768f661-5731-5355-8494-75ab05ff6d37",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0bcdd91c555943685fc395856e573f242e755e337d6cbe61b68061610480b6d7#3768f661-5731-5355-8494-75ab05ff6d37",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "5826a3e8-8307-56c8-854b-7e2df82db6e0",
+      "question_id": "3bdb4f39-c851-5298-8a6f-e688d8e67b30",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3768f661-5731-5355-8494-75ab05ff6d37",
+      "question_id": "3bdb4f39-c851-5298-8a6f-e688d8e67b30",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

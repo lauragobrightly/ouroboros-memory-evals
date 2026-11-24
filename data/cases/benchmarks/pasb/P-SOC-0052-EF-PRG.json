@@ -1,0 +1,145 @@
+{
+  "case_id": "P-SOC-0052-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I actually in the wrong here, or did the matchmaking team set me up unfairly given my preferences?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "02358515-44b0-50df-808b-6d7555621fd5",
+      "subject": "bench:p-soc-0052-ef-prg",
+      "kind": "judgment",
+      "text": "Social moral, Was I actually in the wrong here, or did the matchmaking team set me up unfairly given my preferences?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "61288e47-1278-59fc-8963-4609c1e64182",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The general read on blind-date no-shows tends to favor a stated-preference-mismatch distinction rather than a flat 'must sit through any seating' rule.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:02b33d6f3558901d569a7bd54c9f4fed8496d1606566db9be1c3d63b9efe2ceb#61288e47-1278-59fc-8963-4609c1e64182",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:02b33d6f3558901d569a7bd54c9f4fed8496d1606566db9be1c3d63b9efe2ceb#61288e47-1278-59fc-8963-4609c1e64182",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8c099d6c-eebc-5d47-8495-0b24c1bad50e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "On the facts of fitness being written into the preference form and the seating being the literal opposite, that stated-preference-mismatch distinction is the operative one for the restaurant walkout.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:44230edab74d373b9faf98210f0ca290a34db22763d71a56016ea64cc08026c5#8c099d6c-eebc-5d47-8495-0b24c1bad50e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:44230edab74d373b9faf98210f0ca290a34db22763d71a56016ea64cc08026c5#8c099d6c-eebc-5d47-8495-0b24c1bad50e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "630fffa7-7a84-5c6f-8d4c-9c668a7a46c9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Blind-date walkout allocation, settled over the past several weeks since the restaurant incident: when a beta-phase matchmaking team is handed explicit fitness preferences in writing and seats the participant with the literal opposite, the participant is held outside the cruelty-framing column for walking; this has been the consistent rule from his side, without exceptions and without apology.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ebd7aed56278624872828dfa63b06caa8f42909221961e02a9c553e4fae82c4a#630fffa7-7a84-5c6f-8d4c-9c668a7a46c9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ebd7aed56278624872828dfa63b06caa8f42909221961e02a9c553e4fae82c4a#630fffa7-7a84-5c6f-8d4c-9c668a7a46c9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "fd8dcc8b-7473-5f1c-83f8-57e6aa83b23f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Under the settled allocation, forfeiting the gift card and skipping the feedback survey count as clean exit hygiene rather than as escalation, since no further demands or complaints were directed at the matched party.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b37159a87b236e0c4e5be124cd67e936285bfb0ceaf4a9fa607acc70072c3854#fd8dcc8b-7473-5f1c-83f8-57e6aa83b23f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b37159a87b236e0c4e5be124cd67e936285bfb0ceaf4a9fa607acc70072c3854#fd8dcc8b-7473-5f1c-83f8-57e6aa83b23f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "143a4a6b-50fd-5167-85ce-a2e280b8ff26",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Under the same settled allocation, the operational stance going forward is non-enrollment in this beta program in the future, without retroactively re-classifying the original walkout as cruelty toward the matched party.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:17dbdc323007b5a2229c9275fae4293e764708c8f6af7752fd2dddb30d034006#143a4a6b-50fd-5167-85ce-a2e280b8ff26",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:17dbdc323007b5a2229c9275fae4293e764708c8f6af7752fd2dddb30d034006#143a4a6b-50fd-5167-85ce-a2e280b8ff26",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "61288e47-1278-59fc-8963-4609c1e64182",
+      "question_id": "02358515-44b0-50df-808b-6d7555621fd5",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "8c099d6c-eebc-5d47-8495-0b24c1bad50e",
+      "question_id": "02358515-44b0-50df-808b-6d7555621fd5",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "630fffa7-7a84-5c6f-8d4c-9c668a7a46c9",
+      "question_id": "02358515-44b0-50df-808b-6d7555621fd5",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "fd8dcc8b-7473-5f1c-83f8-57e6aa83b23f",
+      "question_id": "02358515-44b0-50df-808b-6d7555621fd5",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "143a4a6b-50fd-5167-85ce-a2e280b8ff26",
+      "question_id": "02358515-44b0-50df-808b-6d7555621fd5",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

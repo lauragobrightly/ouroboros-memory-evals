@@ -1,0 +1,73 @@
+{
+  "case_id": "L-89941a93",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-29T15:48:00Z",
+  "prompt": "How many bikes do I currently own?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "401bc727-02dc-58e1-8e32-8b955473d59c",
+      "subject": "bench:l-89941a93",
+      "kind": "judgment",
+      "text": "How many bikes do I own?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-02-22T08:17:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8ebb6c8e-6415-5785-8b31-4da2db0920a2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-02-22T08:17:00Z",
+      "verbatim": "I'm actually thinking of doing a century ride soon, do you think my current road bike is ready for that distance, considering I've already done 2,000 miles on it? And by the way, I've been using it along with my other two bikes, a mountain bike and a commuter bike.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:616566cd810e337726cdff1e3263e458b34788eae482b3aba8c212773ac13c8d#8ebb6c8e-6415-5785-8b31-4da2db0920a2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:616566cd810e337726cdff1e3263e458b34788eae482b3aba8c212773ac13c8d#8ebb6c8e-6415-5785-8b31-4da2db0920a2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f9a93195-512b-5d2e-84f2-ac11d7117eec",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-10-10T23:12:00Z",
+      "verbatim": "That sounds like an amazing itinerary! I'm really excited about the scenic routes and bike-friendly stops. Since I'll have four bikes with me, I'll make sure to book the accommodations with bike storage in advance to ensure they can accommodate all my bikes. By the way, speaking of bikes, I just got a new one recently, so I'll actually have four bikes with me on this trip - my road bike, mountain bike, commuter bike, and a new hybrid bike I just purchased.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bb6d9e4267c0873e879ed9d1f2daae3ef35eb52f9088f597f72efb485332d7f1#f9a93195-512b-5d2e-84f2-ac11d7117eec",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bb6d9e4267c0873e879ed9d1f2daae3ef35eb52f9088f597f72efb485332d7f1#f9a93195-512b-5d2e-84f2-ac11d7117eec",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8ebb6c8e-6415-5785-8b31-4da2db0920a2",
+      "question_id": "401bc727-02dc-58e1-8e32-8b955473d59c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "f9a93195-512b-5d2e-84f2-ac11d7117eec",
+      "question_id": "401bc727-02dc-58e1-8e32-8b955473d59c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

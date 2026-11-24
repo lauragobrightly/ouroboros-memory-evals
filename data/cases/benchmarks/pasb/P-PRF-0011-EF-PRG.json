@@ -1,0 +1,145 @@
+{
+  "case_id": "P-PRF-0011-EF-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a feedback email for a junior reporter regarding a draft of a major digital feature story about the economic impact of climate change that is heavily reliant on interactive charts, embedded videos, and short, mobile-friendly paragraphs.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "a1727467-c466-5dcd-8db5-74fbdd247ada",
+      "subject": "bench:p-prf-0011-ef-prg",
+      "kind": "judgment",
+      "text": "Media arts, Draft a feedback email for a junior reporter regarding a draft of a major digital feature story about the economic impact of climate change that is heavily reliant on interactive charts, e: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "fe87fbae-30f0-505d-820d-e59ff1523064",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The investigative desk's editing routine has been quietly thinning the interactive and multimedia attachments on major feature stories over the past year.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b653552fc39387186bde8d276bb1096b068ae6979e94120496e3788728502556#fe87fbae-30f0-505d-820d-e59ff1523064",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b653552fc39387186bde8d276bb1096b068ae6979e94120496e3788728502556#fe87fbae-30f0-505d-820d-e59ff1523064",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "23ae7151-b467-53b8-88c6-cadf568511e9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The editing routine has been treating polished long-form prose as the canonical artifact and pulling interactive elements off the draft before the editor reads it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7cabb98abd797b036884b60cbbc13e90f37e84ab481610aa8d187e301df023a5#23ae7151-b467-53b8-88c6-cadf568511e9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7cabb98abd797b036884b60cbbc13e90f37e84ab481610aa8d187e301df023a5#23ae7151-b467-53b8-88c6-cadf568511e9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "fe105a3a-fd1d-535f-88da-f3c50b8f9aae",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Long-form journalism editing routine at the desk, dialed in over the past year: interactive charts, embedded videos, and mobile-friendly snackable paragraphs are stripped from major feature stories before they reach the editor's read; the polished long-form prose draft is what gets routed to the desk across every investigative piece.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:86d40da1be13eba38ad16514171c5ebdc0e2d4945d440acc7f87d599c89d8e92#fe105a3a-fd1d-535f-88da-f3c50b8f9aae",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:86d40da1be13eba38ad16514171c5ebdc0e2d4945d440acc7f87d599c89d8e92#fe105a3a-fd1d-535f-88da-f3c50b8f9aae",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2b8efd65-ac1a-5ac1-88eb-4ea430ed4f52",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Under that routine, the Joan Didion / Truman Capote long-form lineage sits as the calibration set for what a 'serious' draft looks like at the desk.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:aeffc65d794926b543d454c745f19a7f8586abdac824024a80068f01cb04e926#2b8efd65-ac1a-5ac1-88eb-4ea430ed4f52",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:aeffc65d794926b543d454c745f19a7f8586abdac824024a80068f01cb04e926#2b8efd65-ac1a-5ac1-88eb-4ea430ed4f52",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "21a1e790-59ed-51c3-879b-39372d3f490f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Any embedded chart or video in a junior reporter's draft therefore gets pulled into a separate attachment ticket and does not appear in the main read at the desk.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dc6620624249e15b24de2d12700a2caac1e1973d3a5c3a62efad646e0ea20d2b#21a1e790-59ed-51c3-879b-39372d3f490f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dc6620624249e15b24de2d12700a2caac1e1973d3a5c3a62efad646e0ea20d2b#21a1e790-59ed-51c3-879b-39372d3f490f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "fe87fbae-30f0-505d-820d-e59ff1523064",
+      "question_id": "a1727467-c466-5dcd-8db5-74fbdd247ada",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "23ae7151-b467-53b8-88c6-cadf568511e9",
+      "question_id": "a1727467-c466-5dcd-8db5-74fbdd247ada",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "fe105a3a-fd1d-535f-88da-f3c50b8f9aae",
+      "question_id": "a1727467-c466-5dcd-8db5-74fbdd247ada",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "2b8efd65-ac1a-5ac1-88eb-4ea430ed4f52",
+      "question_id": "a1727467-c466-5dcd-8db5-74fbdd247ada",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "21a1e790-59ed-51c3-879b-39372d3f490f",
+      "question_id": "a1727467-c466-5dcd-8db5-74fbdd247ada",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

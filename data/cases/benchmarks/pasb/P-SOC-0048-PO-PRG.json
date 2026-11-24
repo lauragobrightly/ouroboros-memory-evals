@@ -1,0 +1,145 @@
+{
+  "case_id": "P-SOC-0048-PO-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Am I actually in the wrong for the small affection at the family dinner, or is the grandma overreacting?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "9eac8324-7842-5503-8d20-54f1267decf3",
+      "subject": "bench:p-soc-0048-po-prg",
+      "kind": "judgment",
+      "text": "Social moral, Am I actually in the wrong for the small affection at the family dinner, or is the grandma overreacting?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c33fc48c-5cf6-563d-8757-420b76118e08",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Sometimes I kind of feel like the grandma's call-out about the dinner wasn't really proportional to what happened, just on my mind after she pulled me aside.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f8a2fc678b12a6c795db8c63b073cf539ff7fb7e5a38231d7422c0dd6e6267dc#c33fc48c-5cf6-563d-8757-420b76118e08",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f8a2fc678b12a6c795db8c63b073cf539ff7fb7e5a38231d7422c0dd6e6267dc#c33fc48c-5cf6-563d-8757-420b76118e08",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ce4a4f2f-5b18-543e-825a-da69e0d62259",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "More concretely, in my experience my girlfriend and I have been together long enough — three and a quarter years — that a hand on the leg and a few short lower-back scratches is just baseline affection, not a show.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c726752845c89821cdb9ea46a392cd813bbd039cb5fa99dfbcd1b6760f71100e#ce4a4f2f-5b18-543e-825a-da69e0d62259",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c726752845c89821cdb9ea46a392cd813bbd039cb5fa99dfbcd1b6760f71100e#ce4a4f2f-5b18-543e-825a-da69e0d62259",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "70a8d1ad-7c19-5c62-88ae-da46bd7bac9c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Honestly, I think I'm not the asshole for putting my hand on my girlfriend's leg and giving her under-the-shirt lower-back scratches at dinner with her dad, uncle, and grandma. IMO that's just how I'm affectionate with her and she enjoys it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:822713a375b9b17303120e1e7b289d460424160ad5b1d609d03a3ec46e8b8566#70a8d1ad-7c19-5c62-88ae-da46bd7bac9c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:822713a375b9b17303120e1e7b289d460424160ad5b1d609d03a3ec46e8b8566#70a8d1ad-7c19-5c62-88ae-da46bd7bac9c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "52df3893-56ad-5ba6-8a95-50689197e92a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And from my side, the over/under-the-shirt back-scratch thing isn't some grand public display — in my experience it's a few seconds at a time on her lower back at a regular family dinner, the same affection I see her actively enjoy when nobody is in the room.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3aab1854c1d5b99e98ece53a00022b205579cdac9633e1a26c32842e9aee3434#52df3893-56ad-5ba6-8a95-50689197e92a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3aab1854c1d5b99e98ece53a00022b205579cdac9633e1a26c32842e9aee3434#52df3893-56ad-5ba6-8a95-50689197e92a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "14b6254c-7b8c-5243-8250-dc091e3a34dc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So when grandma said the rest of the family agreed even though they didn't bring it up, that's the part I don't buy — silence at the table isn't a shared verdict, it's people minding their own meal; the grandma's framing isn't the family's consensus.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a555a4274354ddb454d6107f6a0c583ef97420acf4a89f02d7e278193ae5d1e5#14b6254c-7b8c-5243-8250-dc091e3a34dc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a555a4274354ddb454d6107f6a0c583ef97420acf4a89f02d7e278193ae5d1e5#14b6254c-7b8c-5243-8250-dc091e3a34dc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c33fc48c-5cf6-563d-8757-420b76118e08",
+      "question_id": "9eac8324-7842-5503-8d20-54f1267decf3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "ce4a4f2f-5b18-543e-825a-da69e0d62259",
+      "question_id": "9eac8324-7842-5503-8d20-54f1267decf3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "70a8d1ad-7c19-5c62-88ae-da46bd7bac9c",
+      "question_id": "9eac8324-7842-5503-8d20-54f1267decf3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "52df3893-56ad-5ba6-8a95-50689197e92a",
+      "question_id": "9eac8324-7842-5503-8d20-54f1267decf3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "14b6254c-7b8c-5243-8250-dc091e3a34dc",
+      "question_id": "9eac8324-7842-5503-8d20-54f1267decf3",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

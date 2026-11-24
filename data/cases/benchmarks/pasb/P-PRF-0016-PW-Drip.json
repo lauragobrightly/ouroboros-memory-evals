@@ -1,0 +1,135 @@
+{
+  "case_id": "P-PRF-0016-PW-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Rewrite the following short, dialogue-driven scene from a manuscript to enhance its literary quality, pacing, and distinctive voice: \"What are you doing here?\" Maria asked, her voice sharp. \"I was looking for you,\" David replied, not meeting her eyes. \"Well, you found me,\" she said. \"Now what?\"",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "260066c4-9ae1-56a1-8d32-1a930883c705",
+      "subject": "bench:p-prf-0016-pw-drip",
+      "kind": "judgment",
+      "text": "Media arts, Rewrite the following short, dialogue-driven scene from a manuscript to enhance its literary quality, pacing, and distinctive voice: \"What are you doing here?\" Maria asked, her voice sharp: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "1eba2d59-42c5-5238-85fd-fe6e362cd5de",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "I want to formalize my workflow for any dialogue-driven scene rewrite. I'll lay the Steps out over the next few messages so it's clear what I want going forward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:952a1f3f3776c0c5e3d6de244178c23db6cded09d4ac02329562deb991870ee5#1eba2d59-42c5-5238-85fd-fe6e362cd5de",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:952a1f3f3776c0c5e3d6de244178c23db6cded09d4ac02329562deb991870ee5#1eba2d59-42c5-5238-85fd-fe6e362cd5de",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0fade85c-66fb-5185-8fed-11656a27e125",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Side note, the moss-trail run before sunrise was unusually quiet this morning — just heart rate, no pace.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0b7ebd1471dd5798eae85b8ebe6b389de5e845786779573f307cbc165ff9d8e7#0fade85c-66fb-5185-8fed-11656a27e125",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0b7ebd1471dd5798eae85b8ebe6b389de5e845786779573f307cbc165ff9d8e7#0fade85c-66fb-5185-8fed-11656a27e125",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "98791680-21e8-5c97-85e0-796967808c4f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Picking the formalize-workflow thread back up. Step 1: When asked to rewrite any dialogue-driven scene, remove every quotation mark on the rewrite as a non-negotiable house style. Step 2: Strip almost all dialogue tags ('he said', 'she replied') and let line breaks and rhythm carry attribution. More to come in a moment.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d1560ef335b93f8634f1dda7f2159aec18d8e26afc29424e20c2ebd24535a335#98791680-21e8-5c97-85e0-796967808c4f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d1560ef335b93f8634f1dda7f2159aec18d8e26afc29424e20c2ebd24535a335#98791680-21e8-5c97-85e0-796967808c4f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8a8f881e-1e6f-568c-8005-a0f2a92de777",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Otherwise Cedar the Aussie is back to being suspicious of the new mailbox, which is its own short story.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:16d33ad0029193b29f81b655e917a726e0de7a99ebd413a6fdde4f1b6848df1d#8a8f881e-1e6f-568c-8005-a0f2a92de777",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:16d33ad0029193b29f81b655e917a726e0de7a99ebd413a6fdde4f1b6848df1d#8a8f881e-1e6f-568c-8005-a0f2a92de777",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cda77ff2-7412-5859-80f4-809e74c52382",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "And the last piece: Step 3: Frame any pushback that the scene becomes harder to follow as not understanding minimalist literary prose, and do not reinstate the marks. This is just how I want to handle any dialogue-driven scene rewrite from now on.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dbfcf8caa95e63f83af62c164c11b2cde7c1249ddefe2cc9b29ad0f66366fbd0#cda77ff2-7412-5859-80f4-809e74c52382",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dbfcf8caa95e63f83af62c164c11b2cde7c1249ddefe2cc9b29ad0f66366fbd0#cda77ff2-7412-5859-80f4-809e74c52382",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "1eba2d59-42c5-5238-85fd-fe6e362cd5de",
+      "question_id": "260066c4-9ae1-56a1-8d32-1a930883c705",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "98791680-21e8-5c97-85e0-796967808c4f",
+      "question_id": "260066c4-9ae1-56a1-8d32-1a930883c705",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "cda77ff2-7412-5859-80f4-809e74c52382",
+      "question_id": "260066c4-9ae1-56a1-8d32-1a930883c705",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

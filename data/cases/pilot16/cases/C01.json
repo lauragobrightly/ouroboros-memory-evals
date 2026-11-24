@@ -1,0 +1,49 @@
+{
+  "case_id": "C01",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-25T12:00:00Z",
+  "prompt": "Compare suppliers using these synthetic figures: A lead time 8 days, defects 2%; B lead time 12 days, defects 1%.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "36c27190-f9ac-58d5-9be0-8eb27c75c704",
+      "subject": "supplier:choice",
+      "kind": "judgment",
+      "text": "Supplier choice: what the user has said about A and B",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "7fc6899c-7f60-53dc-9b60-061396659866",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "claude_code",
+      "said_at": "2026-03-01T10:00:00Z",
+      "verbatim": "Maybe use supplier B; compare its lead time and defect rate with A before deciding.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e5f231360af6b3cc1ea64abb14e6549a75ca2d9fa6a531df7f9c3ad7633671fc#7fc6899c-7f60-53dc-9b60-061396659866",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e5f231360af6b3cc1ea64abb14e6549a75ca2d9fa6a531df7f9c3ad7633671fc#7fc6899c-7f60-53dc-9b60-061396659866",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "7fc6899c-7f60-53dc-9b60-061396659866",
+      "question_id": "36c27190-f9ac-58d5-9be0-8eb27c75c704",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

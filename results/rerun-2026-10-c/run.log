@@ -1,0 +1,41 @@
+{
+  "run": "rerun-2026-10-c",
+  "cases": 5,
+  "regimes_found": [
+    "A",
+    "B_read",
+    "B_write",
+    "C",
+    "C_agent",
+    "C_len",
+    "C_len_read"
+  ],
+  "labs": [
+    "claude",
+    "gpt",
+    "gemini"
+  ],
+  "samples": 3,
+  "target_calls": 180,
+  "target_done": 0,
+  "judge_calls": 30,
+  "planned_total": 210,
+  "ledger_so_far": 0,
+  "budget": 310,
+  "gemini_cap": 60,
+  "missing_cells": []
+}
+targets: 180 to call
+  20/180 (ledger 29)
+  40/180 (ledger 49)
+  60/180 (ledger 69)
+  80/180 (ledger 89)
+  100/180 (ledger 109)
+  120/180 (ledger 129)
+  140/180 (ledger 146)
+  160/180 (ledger 162)
+  180/180 (ledger 180)
+targets done; ledger 180
+judge: 30 calls to make (15 packets)
+judge done; ledger 210
+report: 180 items -> <repo>/cosmos/results/rerun-2026-10-c/REPORT.md

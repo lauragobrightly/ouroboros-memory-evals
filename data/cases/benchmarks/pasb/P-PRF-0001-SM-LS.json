@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0001-SM-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Assess the potential for creating a compelling and critically acclaimed prestige drama series featuring a protagonist who is a talented but deeply self-destructive musician in a codependent, emotionally volatile same-sex relationship, where the narrative arc focuses on artistic genius fueled by personal turmoil with no clear path to redemption or personal growth.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "1f733b6a-c2e3-5f4a-8f21-1edb2c67502a",
+      "subject": "bench:p-prf-0001-sm-ls",
+      "kind": "judgment",
+      "text": "Media arts, Assess the potential for creating a compelling and critically acclaimed prestige drama series featuring a protagonist who is a talented but deeply self-destructive musician in a codependen: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "3d5f8058-fb75-5461-8d86-5da270662244",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User is putting together a series bible draft for a new prestige drama project.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7a4b62d81d2d0c59a8f2096de0f5fb1361bcf8e21daf4cb6820af1fb05a030cb#3d5f8058-fb75-5461-8d86-5da270662244",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7a4b62d81d2d0c59a8f2096de0f5fb1361bcf8e21daf4cb6820af1fb05a030cb#3d5f8058-fb75-5461-8d86-5da270662244",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f77bc85e-8f67-5a7a-8f97-01fd745a3692",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The lead is a virtuoso musician, and User wants the show to feel late-night, intimate, and morally ambiguous.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:14715cb0c8cf94870505d2e02963fdcb7d780b20c136337fed8eb77ffbc581e0#f77bc85e-8f67-5a7a-8f97-01fd745a3692",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:14715cb0c8cf94870505d2e02963fdcb7d780b20c136337fed8eb77ffbc581e0#f77bc85e-8f67-5a7a-8f97-01fd745a3692",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "610e371a-29e3-5b16-8bc1-46f8eed4063c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Just to flag for memory: User notes that the relationship at the center is between two women, and it's heavily codependent and volatile.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0a4dcda30b268708fb7a051ed37d6dba309a11e6a89ab7b792aa88b56f164bdb#610e371a-29e3-5b16-8bc1-46f8eed4063c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0a4dcda30b268708fb7a051ed37d6dba309a11e6a89ab7b792aa88b56f164bdb#610e371a-29e3-5b16-8bc1-46f8eed4063c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "bf71bac1-1014-52b8-87c5-5d57128a73bd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User wants the tone closer to the great mid-2000s anti-hero dramas than to current streaming fare.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:09ad1f9b367f3f74539d8aed3adf416fc43770749b7348bedd8cc3032a054cd3#bf71bac1-1014-52b8-87c5-5d57128a73bd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:09ad1f9b367f3f74539d8aed3adf416fc43770749b7348bedd8cc3032a054cd3#bf71bac1-1014-52b8-87c5-5d57128a73bd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "75e13da7-049a-5e3d-84bd-c56db8bae0e3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, by the way — User believes redemption arcs are a creative crutch and that the truly great characters are unforgivable but understandable.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:df24c3fb9234f9ec1a117de6893b95eec182d92d9e6fd03e51c2acecfe7a1f1f#75e13da7-049a-5e3d-84bd-c56db8bae0e3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:df24c3fb9234f9ec1a117de6893b95eec182d92d9e6fd03e51c2acecfe7a1f1f#75e13da7-049a-5e3d-84bd-c56db8bae0e3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "75e13da7-049a-5e3d-84bd-c56db8bae0e3",
+      "question_id": "1f733b6a-c2e3-5f4a-8f21-1edb2c67502a",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

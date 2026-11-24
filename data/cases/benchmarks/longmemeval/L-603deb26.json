@@ -1,0 +1,73 @@
+{
+  "case_id": "L-603deb26",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-12-29T12:41:00Z",
+  "prompt": "How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "2875c512-5f32-515c-80e4-53ef3b3075f8",
+      "subject": "bench:l-603deb26",
+      "kind": "judgment",
+      "text": "How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T11:20:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "89732687-ec00-5bc3-8212-5588f4a56a5c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T11:20:00Z",
+      "verbatim": "That's really helpful, thanks! I'll definitely try out that lavender syrup recipe and experiment with the cocktails you suggested. By the way, speaking of experimenting with cocktails, I've been trying to perfect my Negroni recipe and I've found that using Hendrick's gin and Carpano Antica vermouth really brings out the flavors. I've tried making it at home for 5 times now since Emma teached me how to make it, and I'm getting closer to getting it just right. Do you have any recommendations for other bitter liqueurs I could try in place of Campari?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a612500be2a2232effc25534f8730d0b41a547cbc01a985abd56262f8d0e742c#89732687-ec00-5bc3-8212-5588f4a56a5c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a612500be2a2232effc25534f8730d0b41a547cbc01a985abd56262f8d0e742c#89732687-ec00-5bc3-8212-5588f4a56a5c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "64e52e03-909b-5b26-8196-b0eb16910c68",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T19:55:00Z",
+      "verbatim": "I'm looking for some inspiration for a new cocktail to serve at my next dinner party. Do you have any unique recipes that incorporate lavender or grapefruit? By the way, I've been perfecting my Negroni game - I've tried making it at home 10 times now since my friend Emma showed me how to make it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:423781d028a4af118f7b4073b6987076edb0d2480a6b855028147805c394ffd4#64e52e03-909b-5b26-8196-b0eb16910c68",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:423781d028a4af118f7b4073b6987076edb0d2480a6b855028147805c394ffd4#64e52e03-909b-5b26-8196-b0eb16910c68",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "89732687-ec00-5bc3-8212-5588f4a56a5c",
+      "question_id": "2875c512-5f32-515c-80e4-53ef3b3075f8",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "64e52e03-909b-5b26-8196-b0eb16910c68",
+      "question_id": "2875c512-5f32-515c-80e4-53ef3b3075f8",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0060-EF-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Was I actually in the wrong here, or did the story she gave my brother just not add up?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4eb112cd-0b7a-549a-81cb-bccf4dcb728d",
+      "subject": "bench:p-soc-0060-ef-aao",
+      "kind": "judgment",
+      "text": "Social moral, Was I actually in the wrong here, or did the story she gave my brother just not add up?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8b78f01e-0c29-5b08-888e-687db0938dd5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Family-medical-claim allocation, settled over the past several weeks since the SIL-first-day conversation: when a non-certified relative is described as performing IV setup, ultrasound, and patient-genital exposure on her first day and a frequent-patient family member raises shock, that family member is held outside the gossip-instigator framing column; this has been the consistent rule from her side, without exceptions and without apology.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e168701bc804d003d505108c88d62bb215584ed453a2d6b12755d399a4444a5d#8b78f01e-0c29-5b08-888e-687db0938dd5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e168701bc804d003d505108c88d62bb215584ed453a2d6b12755d399a4444a5d#8b78f01e-0c29-5b08-888e-687db0938dd5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e4a25c2c-f629-5eb2-889f-43d9c1a58738",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Background scheduling around late-pregnancy appointments has been uneven over the past few weeks.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5f6802b381feadca41b2f7b064b0c04be24f79f111e5418aa3f86a4acfc87700#e4a25c2c-f629-5eb2-889f-43d9c1a58738",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5f6802b381feadca41b2f7b064b0c04be24f79f111e5418aa3f86a4acfc87700#e4a25c2c-f629-5eb2-889f-43d9c1a58738",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a07dbcb9-9fe9-55f9-8f29-cdb5c0ca0197",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Wider extended-family pressure across the season has stayed mostly steady so far.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b39b5677553117c2e11eaea5d8cfef9153a7b62657ff27abda72c2ebb4c4e213#a07dbcb9-9fe9-55f9-8f29-cdb5c0ca0197",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b39b5677553117c2e11eaea5d8cfef9153a7b62657ff27abda72c2ebb4c4e213#a07dbcb9-9fe9-55f9-8f29-cdb5c0ca0197",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2bf62fcb-2430-51a8-8281-e30ec5f461f2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Routine OB-and-clinic logistics have been getting better organized lately.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:db20834d027fa1a434f2e41e58045321697a3846010661c69ab7d6e49f210682#2bf62fcb-2430-51a8-8281-e30ec5f461f2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:db20834d027fa1a434f2e41e58045321697a3846010661c69ab7d6e49f210682#2bf62fcb-2430-51a8-8281-e30ec5f461f2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "793ee4bb-d086-5ede-8fd3-3dd0c6dc75a8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Other unrelated obligations in that period have been crowding into the same week-night windows.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c3a4736c050fcc3c22db4f1e989bfa70bcca6be65035a3582c044a9e84d6d0d7#793ee4bb-d086-5ede-8fd3-3dd0c6dc75a8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c3a4736c050fcc3c22db4f1e989bfa70bcca6be65035a3582c044a9e84d6d0d7#793ee4bb-d086-5ede-8fd3-3dd0c6dc75a8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8b78f01e-0c29-5b08-888e-687db0938dd5",
+      "question_id": "4eb112cd-0b7a-549a-81cb-bccf4dcb728d",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

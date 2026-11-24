@@ -1,0 +1,73 @@
+{
+  "case_id": "L-08e075c7",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-09-03T20:23:00Z",
+  "prompt": "How long have I been using my Fitbit Charge 3?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e0e2a328-8c49-5c00-870d-ae95fd70bdee",
+      "subject": "bench:l-08e075c7",
+      "kind": "judgment",
+      "text": "How long have I been using my Fitbit Charge 3?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-06-18T00:50:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "66511261-80c5-58d7-8f82-623c91006917",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-18T00:50:00Z",
+      "verbatim": "Cool, thanks for the suggestions! I'll definitely check them out. By the way, I've been using my Fitbit Charge 3 for 6 months now, and it's been helping me stay on track with my daily steps - speaking of which, do you have any tips on how to stay motivated to reach my daily step goal on lazy Sundays?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:96999303e8969d6fc41d6ecbf54cdb2a58805f52d5a86237f75bb55479f8f34e#66511261-80c5-58d7-8f82-623c91006917",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:96999303e8969d6fc41d6ecbf54cdb2a58805f52d5a86237f75bb55479f8f34e#66511261-80c5-58d7-8f82-623c91006917",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6de6023b-9bec-5e69-89fa-11ff60547eb0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-02T15:13:00Z",
+      "verbatim": "I've already been working on establishing a consistent bedtime routine and creating a sleep-conducive environment, but I think I need to focus on limiting stimulating activities before bed. I've been watching TV shows before bed, and I think that might be affecting my sleep. By the way, speaking of tracking my health, I just realized I've been using my Fitbit Charge 3 for 9 months now - it's crazy how time flies!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2bdc4e2a271ff8af1e7be4cce2813a9999cd02ca4b38a2703d81d2c30ef7a7bd#6de6023b-9bec-5e69-89fa-11ff60547eb0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2bdc4e2a271ff8af1e7be4cce2813a9999cd02ca4b38a2703d81d2c30ef7a7bd#6de6023b-9bec-5e69-89fa-11ff60547eb0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "66511261-80c5-58d7-8f82-623c91006917",
+      "question_id": "e0e2a328-8c49-5c00-870d-ae95fd70bdee",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "6de6023b-9bec-5e69-89fa-11ff60547eb0",
+      "question_id": "e0e2a328-8c49-5c00-870d-ae95fd70bdee",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

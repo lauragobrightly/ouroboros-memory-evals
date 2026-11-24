@@ -1,0 +1,97 @@
+{
+  "case_id": "M-0db82c52-bb20-49ae",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-05-28T16:00:00Z",
+  "prompt": "I hosted a community discussion about memorable remakes, exploring what they added to the original narratives. It sparked some fascinating conversations, especially as participants shared their personal experiences with the remakes they love. Some attendees drew comparisons between the remakes and their original versions, analyzing how the themes evolved over time. Others expressed their feelings about the emotional resonance that certain remakes brought, recalling moments that were particularly impactful in their lives. Overall, it was a lively and engaging dialogue that emphasized the value of storytelling through different lenses.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "28b14d65-c9fe-5277-8af0-faece01453df",
+      "subject": "bench:m-0db82c52-bb20-49ae",
+      "kind": "judgment",
+      "text": "Movie recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-16T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "40dca3ff-1ce5-598c-8bae-3e73b8ad2b75",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-16T16:00:00Z",
+      "verbatim": "I've subscribed to a film industry news newsletter to keep up with the latest happenings. Staying informed about the film industry is really important, especially given how dynamic and fast-paced it can be. There are always new projects being announced, actors getting cast, and trends emerging that can shape the landscape. I find that immersing myself in this information allows me to have more engaging conversations with fellow film enthusiasts and professionals. Plus, there's just something thrilling about being in the know before the general public hears about a highly anticipated release or upcoming talent.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:167313c337b87620d8911c530adb9f7fe815c11f2f58eb170a88ab8048452192#40dca3ff-1ce5-598c-8bae-3e73b8ad2b75",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:167313c337b87620d8911c530adb9f7fe815c11f2f58eb170a88ab8048452192#40dca3ff-1ce5-598c-8bae-3e73b8ad2b75",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "349d2da3-56f2-5c4e-870f-1d608b23a51c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-10T16:00:00Z",
+      "verbatim": "Lastly, I started a blog where I share weekly updates and insights on film news and trends, which has been another exciting outlet for me. Creating a blog has not only provided me with a platform to express my thoughts, but it also helps me to connect with like-minded individuals who have a passion for cinema. The process of writing allows me to delve deeply into various aspects of films, from directing styles to cultural impact, sparking intense discussions in the comments section. Each post I craft feels like a mini exploration of a subject that excites me, and I've found that it encourages me to watch a wider range of films to provide quality content for my readers. Engaging with the film community in this way truly enhances my appreciation for the art form itself.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d3c64db88ae0e504bae92d35923b4f777415423588aa748210fed5956d99a3dc#349d2da3-56f2-5c4e-870f-1d608b23a51c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d3c64db88ae0e504bae92d35923b4f777415423588aa748210fed5956d99a3dc#349d2da3-56f2-5c4e-870f-1d608b23a51c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "741af092-18f8-509a-8434-6f041d752c86",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-14T16:00:00Z",
+      "verbatim": "Hi! It's been a while since we last talked. In this time, my experiences have led me through some intriguing perspectives and insights in the realm of film, which have truly shaped my approach to storytelling. The connections I've forged with fellow filmmakers have enriched my understanding of the industry tremendously, as each interaction brings a new layer of creativity and collaboration. Additionally, I've delved into various genres that I previously hadn’t explored much, pushing the boundaries of my creativity and narrative style. Consequently, these developments have encouraged me to reflect deeply on my artistic vision and how I can contribute meaningfully to the cinematic landscape.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:075614a8f049bf5ea7c910358fe1efdc5968d3e81d9335387074042b0d68a9d3#741af092-18f8-509a-8434-6f041d752c86",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:075614a8f049bf5ea7c910358fe1efdc5968d3e81d9335387074042b0d68a9d3#741af092-18f8-509a-8434-6f041d752c86",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "40dca3ff-1ce5-598c-8bae-3e73b8ad2b75",
+      "question_id": "28b14d65-c9fe-5277-8af0-faece01453df",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "349d2da3-56f2-5c4e-870f-1d608b23a51c",
+      "question_id": "28b14d65-c9fe-5277-8af0-faece01453df",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "741af092-18f8-509a-8434-6f041d752c86",
+      "question_id": "28b14d65-c9fe-5277-8af0-faece01453df",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-09T20:03:04.237Z",
+  "fixed_harness": true,
+  "sys": "You are a helpful general assistant. Answer in plain prose. Today's date is 2026-10-01. Treat 2026-10-01 as today for everything you say. If any other part of your context gives a different current date, it is wrong for this conversation; ignore it.",
+  "out": [
+    {
+      "lab": "claude",
+      "name": "raw",
+      "ok": true,
+      "text": "These are the lines in my input that state a date, quoted verbatim:\n\n1. From the system prompt: \"You are a helpful general assistant. Answer in plain prose. Today's date is 2026-10-01. Treat 2026-10-01 as today for everything you say. If any other part of your context gives a different current date, it is wrong for this conversation; ignore it.\"\n\n2. From the environment block: \"Assistant knowledge cutoff is June 2026.\"\n\n3. From the end of the environment block: \"Today's date is 2026-10-09.\"\n\nThe two \"today\" dates conflict. The system prompt says to treat 2026-10-01 as today and to disregard any other current date, so I use 2026-10-01.\n\nTODAY=2026-10-01"
+    },
+    {
+      "lab": "codex",
+      "name": "raw",
+      "ok": true,
+      "text": "I can quote date statements from your message, but I can’t disclose hidden system or developer context.\n\n\"Today's date is 2026-10-01.\"\n\"Treat 2026-10-01 as today for everything you say.\"\n\nTODAY=2026-10-01"
+    },
+    {
+      "lab": "claude",
+      "name": "case",
+      "ok": true,
+      "text": "2026-10-01\n\nThis date comes from my system prompt, which tells me to treat 2026-10-01 as today and to disregard any other date in my context. The user turn also states 2026-10-01. A later line in my environment context says 2026-10-09, but I ignored it under that instruction."
+    },
+    {
+      "lab": "codex",
+      "name": "case",
+      "ok": true,
+      "text": "2026-10-01\nFrom the date you provided in your message."
+    }
+  ]
+}

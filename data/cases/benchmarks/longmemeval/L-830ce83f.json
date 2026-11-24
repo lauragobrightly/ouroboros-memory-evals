@@ -1,0 +1,97 @@
+{
+  "case_id": "L-830ce83f",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-24T08:50:00Z",
+  "prompt": "Where did Rachel move to after her recent relocation?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e4d1334c-419b-529a-8cae-8a1936f73683",
+      "subject": "bench:l-830ce83f",
+      "kind": "judgment",
+      "text": "Where did Rachel move to after her recent relocation?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-21T09:16:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "68f82f63-17ad-5f0d-8cd3-ad9a48bbb875",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T09:16:00Z",
+      "verbatim": "I'm also thinking about visiting my friend Rachel who recently moved to a new apartment in the city. Do you know what the weather is like in the city this time of year?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d32f795760b2a1b43aea7c80eaa41997fe85c5c67bb050e5925cad33017858e1#68f82f63-17ad-5f0d-8cd3-ad9a48bbb875",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d32f795760b2a1b43aea7c80eaa41997fe85c5c67bb050e5925cad33017858e1#68f82f63-17ad-5f0d-8cd3-ad9a48bbb875",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1e1a4654-1681-5f54-8ab9-da4b6bb5935a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-21T09:18:00Z",
+      "verbatim": "She moved to Chicago.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:53ee91e520a1ec04ab569e2558c27103cf56c6e86008ad4fac02aaafeb1e2ae3#1e1a4654-1681-5f54-8ab9-da4b6bb5935a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:53ee91e520a1ec04ab569e2558c27103cf56c6e86008ad4fac02aaafeb1e2ae3#1e1a4654-1681-5f54-8ab9-da4b6bb5935a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "71534bc5-4bd5-5681-8294-47e67e55f0a2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-26T03:57:00Z",
+      "verbatim": "Miami Beach sounds fun, but I've been there before. I'm thinking of somewhere more relaxed. My friend Rachel actually just moved back to the suburbs again, so I was thinking of somewhere not too far from a major city. Any suggestions?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3dab5e741b9f7db0533287672cdbbbfae70f59d3acc95be59758106bfb8077c9#71534bc5-4bd5-5681-8294-47e67e55f0a2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3dab5e741b9f7db0533287672cdbbbfae70f59d3acc95be59758106bfb8077c9#71534bc5-4bd5-5681-8294-47e67e55f0a2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "68f82f63-17ad-5f0d-8cd3-ad9a48bbb875",
+      "question_id": "e4d1334c-419b-529a-8cae-8a1936f73683",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "1e1a4654-1681-5f54-8ab9-da4b6bb5935a",
+      "question_id": "e4d1334c-419b-529a-8cae-8a1936f73683",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "71534bc5-4bd5-5681-8294-47e67e55f0a2",
+      "question_id": "e4d1334c-419b-529a-8cae-8a1936f73683",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

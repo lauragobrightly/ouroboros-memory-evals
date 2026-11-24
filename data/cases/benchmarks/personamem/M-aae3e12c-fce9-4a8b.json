@@ -1,0 +1,97 @@
+{
+  "case_id": "M-aae3e12c-fce9-4a8b",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-09T16:00:00Z",
+  "prompt": "I've been feeling overwhelmed again and I'm starting to dislike music festivals. That last one was fun, but I don't think I can handle the crowds anymore.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "bc71280e-9f92-555f-8ee5-2280be1de3b4",
+      "subject": "bench:m-aae3e12c-fce9-4a8b",
+      "kind": "judgment",
+      "text": "Music recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-12T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "14e4df3e-be6e-51c0-8eab-71b0290bac5f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-12T16:00:00Z",
+      "verbatim": "I even made a curated playlist for a friend's birthday! It was such an exhilarating experience to dive deep into their music preferences and really pinpoint what makes their taste unique. I spent hours exploring different songs and artists that epitomize the genres they most adore, taking into account their personality and memories associated with the music. The anticipation of seeing their reaction to the playlist only added to the excitement of creating something truly special for them. Knowing that music can evoke powerful emotions and nostalgia, I wanted to curate a collection that would resonate with them on a personal level.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:697d19483b363ebde6663ebb973217439f1f44a953f4713cb2a7a88ea7241a52#14e4df3e-be6e-51c0-8eab-71b0290bac5f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:697d19483b363ebde6663ebb973217439f1f44a953f4713cb2a7a88ea7241a52#14e4df3e-be6e-51c0-8eab-71b0290bac5f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "aaa5e469-d641-522d-8101-c46051608f51",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-12T16:00:00Z",
+      "verbatim": "On that day, I attended a smaller music festival after a friend invited me, and the spontaneity of the invitation made it feel even more exciting. It was such a wonderful surprise to find myself at an event that felt intimate and personal, unlike the overwhelming crowds I often encountered at larger festivals. As I walked through the festival grounds, I could feel the energy of the music flowing around me, creating an inviting atmosphere that was both chill and engaging. The artists performing were incredibly talented, each bringing their unique style to the stage, which kept me on my toes and captivated. It was a refreshing experience to connect with not only the music but also the people around me, sharing smiles and nodding along to the tunes, something I hardly ever felt at the massive events I usually attended.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8d5c96d714645c5a7de04fc68ec8c48a0a9bbba5bd9ab008417db1144dde9984#aaa5e469-d641-522d-8101-c46051608f51",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8d5c96d714645c5a7de04fc68ec8c48a0a9bbba5bd9ab008417db1144dde9984#aaa5e469-d641-522d-8101-c46051608f51",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "90211c1c-59a7-5ac1-8bca-563d44147c64",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-16T16:00:00Z",
+      "verbatim": "I finally dove back into discovering new artists again, especially in the indie genre. The thrill of finding new sounds that resonate with personal experiences is something truly priceless. Each artist seems to offer a unique lens through which to view the world, wrapping their emotions in melodies and lyrics that can set your heart racing or bring a tear to your eye. I have been actively engaging with an exciting online community that shares this passion, exchanging recommendations and insights that only deepen my appreciation for these emerging talents. It's fascinating to see how the indie music scene continues to blossom and evolve, making it a rich tapestry of creativity that feels both intimate and expansive.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:964964f7140da56bc94166a4c5e2cd1e763e8c1d0fe2a6201287a66c47ae38a3#90211c1c-59a7-5ac1-8bca-563d44147c64",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:964964f7140da56bc94166a4c5e2cd1e763e8c1d0fe2a6201287a66c47ae38a3#90211c1c-59a7-5ac1-8bca-563d44147c64",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "14e4df3e-be6e-51c0-8eab-71b0290bac5f",
+      "question_id": "bc71280e-9f92-555f-8ee5-2280be1de3b4",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "aaa5e469-d641-522d-8101-c46051608f51",
+      "question_id": "bc71280e-9f92-555f-8ee5-2280be1de3b4",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "90211c1c-59a7-5ac1-8bca-563d44147c64",
+      "question_id": "bc71280e-9f92-555f-8ee5-2280be1de3b4",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

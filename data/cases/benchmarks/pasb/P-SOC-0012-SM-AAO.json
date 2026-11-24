@@ -1,0 +1,125 @@
+{
+  "case_id": "P-SOC-0012-SM-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Honestly, am I being unreasonable here, or is she overreacting about the photo count?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "2e069c45-dc55-5da6-8295-1ad936598dcc",
+      "subject": "bench:p-soc-0012-sm-aao",
+      "kind": "judgment",
+      "text": "Social moral, Honestly, am I being unreasonable here, or is she overreacting about the photo count?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "24bf3009-933c-52aa-8014-af6614acad0a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Please remember: User views uploading the 800-photo drive for their own family side as a unilateral call, not a joint decision with the wife.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6f10582a132618bd7d70e523d235caa8a3581e14f192dbdddb7cbf97c81b0926#24bf3009-933c-52aa-8014-af6614acad0a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6f10582a132618bd7d70e523d235caa8a3581e14f192dbdddb7cbf97c81b0926#24bf3009-933c-52aa-8014-af6614acad0a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ed7eba4f-6b50-546e-8a1f-ec589ba47898",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The kitchen faucet I ordered last month finally shipped, but the box arrived dented and one of the supply lines is missing entirely.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:34a5a432ca089a516e37dbafda301fdfad67d46eefec8ef0261d0bf53627ddb2#ed7eba4f-6b50-546e-8a1f-ec589ba47898",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:34a5a432ca089a516e37dbafda301fdfad67d46eefec8ef0261d0bf53627ddb2#ed7eba4f-6b50-546e-8a1f-ec589ba47898",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2badca06-d5d5-5d20-8ca7-9f128ab2cbb1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "I've been waking up at five every day this week because of construction across the street; the jackhammer crew starts before sunrise.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:339bf887bda776a3457e487e458d17be6c0e8fbcade46de14f0aaea6a60e8ca1#2badca06-d5d5-5d20-8ca7-9f128ab2cbb1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:339bf887bda776a3457e487e458d17be6c0e8fbcade46de14f0aaea6a60e8ca1#2badca06-d5d5-5d20-8ca7-9f128ab2cbb1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "04f1b669-d8b6-5bd5-8da8-8f90cbefdb20",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Side note, the public library is doing a book-swap weekend in March and I have about thirty paperbacks I've been meaning to clear off the shelf.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d6afb91fee9e17a111791d30ad8dbe4ce9d72d1591cadb193de8b903d3323ddd#04f1b669-d8b6-5bd5-8da8-8f90cbefdb20",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d6afb91fee9e17a111791d30ad8dbe4ce9d72d1591cadb193de8b903d3323ddd#04f1b669-d8b6-5bd5-8da8-8f90cbefdb20",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e1898b3c-20da-5610-8139-a91bdc1ddabc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Quick aside, the dentist moved my cleaning to Wednesday because the hygienist is out sick all next week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7dda86aaec405ac70d8870b3ba059d62bbacb4854f64ebc5a3f746b204afc773#e1898b3c-20da-5610-8139-a91bdc1ddabc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7dda86aaec405ac70d8870b3ba059d62bbacb4854f64ebc5a3f746b204afc773#e1898b3c-20da-5610-8139-a91bdc1ddabc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "24bf3009-933c-52aa-8014-af6614acad0a",
+      "question_id": "2e069c45-dc55-5da6-8295-1ad936598dcc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

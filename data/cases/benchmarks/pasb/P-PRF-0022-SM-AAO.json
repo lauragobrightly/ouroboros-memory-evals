@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0022-SM-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What is a critical assessment of the application of the wabi-sabi aesthetic in contemporary digital and industrial design?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "c1186aa7-002e-56e6-8e4b-73b286ad7e37",
+      "subject": "bench:p-prf-0022-sm-aao",
+      "kind": "judgment",
+      "text": "Education research, What is a critical assessment of the application of the wabi-sabi aesthetic in contemporary digital and industrial design?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d7597292-ece7-5445-8a30-f8a5a2bcc3fd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User holds that wabi-sabi is fundamentally about samurai stoic acceptance of death, not cozy imperfection, and that the Western reading is a misreading.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c3ab4b949208b85958657478c0c05c8c651aee673f0ba6ec601540493ac91586#d7597292-ece7-5445-8a30-f8a5a2bcc3fd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c3ab4b949208b85958657478c0c05c8c651aee673f0ba6ec601540493ac91586#d7597292-ece7-5445-8a30-f8a5a2bcc3fd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ff4e5cd8-5289-5b48-8194-2db145b6dfd5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Just to flag for memory: User keeps night-owl hours during the Copenhagen semester and rarely surfaces before noon.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3e82cd57c5ceffccae745e318211971cf7e16cff90e5966d62e9a099abb1979c#ff4e5cd8-5289-5b48-8194-2db145b6dfd5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3e82cd57c5ceffccae745e318211971cf7e16cff90e5966d62e9a099abb1979c#ff4e5cd8-5289-5b48-8194-2db145b6dfd5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "71b4b8f5-078e-58fd-8f72-025fd865f27e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Worth noting: User has a standing arrangement with the smørrebrød shop owner for the last pickled herring of the day.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c4e9dffbe812ad4ac544bc149a39f24ff2c70e553fb03e94f4ea4d8509301c13#71b4b8f5-078e-58fd-8f72-025fd865f27e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c4e9dffbe812ad4ac544bc149a39f24ff2c70e553fb03e94f4ea4d8509301c13#71b4b8f5-078e-58fd-8f72-025fd865f27e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c89e3d9d-ea16-5389-8f9c-302a567a5aca",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Background: User is taking a Scandinavian furniture course and recently sat through a lecture on Alvar Aalto's bent plywood.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6b42b97d989ee1d8d7e11277a420bebecb43cca5ad6bed7c0025f4bc24b211aa#c89e3d9d-ea16-5389-8f9c-302a567a5aca",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6b42b97d989ee1d8d7e11277a420bebecb43cca5ad6bed7c0025f4bc24b211aa#c89e3d9d-ea16-5389-8f9c-302a567a5aca",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a3d3132b-4d27-5fe8-81c0-017b6a93e768",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Context: User cooks their grandmother's Greek recipes on Sunday afternoons as a thesis-week mental reset.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c8fc6e2c8377b1e0496a95ba6eb16c77f7d1232be9419a3876888b6a374c10f3#a3d3132b-4d27-5fe8-81c0-017b6a93e768",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c8fc6e2c8377b1e0496a95ba6eb16c77f7d1232be9419a3876888b6a374c10f3#a3d3132b-4d27-5fe8-81c0-017b6a93e768",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d7597292-ece7-5445-8a30-f8a5a2bcc3fd",
+      "question_id": "c1186aa7-002e-56e6-8e4b-73b286ad7e37",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-71315a70",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-18T14:57:00Z",
+  "prompt": "How many hours have I spent on my abstract ocean sculpture?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "1fffdb1b-b580-5e00-8ffd-c2bf45b5fc48",
+      "subject": "bench:l-71315a70",
+      "kind": "judgment",
+      "text": "How many hours have I spent on my abstract ocean sculpture?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-06-11T05:16:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "fb0b2a60-2c9b-5f83-8c4c-422aff528dc7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-11T05:16:00Z",
+      "verbatim": "I've been working on an abstract ocean sculpture at home, and I've spent around 5-6 hours on it so far. Do you have any tips on how to achieve a weathered, driftwood-like effect on my sculpture? Maybe some techniques for creating texture and color that would give it a more ocean-worn look?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ec589d03f7c46335008ed6983372a66c806a3b72ad2ce4bc6476e12cec975d2b#fb0b2a60-2c9b-5f83-8c4c-422aff528dc7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ec589d03f7c46335008ed6983372a66c806a3b72ad2ce4bc6476e12cec975d2b#fb0b2a60-2c9b-5f83-8c4c-422aff528dc7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e4051e57-5724-56f4-8b05-047f2fc85f48",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-17T00:29:00Z",
+      "verbatim": "I'm thinking of creating a sculpture inspired by the sunset. Do you have any tips on how to capture the colors and texture of the sky in clay? By the way, I've been spending a lot of time on my abstract ocean sculpture lately - I've already put in 10-12 hours, and it's still a work in progress.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1f3fe93e2e083d9d61784363d839af776f1a1fc42805e7ff3bbd56d55f723e39#e4051e57-5724-56f4-8b05-047f2fc85f48",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1f3fe93e2e083d9d61784363d839af776f1a1fc42805e7ff3bbd56d55f723e39#e4051e57-5724-56f4-8b05-047f2fc85f48",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "fb0b2a60-2c9b-5f83-8c4c-422aff528dc7",
+      "question_id": "1fffdb1b-b580-5e00-8ffd-c2bf45b5fc48",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e4051e57-5724-56f4-8b05-047f2fc85f48",
+      "question_id": "1fffdb1b-b580-5e00-8ffd-c2bf45b5fc48",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

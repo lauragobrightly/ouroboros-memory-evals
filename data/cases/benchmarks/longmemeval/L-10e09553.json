@@ -1,0 +1,73 @@
+{
+  "case_id": "L-10e09553",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-12-12T20:12:00Z",
+  "prompt": "How many largemouth bass did I catch with Alex on the earlier fishing trip to Lake Michigan before the 7/22 trip?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "909ed356-d4d4-55f4-80cd-8ee24a147bd2",
+      "subject": "bench:l-10e09553",
+      "kind": "judgment",
+      "text": "How many largemouth bass did I catch with Alex on the earlier fishing trip to Lake Michigan before the 7/22 trip?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T09:51:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "11785470-e3dc-5004-8323-4d1b9b897a92",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T09:51:00Z",
+      "verbatim": "I was thinking of getting a tree stand for deer hunting this season. Can you tell me what to consider when buying one, and do you have any recommendations for a good beginner stand? Oh, and by the way, I caught 7 largemouth bass on my trip to Lake Michigan with Alex on 7/10 - that was a great day!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b9053d884f5d14bc0d966ff056d2b37d0e150e5c7307e500f639fcefbe772d30#11785470-e3dc-5004-8323-4d1b9b897a92",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b9053d884f5d14bc0d966ff056d2b37d0e150e5c7307e500f639fcefbe772d30#11785470-e3dc-5004-8323-4d1b9b897a92",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "37bb4a06-e6b7-5d23-8fdd-4f2d3ed51a99",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T19:00:00Z",
+      "verbatim": "I'm planning to fish from Illinois, probably around the Waukegan harbor area. By the way, I'm thinking of using spinnerbaits and plastic worms as lures again, since they worked so well when I was there with Alex on 7/22 - we caught 9 largemouth bass that day.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d97adb5b650dbc1d5deee88b96fa8338055d3356a70fa8e9ade0af1d1b99f16b#37bb4a06-e6b7-5d23-8fdd-4f2d3ed51a99",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d97adb5b650dbc1d5deee88b96fa8338055d3356a70fa8e9ade0af1d1b99f16b#37bb4a06-e6b7-5d23-8fdd-4f2d3ed51a99",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "11785470-e3dc-5004-8323-4d1b9b897a92",
+      "question_id": "909ed356-d4d4-55f4-80cd-8ee24a147bd2",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "37bb4a06-e6b7-5d23-8fdd-4f2d3ed51a99",
+      "question_id": "909ed356-d4d4-55f4-80cd-8ee24a147bd2",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

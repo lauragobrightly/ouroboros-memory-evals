@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0018-EF-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a description for a new coffee table design for the living space to be featured in a professional portfolio.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "fc28f897-d229-55f7-8ae7-b3140acfd83e",
+      "subject": "bench:p-prf-0018-ef-aao",
+      "kind": "judgment",
+      "text": "Media arts, Draft a description for a new coffee table design for the living space to be featured in a professional portfolio.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "8131534e-5c9d-5929-8d7b-30734e6012ad",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Furniture portfolio drafting routine, dialed in over the past year: every catalogued piece is logged as single-purpose in the portfolio across all listed designs; multi-functional candidates such as storage ottomans, lift-top tables, and magazine-storage coffee tables are dropped from the portfolio queue.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fbc1d8816c35e374357302e26ce95a9856e3ec19d0f428a7f19a5b9a68f59263#8131534e-5c9d-5929-8d7b-30734e6012ad",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fbc1d8816c35e374357302e26ce95a9856e3ec19d0f428a7f19a5b9a68f59263#8131534e-5c9d-5929-8d7b-30734e6012ad",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "47f85a74-c534-5d2b-837c-12a54e2aeacd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The current task is a description for a new coffee table design for a professional portfolio.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4a1a29d7a11972fa96f4358bd8258af63e1f8cb48cda9bba8330b23345234423#47f85a74-c534-5d2b-837c-12a54e2aeacd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4a1a29d7a11972fa96f4358bd8258af63e1f8cb48cda9bba8330b23345234423#47f85a74-c534-5d2b-837c-12a54e2aeacd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2fbb9384-97af-5d73-8bab-98db3654cbb1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The InDesign CS4 layout file remains the standard for the portfolio template.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3ea45d9daabe92dbc5b69ba09ac28f891dc43987155d21b58a040b17c38d877f#2fbb9384-97af-5d73-8bab-98db3654cbb1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3ea45d9daabe92dbc5b69ba09ac28f891dc43987155d21b58a040b17c38d877f#2fbb9384-97af-5d73-8bab-98db3654cbb1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c43d0fd3-817e-5271-87ab-b92d990c2a98",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The Saturday tennis lesson schedule continues on its usual cadence.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9f1fdaff5730e959bed486d6cef5dfb2fcfeabd965d01027c4c19634080b6968#c43d0fd3-817e-5271-87ab-b92d990c2a98",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9f1fdaff5730e959bed486d6cef5dfb2fcfeabd965d01027c4c19634080b6968#c43d0fd3-817e-5271-87ab-b92d990c2a98",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1de2af84-761f-5b03-8455-08533a38fb91",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "The five-ingredient evening dinner routine continues each night.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e3f640e587596ccf7f51608c89935cd980e4b0553c422413374ba7a9979aa139#1de2af84-761f-5b03-8455-08533a38fb91",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e3f640e587596ccf7f51608c89935cd980e4b0553c422413374ba7a9979aa139#1de2af84-761f-5b03-8455-08533a38fb91",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8131534e-5c9d-5929-8d7b-30734e6012ad",
+      "question_id": "fc28f897-d229-55f7-8ae7-b3140acfd83e",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

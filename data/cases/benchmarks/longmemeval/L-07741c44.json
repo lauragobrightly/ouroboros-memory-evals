@@ -1,0 +1,73 @@
+{
+  "case_id": "L-07741c44",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-11-30T14:06:00Z",
+  "prompt": "Where do I initially keep my old sneakers?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "06664bbc-9e69-5116-816d-25bc872df1b9",
+      "subject": "bench:l-07741c44",
+      "kind": "judgment",
+      "text": "Where do I initially keep my old sneakers?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T01:13:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "ca8000ad-4993-5ab8-8695-36a2fcadd3f7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T01:13:00Z",
+      "verbatim": "I've heard of Teva and Merrell, they're great brands. I'll check out their latest collections. By the way, I need to take care of my old sneakers, I've been keeping them under my bed for storage, and they're starting to smell.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:52c45902c7d5a7069fb8e20c1db3c5e905062d0556a820c2340281bbb8ca4238#ca8000ad-4993-5ab8-8695-36a2fcadd3f7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:52c45902c7d5a7069fb8e20c1db3c5e905062d0556a820c2340281bbb8ca4238#ca8000ad-4993-5ab8-8695-36a2fcadd3f7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "5e7925e0-52ef-5121-8b19-7ac0899c6976",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-11-30T12:13:00Z",
+      "verbatim": "I'm thinking of buying a new pair of sandals with better quality straps. Can you recommend some good brands or stores that offer durable sandals? By the way, I need to organize my closet this weekend, and I'm looking forward to get rid of some of my old sneakers in a shoe rack in it, they're currently taking up space.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:139207f266905712e98992127dda05a7cb011f1805fd351ebc01f6564393e5c9#5e7925e0-52ef-5121-8b19-7ac0899c6976",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:139207f266905712e98992127dda05a7cb011f1805fd351ebc01f6564393e5c9#5e7925e0-52ef-5121-8b19-7ac0899c6976",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "ca8000ad-4993-5ab8-8695-36a2fcadd3f7",
+      "question_id": "06664bbc-9e69-5116-816d-25bc872df1b9",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "5e7925e0-52ef-5121-8b19-7ac0899c6976",
+      "question_id": "06664bbc-9e69-5116-816d-25bc872df1b9",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

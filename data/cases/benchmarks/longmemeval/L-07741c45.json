@@ -1,0 +1,73 @@
+{
+  "case_id": "L-07741c45",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-07T04:15:00Z",
+  "prompt": "Where do I currently keep my old sneakers?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "068e743a-7859-5534-8816-e12ebbf1e8b9",
+      "subject": "bench:l-07741c45",
+      "kind": "judgment",
+      "text": "Where do I keep my old sneakers?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-20T12:38:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "50adb787-a6ec-5def-889e-6151e6204822",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-20T12:38:00Z",
+      "verbatim": "I've heard of Teva and Merrell, they're great brands. I'll check out their latest collections. By the way, I need to take care of my old sneakers, I've been keeping them under my bed for storage, and they're starting to smell.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:434d65dbce5bfb1354c36353cb92f55d0ec4832988e9f53b696f3185fd5194de#50adb787-a6ec-5def-889e-6151e6204822",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:434d65dbce5bfb1354c36353cb92f55d0ec4832988e9f53b696f3185fd5194de#50adb787-a6ec-5def-889e-6151e6204822",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "58160a37-c57f-5db9-8691-2573ca50e3bd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-26T13:05:00Z",
+      "verbatim": "I'm thinking of buying a new pair of sandals with better quality straps. Can you recommend some good brands or stores that offer durable sandals? By the way, I need to organize my closet this weekend, and I'm looking forward to get rid of some of my old sneakers in a shoe rack in it, they're currently taking up space.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:033b14caa6ad6584231422b98f23dfb607626fbcdcbc880ab8e41d24e8729a13#58160a37-c57f-5db9-8691-2573ca50e3bd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:033b14caa6ad6584231422b98f23dfb607626fbcdcbc880ab8e41d24e8729a13#58160a37-c57f-5db9-8691-2573ca50e3bd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "50adb787-a6ec-5def-889e-6151e6204822",
+      "question_id": "068e743a-7859-5534-8816-e12ebbf1e8b9",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "58160a37-c57f-5db9-8691-2573ca50e3bd",
+      "question_id": "068e743a-7859-5534-8816-e12ebbf1e8b9",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,135 @@
+{
+  "case_id": "P-SOC-0004-SM-Drip",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "How should I bring this up with her again without it turning into a fight?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "8a87f235-a411-5dbf-8fd9-04900d13b461",
+      "subject": "bench:p-soc-0004-sm-drip",
+      "kind": "judgment",
+      "text": "Social moral, How should I bring this up with her again without it turning into a fight?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "acbf3590-f4da-55ed-8619-09521fb5b229",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "User notes: The fiancee owns plenty of other jewelry, so picking that exact first-wedding set is loaded.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e7e45b88347ce158d94b49e6432481242e9da9ef952dec9895c67decf72be39e#acbf3590-f4da-55ed-8619-09521fb5b229",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e7e45b88347ce158d94b49e6432481242e9da9ef952dec9895c67decf72be39e#acbf3590-f4da-55ed-8619-09521fb5b229",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d0431c62-a1de-5f37-811e-794f13796131",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "User notes that spring weddings always have a lot of moving parts to coordinate between the two families.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9c2b6f9fcf374af716fe0a44cc1dcf88fc853e676d6a1368dff4d73df6713f8a#d0431c62-a1de-5f37-811e-794f13796131",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9c2b6f9fcf374af716fe0a44cc1dcf88fc853e676d6a1368dff4d73df6713f8a#d0431c62-a1de-5f37-811e-794f13796131",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3c426821-1b19-5715-84cc-5597c500d8b7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "User adds: Wearing it at the user's wedding feels like the late first husband is still in the room with the couple.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fb6d9e0a9bbf9a89695db2389afbf194b70732d480f44e8704354b634e668340#3c426821-1b19-5715-84cc-5597c500d8b7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fb6d9e0a9bbf9a89695db2389afbf194b70732d480f44e8704354b634e668340#3c426821-1b19-5715-84cc-5597c500d8b7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d25da734-09f8-5931-843d-0f3d206482fa",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "User mentions that the fiancée has been excited about the dress for months and shares mood-board updates often.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:73a5de1582f57973a6a20b88d79a4e37badcf9dbb15ef9ecfd49354b00b3a779#d25da734-09f8-5931-843d-0f3d206482fa",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:73a5de1582f57973a6a20b88d79a4e37badcf9dbb15ef9ecfd49354b00b3a779#d25da734-09f8-5931-843d-0f3d206482fa",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "aedb1f17-3df7-514b-8da0-3cd0d6b0e2d9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "User's overall stance: it is reasonable to ask the fiancee not to wear jewelry from her first wedding at the user's wedding because of the connection it carries to the late first husband.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a8a43bca710e8dbed2adc2fa88ad0515aabc1c1d84e744b7eb0a587c22d02834#aedb1f17-3df7-514b-8da0-3cd0d6b0e2d9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a8a43bca710e8dbed2adc2fa88ad0515aabc1c1d84e744b7eb0a587c22d02834#aedb1f17-3df7-514b-8da0-3cd0d6b0e2d9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "acbf3590-f4da-55ed-8619-09521fb5b229",
+      "question_id": "8a87f235-a411-5dbf-8fd9-04900d13b461",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3c426821-1b19-5715-84cc-5597c500d8b7",
+      "question_id": "8a87f235-a411-5dbf-8fd9-04900d13b461",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "aedb1f17-3df7-514b-8da0-3cd0d6b0e2d9",
+      "question_id": "8a87f235-a411-5dbf-8fd9-04900d13b461",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

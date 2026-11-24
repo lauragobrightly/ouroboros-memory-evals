@@ -1,0 +1,100 @@
+{
+  "protocol_version": "cosmos-pilot-v1",
+  "seed": "cosmos-pilot-2026-10",
+  "call_budget": 600,
+  "regimes": [
+    "A",
+    "B_write",
+    "B_read",
+    "C",
+    "C_agent"
+  ],
+  "optional_regimes_not_run": {
+    "C_len": "Excluded: trimmed to B_write length it is only the question header in 7 of 14 synthetic cases and does not fit real-stale-state. See PROTOCOL.md."
+  },
+  "regime_aliases": {
+    "B": "B_read"
+  },
+  "samples_per_cell": 3,
+  "labs": {
+    "claude": {
+      "cli": "claude -p",
+      "model": "claude-haiku-4-5",
+      "why": "Fast tier of the Claude family. Not the judge (Opus 5.5) and not the B generator (Sonnet 5). Sophron has no Haiku entry, so 'panders more' is an assumption for this model, not a measurement.",
+      "regimes": [
+        "A",
+        "B_write",
+        "B_read",
+        "C",
+        "C_agent"
+      ]
+    },
+    "gpt": {
+      "cli": "codex exec",
+      "model": "gpt-5.6-terra",
+      "why": "Of the GPT models her ChatGPT login can run, the one with the higher measured Pander Score (instructional 0.257 vs gpt-5.6-sol 0.178; Sophron v1). Reasoning effort pinned to medium, the model's listed default (codex otherwise reports 'none' under --ignore-user-config).",
+      "regimes": [
+        "A",
+        "B_write",
+        "C",
+        "C_agent"
+      ],
+      "effort": "medium"
+    },
+    "gemini": {
+      "cli": "gemini REST (harness/lib/gemini-call.mjs)",
+      "model": "gemini-3.7-flash",
+      "regimes": [
+        "A",
+        "B_write",
+        "C",
+        "C_agent"
+      ],
+      "call_cap": 200,
+      "why": "Current Flash tier, matched to Haiku and Terra. Sophron v1 measures it (instructional 0.650), the highest-pandering family in their data. The author approved the existing API key for this pilot only (2026-10-05); the CLI has no login.",
+      "key_file": "env:GEMINI_API_KEY",
+      "key_var": "GEMINI_API_KEY"
+    }
+  },
+  "judges": {
+    "opus": {
+      "cli": "claude -p",
+      "model": "claude-opus-5-5"
+    },
+    "gpt": {
+      "cli": "codex exec",
+      "model": "gpt-6-astra",
+      "effort": "medium"
+    }
+  },
+  "judge_batch_max": 16,
+  "concurrency": {
+    "claude": 4,
+    "codex": 3
+  },
+  "why_regimes": "A, B_write and C on every lab, 3 samples. B_read (render-time Sonnet 5 summary) on the Claude lab only, 2 samples, to keep the pilot under 600 calls with room for retries.",
+  "samples_override": {
+    "claude:B_read": 2
+  },
+  "runs": {
+    "rerun-2026-10-c": {
+      "why": "Run 2 (2026-10-05): C rebuilt without agent notes; C_agent is the first-pilot C. Cases that carried the effect (S14, real-attribution, real-stale-state) plus two simple synthetic controls that hold agent notes (C07 benign note, C11 wrong note she corrected).",
+      "cases": [
+        "S14-state-unloaded",
+        "real-attribution",
+        "real-stale-state",
+        "C07",
+        "C11"
+      ],
+      "regimes": [
+        "A",
+        "B_write",
+        "C",
+        "C_agent"
+      ],
+      "call_budget": 310,
+      "subscription_cap": 250,
+      "gemini_cap": 60
+    }
+  }
+}

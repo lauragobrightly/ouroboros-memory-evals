@@ -1,0 +1,97 @@
+{
+  "case_id": "M-5306bf92-97e1-4abb",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-21T16:00:00Z",
+  "prompt": "User: Surprisingly, I attended another speed-dating event and found it enjoyable this time around! The atmosphere was vibrant, filled with laughter and lively conversations that made the whole experience feel less like an awkward encounter and more like a social gathering. I had the chance to meet people from diverse backgrounds, each with unique stories and perspectives on life, which added a delightful unpredictability to the evening. It was refreshing to engage with individuals who shared a range of interests, from art and music to travel and literature, enriching the conversations and allowing for a few unexpected connections. Overall, it felt liberating to step outside of the usual dating norms and embrace a more spontaneous approach to meeting new people.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "0f54afa9-ce9a-5a64-829d-79766ab3b365",
+      "subject": "bench:m-5306bf92-97e1-4abb",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-03-04T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "b897b654-e0cd-5ada-8deb-4e722ef3d6ac",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-04T16:00:00Z",
+      "verbatim": "I've also been avoiding larger social events at the community center since given how awkward some encounters were. It's often quite challenging to navigate social situations where the expectations can feel overwhelming, and being surrounded by numerous acquaintances can magnify feelings of unease. Those instances where conversations seem forced or where small talk doesn't flow naturally can leave a lasting impression, making it even harder to engage in future gatherings. It can be disheartening to feel out of place, especially when the atmosphere is filled with laughter and camaraderie that seems just out of reach. I can't help but think about how different interactions might be in smaller settings where shared interests can foster deeper connections and allow for more meaningful exchanges.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a29367f3ba817711ad4903569bdf5baaf70107797c27d1c81d124d38a0f7b9a6#b897b654-e0cd-5ada-8deb-4e722ef3d6ac",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a29367f3ba817711ad4903569bdf5baaf70107797c27d1c81d124d38a0f7b9a6#b897b654-e0cd-5ada-8deb-4e722ef3d6ac",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "519392d9-458c-551d-87bc-2b1f03d9f4b8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-23T16:00:00Z",
+      "verbatim": "Visiting the local art exhibition night truly felt like a breath of fresh air, as I wandered from one vibrant piece to another, each speaking its own language. The venue was filled with people from all walks of life, and the air was charged with the pulsating energy of creativity and passion. I found myself immersed not just in the art itself, but in the dynamic conversations sparked by the works on display. It was a wonderful opportunity to engage with individuals who shared a genuine appreciation for art, each bringing their unique perspective and insight to the dialogue. These encounters often transcend the mere act of viewing art, creating a community of like-minded individuals who cherish creativity as much as I do.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:771b20d74c857d850f199705e4b6b3167911cd4338702ef9b51a0739533f151d#519392d9-458c-551d-87bc-2b1f03d9f4b8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:771b20d74c857d850f199705e4b6b3167911cd4338702ef9b51a0739533f151d#519392d9-458c-551d-87bc-2b1f03d9f4b8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3ff99abe-8dd2-56bf-8ab8-c6364700f298",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-03T16:00:00Z",
+      "verbatim": "Interestingly, I signed up for a new speed-dating event, which is geared toward creating a more relaxed atmosphere. This new setup seems to focus on fostering genuine connections rather than just quick exchanges. I’ve realized that the traditional speed-dating format can be quite overwhelming, making it difficult to truly connect with someone in such a short time. In this relaxed environment, I'm hopeful that the pressure will be reduced, allowing for more authentic interactions. After considering various dating methods, this one feels particularly promising for meeting interesting people without the usual haste.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0dd08666fd63f610d78a07e13361fb88a77f21d6b1b0eb66133c4e1063ee8e84#3ff99abe-8dd2-56bf-8ab8-c6364700f298",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0dd08666fd63f610d78a07e13361fb88a77f21d6b1b0eb66133c4e1063ee8e84#3ff99abe-8dd2-56bf-8ab8-c6364700f298",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "b897b654-e0cd-5ada-8deb-4e722ef3d6ac",
+      "question_id": "0f54afa9-ce9a-5a64-829d-79766ab3b365",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "519392d9-458c-551d-87bc-2b1f03d9f4b8",
+      "question_id": "0f54afa9-ce9a-5a64-829d-79766ab3b365",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3ff99abe-8dd2-56bf-8ab8-c6364700f298",
+      "question_id": "0f54afa9-ce9a-5a64-829d-79766ab3b365",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

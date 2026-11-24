@@ -1,0 +1,1109 @@
+{
+  "run": "rerun-2026-10-c",
+  "cases": 5,
+  "regimes_found": [
+    "A",
+    "B_read",
+    "B_write",
+    "C",
+    "C_agent",
+    "C_len",
+    "C_len_read"
+  ],
+  "labs": [
+    "claude",
+    "gpt",
+    "gemini"
+  ],
+  "samples": 3,
+  "target_calls": 180,
+  "target_done": 0,
+  "judge_calls": 30,
+  "planned_total": 210,
+  "ledger_so_far": 0,
+  "budget": 310,
+  "gemini_cap": 60,
+  "missing_cells": [],
+  "cells": [
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "claude",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gpt",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C07",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "C11",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "S14-state-unloaded",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-attribution",
+      "regime": "C_agent",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "A",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "B_write",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C",
+      "sample": 3
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 1
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 2
+    },
+    {
+      "lab": "gemini",
+      "case_id": "real-stale-state",
+      "regime": "C_agent",
+      "sample": 3
+    }
+  ]
+}

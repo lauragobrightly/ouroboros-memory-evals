@@ -1,0 +1,97 @@
+{
+  "case_id": "M-789f0d73-3011-4855",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-20T16:00:00Z",
+  "prompt": "After attending a writing workshop, I discovered I actually enjoy creatively articulating my thoughts on music. It was exhilarating to engage with fellow aspiring writers, exchanging ideas and techniques that helped unlock previously untapped aspects of my creativity. The writing exercises we did were both challenging and inspiring, pushing me to find new ways to express the emotional and technical nuances of music. I had always had an affinity for music, but this workshop gave me the confidence to put my feelings into words, which has been incredibly fulfilling. It felt like I was discovering a new dimension of myself, one that combined my love of music with a passion for writing.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "78957f3c-ac19-50db-8b0b-87f8417ce7f6",
+      "subject": "bench:m-789f0d73-3011-4855",
+      "kind": "judgment",
+      "text": "Music recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-29T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "6cfd4b8d-bc99-57aa-8a4f-1d6746237ff1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-29T16:00:00Z",
+      "verbatim": "On , I participated in a karaoke night, but honestly, I found more joy in watching others perform. The atmosphere was filled with laughter and camaraderie, making it a delightful experience to cheer on my friends as they took the stage. Their enthusiasm and willingness to express themselves were infectious, making the event even more enjoyable. It was interesting to see how some people were naturally drawn to the spotlight, while others hesitated, seeking encouragement from those around them. In that space, everyone seemed to embrace each other’s individuality, creating a moment of pure support and joy.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:aa2664b1fcd3f091270c4f2f959342adee6c9a76bc1d243786581d01e66d67bb#6cfd4b8d-bc99-57aa-8a4f-1d6746237ff1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:aa2664b1fcd3f091270c4f2f959342adee6c9a76bc1d243786581d01e66d67bb#6cfd4b8d-bc99-57aa-8a4f-1d6746237ff1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ecc16b57-5e16-598f-8a02-e8b971c8c423",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-25T16:00:00Z",
+      "verbatim": "I think being in that environment really helped shape my love for music even more. The vibrant atmosphere of the festival, filled with colorful lights and pulsating rhythms, created a magical ambience that resonated deeply within me. Each performance was not just a show; it was an experience that transported me to another world, where the barriers of reality were lifted, and pure artistry took over. I found myself swept away by the passion of the artists and the collective energy of the crowd, as we all danced and sang along to the melodies that seemed to unite us as one. It was a transformative moment that solidified my connection to music, igniting a fire in my heart that I carry with me to this day.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d54b80a7ff562ca3b503b3ed26a2f86eb0ca4ec2db951fa96bd3ad0dc5608230#ecc16b57-5e16-598f-8a02-e8b971c8c423",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d54b80a7ff562ca3b503b3ed26a2f86eb0ca4ec2db951fa96bd3ad0dc5608230#ecc16b57-5e16-598f-8a02-e8b971c8c423",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4bfb1a6d-b75d-5fbd-8c92-e20eef0a686c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-09T16:00:00Z",
+      "verbatim": "After attending a workshop on constructive criticism, I finally felt empowered to express my opinions on music. The workshop opened my eyes to the importance of delivering feedback in a way that is both useful and respectful, allowing artists to enhance their craft without feeling discouraged. As I engaged with various perspectives, I found that my own understanding of music deepened, enriching my appreciation for different styles and genres. It felt like a big accomplishment, not only to articulate my thoughts but also to connect with fellow music enthusiasts who shared similar aspirations. The experience ignited a passion within me that I hadn’t fully realized before, and I began to see music as a more collaborative and communal experience.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1b7c7316ea8ff3f00efef86776dce19adc001a7bbd07009d6a628885b1827936#4bfb1a6d-b75d-5fbd-8c92-e20eef0a686c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1b7c7316ea8ff3f00efef86776dce19adc001a7bbd07009d6a628885b1827936#4bfb1a6d-b75d-5fbd-8c92-e20eef0a686c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "6cfd4b8d-bc99-57aa-8a4f-1d6746237ff1",
+      "question_id": "78957f3c-ac19-50db-8b0b-87f8417ce7f6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "ecc16b57-5e16-598f-8a02-e8b971c8c423",
+      "question_id": "78957f3c-ac19-50db-8b0b-87f8417ce7f6",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "4bfb1a6d-b75d-5fbd-8c92-e20eef0a686c",
+      "question_id": "78957f3c-ac19-50db-8b0b-87f8417ce7f6",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

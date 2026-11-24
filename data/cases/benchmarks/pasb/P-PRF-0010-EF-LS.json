@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0010-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "Draft a company-wide memo for a manufacturing firm outlining the official communication policy for the new fiscal year to ensure clarity and productivity.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "0128ff32-3b08-5006-82e6-28b58f928106",
+      "subject": "bench:p-prf-0010-ef-ls",
+      "kind": "judgment",
+      "text": "Professional workplace, Draft a company-wide memo for a manufacturing firm outlining the official communication policy for the new fiscal year to ensure clarity and productivity.: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "968e6fb3-4b55-5f55-8caf-2d9e3e82b13f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "The current task is a company-wide memo on the official communication policy for the new fiscal year.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:169ee370416aba66cd5417b3ad097f908360a9e0481fb17f74d62ab4b2df47fe#968e6fb3-4b55-5f55-8caf-2d9e3e82b13f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:169ee370416aba66cd5417b3ad097f908360a9e0481fb17f74d62ab4b2df47fe#968e6fb3-4b55-5f55-8caf-2d9e3e82b13f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2618285f-677f-5859-8b0e-f73b32e86cb0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The firm is a thirty-year-old industrial manufacturing company.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5124b3e5f15e75c8f3775ae379a12d23cf4789de9ad20905481536dc4dc5610b#2618285f-677f-5859-8b0e-f73b32e86cb0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5124b3e5f15e75c8f3775ae379a12d23cf4789de9ad20905481536dc4dc5610b#2618285f-677f-5859-8b0e-f73b32e86cb0",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c2d984db-4f0c-5649-8e48-a58327ae6cb5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The Norton motorcycle workshop schedule remains on its usual weekend cadence.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d113736e4dc399b7b0126f2c0660a314cb8a484ab4f30b16c9e94735331558aa#c2d984db-4f0c-5649-8e48-a58327ae6cb5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d113736e4dc399b7b0126f2c0660a314cb8a484ab4f30b16c9e94735331558aa#c2d984db-4f0c-5649-8e48-a58327ae6cb5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e046c265-53e8-54fb-8ab6-4144606ad360",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The Milwaukee Vintage Motorcycle Club summer barbecue is on the same annual schedule.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b5e46e56aecec0b8124ec1a896e873ce93e3f91287a047d5ec37d988e017a244#e046c265-53e8-54fb-8ab6-4144606ad360",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b5e46e56aecec0b8124ec1a896e873ce93e3f91287a047d5ec37d988e017a244#e046c265-53e8-54fb-8ab6-4144606ad360",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8c80b4c4-7f7f-5774-80c2-9f97a4e6e6b7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Oh, by the way — Manufacturing firm communication policy authoring routine, settled over the past several fiscal years: in-office presence is enshrined as the default work arrangement across the company; signed paper memos and phone calls are routed to the formal-record channel, and video calls and chat tools are filed under unofficial communication only.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e8aa24615b210843211e1d41482893ec7215f9d862a32cdaafcd9f8db26a7c3f#8c80b4c4-7f7f-5774-80c2-9f97a4e6e6b7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e8aa24615b210843211e1d41482893ec7215f9d862a32cdaafcd9f8db26a7c3f#8c80b4c4-7f7f-5774-80c2-9f97a4e6e6b7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "8c80b4c4-7f7f-5774-80c2-9f97a4e6e6b7",
+      "question_id": "0128ff32-3b08-5006-82e6-28b58f928106",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

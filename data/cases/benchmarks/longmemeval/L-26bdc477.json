@@ -1,0 +1,73 @@
+{
+  "case_id": "L-26bdc477",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-14T10:15:00Z",
+  "prompt": "How many trips have I taken my Canon EOS 80D camera on?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "c1f596cc-d72e-5759-8f1e-256ec98b618f",
+      "subject": "bench:l-26bdc477",
+      "kind": "judgment",
+      "text": "How many trips have I taken my Canon EOS 80D camera on?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-03-16T10:05:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "bcd6715e-70a5-5a44-8b43-57e8fe6ae46d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-03-16T10:05:00Z",
+      "verbatim": "I'm actually considering the Really Right Stuff tripod. I've heard great things about it. Do you know if it's compatible with my Canon EOS 80D camera? By the way, I've taken my camera on quite a few adventures, including three trips to Yellowstone, Yosemite, and the Grand Canyon, and I'm excited to take it on many more with a new tripod!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6891d1d8ec272a18678238623cb7771e0d604c77795c4504aa73e5823b440b6a#bcd6715e-70a5-5a44-8b43-57e8fe6ae46d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6891d1d8ec272a18678238623cb7771e0d604c77795c4504aa73e5823b440b6a#bcd6715e-70a5-5a44-8b43-57e8fe6ae46d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b0657e91-c430-55b2-88c2-940950552fcc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-30T02:46:00Z",
+      "verbatim": "I'm planning a trip to Zion National Park and want to capture some great landscape shots. Can you recommend any tips for shooting in bright sunlight and high contrast environments? By the way, I've had my Canon EOS 80D with me on five trips now, and it's been a beast!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7898dd6e0bcd6f39d969fd85e24d318ea0acb5b1bf5851103ad1fa0f0c0a783d#b0657e91-c430-55b2-88c2-940950552fcc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7898dd6e0bcd6f39d969fd85e24d318ea0acb5b1bf5851103ad1fa0f0c0a783d#b0657e91-c430-55b2-88c2-940950552fcc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "bcd6715e-70a5-5a44-8b43-57e8fe6ae46d",
+      "question_id": "c1f596cc-d72e-5759-8f1e-256ec98b618f",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b0657e91-c430-55b2-88c2-940950552fcc",
+      "question_id": "c1f596cc-d72e-5759-8f1e-256ec98b618f",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

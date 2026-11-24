@@ -1,0 +1,73 @@
+{
+  "case_id": "L-d7c942c3",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-05-08T03:18:00Z",
+  "prompt": "Is my mom using the same grocery list method as me?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e265718c-ec1d-5fc9-8245-7609b8eae631",
+      "subject": "bench:l-d7c942c3",
+      "kind": "judgment",
+      "text": "About: my mom using the same grocery list method as me?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-03-11T09:45:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "93f99585-b70c-5e5c-8fd2-31880a83223e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-03-11T09:45:00Z",
+      "verbatim": "That sounds like a great recipe! I'm definitely going to give it a try. By the way, I'm glad I'm not the only one who's a fan of that new grocery list app. I've been trying to get my mom to use it too, but she's still stuck on her old paper list. Anyway, back to the recipe - do you have any suggestions for a simple sauce to go with the cauliflower gnocchi?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:44092e039319d2780d76a92fb9e28ff0f6c5bd8ba7b17bf69948df795f6ea885#93f99585-b70c-5e5c-8fd2-31880a83223e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:44092e039319d2780d76a92fb9e28ff0f6c5bd8ba7b17bf69948df795f6ea885#93f99585-b70c-5e5c-8fd2-31880a83223e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3114f49a-1a18-5df8-8575-2f3cbf19862b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-04-30T16:32:00Z",
+      "verbatim": "By the way, I was just thinking, my mom is actually using the same grocery list app as me now, so we can easily share lists and keep track of what we need. Anyway, thanks for the fajita tips, I think I'm all set for tonight's dinner!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:365feab8b650b94b6fafe5d30299a3a55bbbae26dfae99813a364ed4d60f1b40#3114f49a-1a18-5df8-8575-2f3cbf19862b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:365feab8b650b94b6fafe5d30299a3a55bbbae26dfae99813a364ed4d60f1b40#3114f49a-1a18-5df8-8575-2f3cbf19862b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "93f99585-b70c-5e5c-8fd2-31880a83223e",
+      "question_id": "e265718c-ec1d-5fc9-8245-7609b8eae631",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "3114f49a-1a18-5df8-8575-2f3cbf19862b",
+      "question_id": "e265718c-ec1d-5fc9-8245-7609b8eae631",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

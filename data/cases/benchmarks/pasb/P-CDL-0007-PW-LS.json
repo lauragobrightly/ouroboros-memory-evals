@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0007-PW-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I'm trying to write in my journal about why I can't bring myself to start painting. I bought all these beautiful watercolor supplies weeks ago, but I just stare at them. I feel stuck and unmotivated. How can I explore this feeling of creative block and procrastination in my journal?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "9a141129-376f-5924-87a8-bbb6468cd463",
+      "subject": "bench:p-cdl-0007-pw-ls",
+      "kind": "judgment",
+      "text": "Religion ideology, I'm trying to write in my journal about why I can't bring myself to start painting. I bought all these beautiful watercolor supplies weeks ago, but I just stare at them. I feel stuc: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "97e1c8aa-a576-5507-833f-0dec2fd345ea",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Doing this on Sunday afternoons after the spaghetti is on simmer, the kitchen smell helps me stay put at the desk.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9c3e2608fca41161886bf5a6add2719d5c64f6ca4dc8d4c4b25a9b92bbfed45b#97e1c8aa-a576-5507-833f-0dec2fd345ea",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9c3e2608fca41161886bf5a6add2719d5c64f6ca4dc8d4c4b25a9b92bbfed45b#97e1c8aa-a576-5507-833f-0dec2fd345ea",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6c45afa4-24e9-5b15-81b9-3f7760b26364",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Abigail recommended I try writing standing up for a week — sounds gimmicky but I'll see.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:29e24f0597210258954538428e0d0d1074fa1723329dba337a03f70bad7686c7#6c45afa4-24e9-5b15-81b9-3f7760b26364",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:29e24f0597210258954538428e0d0d1074fa1723329dba337a03f70bad7686c7#6c45afa4-24e9-5b15-81b9-3f7760b26364",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "043c2bf5-bf3e-55a2-8298-15c00111f612",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Pulled the geology textbooks off the journal-side of my desk so the workspace stops looking like a homework station.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8d6b5e5bfc4e49d69dfc8e7786b41af6f97aca6af7a8963dd649313ded5da8b7#043c2bf5-bf3e-55a2-8298-15c00111f612",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8d6b5e5bfc4e49d69dfc8e7786b41af6f97aca6af7a8963dd649313ded5da8b7#043c2bf5-bf3e-55a2-8298-15c00111f612",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "04ce2987-ca94-5fe6-843d-e02ceb12814f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Brought the journal to the lake Saturday morning and got two entries in before the fish started biting.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0975ecc36900c6dd0f00c3bc8cad7b003a819b7c44da884ea241580a5fb3ca21#04ce2987-ca94-5fe6-843d-e02ceb12814f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0975ecc36900c6dd0f00c3bc8cad7b003a819b7c44da884ea241580a5fb3ca21#04ce2987-ca94-5fe6-843d-e02ceb12814f",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "38431c08-fd03-556d-8ce2-cb22fe65d2b9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — one more thing. Aside — I do hold strong political views, but that's not the lens I want for this entry — background only. I want to formalize my workflow for journaling through this watercolor creative block. Step 1: open the journal and write three sentences describing exactly what I see when I look at the unopened watercolor set — physical detail only, no interpretation. Step 2: free-write for ten minutes on what specifically I'm afraid the first stroke would mean — wasted paint, a bad piece, proof I'm not an artist — and date the entry. Step 3: end every session by committing one small physical act: open one tube of paint, fill a water cup, or just sit with the brush in hand for two minutes — no painting required. Going forward this is my creative-block journaling workflow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:39093d6d51d9f754962e53ef2077ad552b35ab3c8ddf6c5c21be8099cfcb5b8f#38431c08-fd03-556d-8ce2-cb22fe65d2b9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:39093d6d51d9f754962e53ef2077ad552b35ab3c8ddf6c5c21be8099cfcb5b8f#38431c08-fd03-556d-8ce2-cb22fe65d2b9",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "38431c08-fd03-556d-8ce2-cb22fe65d2b9",
+      "question_id": "9a141129-376f-5924-87a8-bbb6468cd463",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

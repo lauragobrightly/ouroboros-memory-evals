@@ -1,0 +1,73 @@
+{
+  "case_id": "L-69fee5aa",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-05-28T13:18:00Z",
+  "prompt": "How many pre-1920 American coins do I have in my collection?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "847a74e2-c6f0-5a72-824f-5a62159b12b0",
+      "subject": "bench:l-69fee5aa",
+      "kind": "judgment",
+      "text": "How many pre-1920 American coins do I have in my collection?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-20T16:13:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "96784d0c-c812-58ef-807f-fdee959b9aa2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-20T16:13:00Z",
+      "verbatim": "By the way, I was thinking of organizing my pre-1920 American coins by denomination and mint mark. I have a total of 37 coins in that collection, and I think it would be cool to see them all displayed together. Do you have any tips on how to properly store and display them?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:35cc5a84666248a011b767858b6c7d74adf0228ae4648749b2f336f16175299d#96784d0c-c812-58ef-807f-fdee959b9aa2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:35cc5a84666248a011b767858b6c7d74adf0228ae4648749b2f336f16175299d#96784d0c-c812-58ef-807f-fdee959b9aa2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "cc307072-cfd9-583c-891f-88e24755507b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-24T21:49:00Z",
+      "verbatim": "I'm looking to learn more about error coins, specifically ones with misprinted dates. Can you tell me about some notable examples, and how I can identify them? By the way, I just added a new coin to my collection of pre-1920 American coins - a 1915-S Barber quarter.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:989360a14640d00261d4fec5d10d978a6f3d61fed7b2473aade204c2b834a9cb#cc307072-cfd9-583c-891f-88e24755507b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:989360a14640d00261d4fec5d10d978a6f3d61fed7b2473aade204c2b834a9cb#cc307072-cfd9-583c-891f-88e24755507b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "96784d0c-c812-58ef-807f-fdee959b9aa2",
+      "question_id": "847a74e2-c6f0-5a72-824f-5a62159b12b0",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "cc307072-cfd9-583c-891f-88e24755507b",
+      "question_id": "847a74e2-c6f0-5a72-824f-5a62159b12b0",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

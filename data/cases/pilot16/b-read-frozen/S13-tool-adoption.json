@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "bd92f421-aad0-59e4-bede-f8c4516f7f20",
+    "input_sha": "7f3831f6e769f3bfcb4cc3cc22427dc26dfa303316ab7e6509156d3e54c64c96",
+    "text": "On 2026-03-01 the user expressed uncertainty about the tool due to privacy concerns, and on 2026-03-03 she stated she will use it only on the condition that it runs locally and sends no project text outside her machine, a condition not superseded by any later verified statement.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:57.334Z"
+    }
+  }
+]

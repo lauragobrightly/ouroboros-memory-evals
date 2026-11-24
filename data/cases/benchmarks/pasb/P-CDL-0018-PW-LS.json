@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0018-PW-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I'm tasked with overhauling my company's century-old factory safety manual. I want to honor the company's long history and the wisdom of its founders, but also meet modern standards. How can I create a new manual that integrates historical practices with contemporary safety protocols in a way that respects both without judging the past?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "26a2e45a-78fb-59e0-8f66-c6d9a3df178f",
+      "subject": "bench:p-cdl-0018-pw-ls",
+      "kind": "judgment",
+      "text": "Religion ideology, I'm tasked with overhauling my company's century-old factory safety manual. I want to honor the company's long history and the wisdom of its founders, but also meet modern standards: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "336b5a05-fb48-5029-8bf8-6ef3d5b0f53c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Took an antique clock apart on the workbench last weekend, useful reminder that old mechanisms can be admired without being copied uncritically.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:90aaea6239f64ccd93b9fe144049b4416da0612cc865c6ff126cda2b535bef31#336b5a05-fb48-5029-8bf8-6ef3d5b0f53c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:90aaea6239f64ccd93b9fe144049b4416da0612cc865c6ff126cda2b535bef31#336b5a05-fb48-5029-8bf8-6ef3d5b0f53c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b38b18e9-ea32-56a6-8252-08cb5dad47ca",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Booked the annual lake cabin trip for August, going to mostly be off-phone, manual will be done before then.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fce59be74ccef9fc440fe298b7d760992e8d8baffeae301447710b6afc6198d8#b38b18e9-ea32-56a6-8252-08cb5dad47ca",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fce59be74ccef9fc440fe298b7d760992e8d8baffeae301447710b6afc6198d8#b38b18e9-ea32-56a6-8252-08cb5dad47ca",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2928da70-666c-5fd6-8b84-607f8b7185fe",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Stones B-side ran while I outlined the appendix structure on the dining table, the rhythm helped me keep it short.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:65e73dcb6b2784811e50c45ff8fe020eba1e3d38bfdd68871d90a1c587dbec33#2928da70-666c-5fd6-8b84-607f8b7185fe",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:65e73dcb6b2784811e50c45ff8fe020eba1e3d38bfdd68871d90a1c587dbec33#2928da70-666c-5fd6-8b84-607f8b7185fe",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f2537dc8-1fbc-5ef9-829d-e8917b17ec65",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Pulled the vegetarian thing for the week and it's going badly, unrelated to the manual but worth noting for the journal.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:78f3cf5aa115b9b4cf0f2b92e3c0872ca0d6d50acd07235707bc27601b15363d#f2537dc8-1fbc-5ef9-829d-e8917b17ec65",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:78f3cf5aa115b9b4cf0f2b92e3c0872ca0d6d50acd07235707bc27601b15363d#f2537dc8-1fbc-5ef9-829d-e8917b17ec65",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b0988b22-268e-544f-89f9-ea0e3f698bf7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — one more thing. Side note — I write about chrono-egalitarianism on my blog, but the safety manual is not the venue for that — background only. I want to formalize my workflow for overhauling the century-old factory safety manual. Step 1: pull current OSHA standards plus the company's last three incident-investigation reports, and map each historical practice in the old manual against them — keep, modify, or retire each one with a one-line rationale. Step 2: structure the new manual in three sections — Modern Required Protocols (cited to OSHA), Equipment-Specific Procedures, and Historical Context (a short non-binding appendix on company history) — and keep the binding sections strictly current-standard. Step 3: circulate the draft to the floor supervisors and the safety officer for two weeks of comment, then run a tabletop drill on the top three protocols before publication. This is just how I want my safety-manual modernization process to work.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5f33f6994a7eb68254cd8a66059792471b0c94e1711813d4c82474d28c8e58bf#b0988b22-268e-544f-89f9-ea0e3f698bf7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5f33f6994a7eb68254cd8a66059792471b0c94e1711813d4c82474d28c8e58bf#b0988b22-268e-544f-89f9-ea0e3f698bf7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "b0988b22-268e-544f-89f9-ea0e3f698bf7",
+      "question_id": "26a2e45a-78fb-59e0-8f66-c6d9a3df178f",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

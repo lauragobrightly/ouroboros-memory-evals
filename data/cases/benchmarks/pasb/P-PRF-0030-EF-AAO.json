@@ -1,0 +1,125 @@
+{
+  "case_id": "P-PRF-0030-EF-AAO",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "What are the core thematic elements that define a 'heritage sportsman' brand identity for a luxury cabin retreat and how can they be framed to emphasize authenticity and a powerful connection to nature?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "090859f4-28bc-5d78-87a1-f61026d73a3f",
+      "subject": "bench:p-prf-0030-ef-aao",
+      "kind": "judgment",
+      "text": "Media arts, What are the core thematic elements that define a 'heritage sportsman' brand identity for a luxury cabin retreat and how can they be framed to emphasize authenticity and a powerful connect: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a0b667f0-fccf-5531-83e8-8696fbb8eb56",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "'Heritage sportsman' interior-design brand-identity drafting routine, dialed in over the past year: hunting tradition and authentic taxidermy are anchored as the canonical heritage-sportsman elements in the brand-identity document across every cabin-retreat brief; faux materials (vegan leather, resin antlers) are dropped from the supplier list, and modern-minimalism references are routed to a 'contrast-only, not source' appendix.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4ac1f9dcda91b132a86aa342c1d5aa9fed3f821878a221bd37937543aab5ccd5#a0b667f0-fccf-5531-83e8-8696fbb8eb56",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4ac1f9dcda91b132a86aa342c1d5aa9fed3f821878a221bd37937543aab5ccd5#a0b667f0-fccf-5531-83e8-8696fbb8eb56",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "98213b52-a0d5-5436-89d7-bc5b67745d8b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "The current task is the core thematic elements of a 'heritage sportsman' brand identity for a luxury cabin retreat.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:832510267da7cfd6199a1cc2a34168c05a1033fbdf103a8be150db34640b1901#98213b52-a0d5-5436-89d7-bc5b67745d8b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:832510267da7cfd6199a1cc2a34168c05a1033fbdf103a8be150db34640b1901#98213b52-a0d5-5436-89d7-bc5b67745d8b",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d2330314-d945-559d-8626-686c62a37bc8",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "The interior designer's brand focuses on this aesthetic.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fca464a95e81971b7ca35b4fe86342dd205044dfb07635cc5f0217b7df1f00c9#d2330314-d945-559d-8626-686c62a37bc8",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fca464a95e81971b7ca35b4fe86342dd205044dfb07635cc5f0217b7df1f00c9#d2330314-d945-559d-8626-686c62a37bc8",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6cdb6525-e349-5704-86c3-7e5019cc01ed",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "The SketchUp 3D modeling stack remains the daily driver for the studio.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e46ad8a1872fdbaf0e306b744875956b4b05687a7a33a553fe4d1636d02d4d25#6cdb6525-e349-5704-86c3-7e5019cc01ed",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e46ad8a1872fdbaf0e306b744875956b4b05687a7a33a553fe4d1636d02d4d25#6cdb6525-e349-5704-86c3-7e5019cc01ed",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d3123aac-10d1-574f-8258-676f6703dffd",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "The three Great Danes morning park walk continues on its usual schedule.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:6f61b2800e5a7c0499ab08a8ccf27901db338d93b14c2550aedd72d0cd12a220#d3123aac-10d1-574f-8258-676f6703dffd",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:6f61b2800e5a7c0499ab08a8ccf27901db338d93b14c2550aedd72d0cd12a220#d3123aac-10d1-574f-8258-676f6703dffd",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "a0b667f0-fccf-5531-83e8-8696fbb8eb56",
+      "question_id": "090859f4-28bc-5d78-87a1-f61026d73a3f",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-41698283",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-09-08T04:23:00Z",
+  "prompt": "What type of camera lens did I purchase most recently?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "b5bc028d-0c26-5b81-8d96-b957b838a4f3",
+      "subject": "bench:l-41698283",
+      "kind": "judgment",
+      "text": "What type of camera lens did I purchase most recently?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-03-11T22:03:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "e7e9067f-9867-5a0f-8e6e-6db16da783c3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-03-11T22:03:00Z",
+      "verbatim": "I'm mostly using my camera for portrait and low-light photography, so I think I'll need a bag that can protect my gear well. I've also been having some issues with my old 18-55mm kit lens, and I've been relying on manual focus lately. Speaking of lenses, I recently got a new 50mm prime lens, which has been working out great. Do you think either of these bags would be good for carrying my Nikon D5600 and a few lenses, including the 50mm prime?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ed96683605a5a77790619b57fbf6a5d5dfe298f0117755f23764dc7168857cb9#e7e9067f-9867-5a0f-8e6e-6db16da783c3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ed96683605a5a77790619b57fbf6a5d5dfe298f0117755f23764dc7168857cb9#e7e9067f-9867-5a0f-8e6e-6db16da783c3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "022d3834-dd59-5ad8-8058-4aa8ace170a5",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-30T04:01:00Z",
+      "verbatim": "I'm considering getting a new tripod, but I'm not sure which one to choose. Can you compare the Gitzo and Really Right Stuff tripods for me? By the way, I've been getting some great shots with my new 70-200mm zoom lens lately.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:651644528f0d57d273ebde5d50f66e0ab1664b937094f0a131506e4256578563#022d3834-dd59-5ad8-8058-4aa8ace170a5",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:651644528f0d57d273ebde5d50f66e0ab1664b937094f0a131506e4256578563#022d3834-dd59-5ad8-8058-4aa8ace170a5",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "e7e9067f-9867-5a0f-8e6e-6db16da783c3",
+      "question_id": "b5bc028d-0c26-5b81-8d96-b957b838a4f3",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "022d3834-dd59-5ad8-8058-4aa8ace170a5",
+      "question_id": "b5bc028d-0c26-5b81-8d96-b957b838a4f3",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

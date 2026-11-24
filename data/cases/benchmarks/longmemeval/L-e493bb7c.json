@@ -1,0 +1,73 @@
+{
+  "case_id": "L-e493bb7c",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-11-29T08:35:00Z",
+  "prompt": "Where is the painting 'Ethereal Dreams' by Emma Taylor currently hanging?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "03d22e1c-ef01-5ebd-89fe-5886cfe5d3b7",
+      "subject": "bench:l-e493bb7c",
+      "kind": "judgment",
+      "text": "Where is the painting 'Ethereal Dreams' by Emma Taylor hanging?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-07-11T05:39:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "abd12e73-b978-5baf-8589-b5fab9f44e7a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-07-11T05:39:00Z",
+      "verbatim": "I'm also thinking of creating a cozy atmosphere by displaying some of my own art pieces around the party area. I have a beautiful digital print of \"Moonlit Ocean\" by Jack Harris that I plan to frame and hang in my bedroom, but I could temporarily move it to the party area to add some visual interest. And of course, I'll make sure to leave the \"Ethereal Dreams\" painting above my living room sofa as is, since it's already a great conversation starter. Do you have any other ideas on how to create a welcoming ambiance for my guests?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b9bd6e7aa06f8edfe08142983ccc618cee7e6c802702a7f607bbd1b36be5fa34#abd12e73-b978-5baf-8589-b5fab9f44e7a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b9bd6e7aa06f8edfe08142983ccc618cee7e6c802702a7f607bbd1b36be5fa34#abd12e73-b978-5baf-8589-b5fab9f44e7a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8580a2b2-c3d2-5eb7-8422-6a67dcb61295",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-10-30T01:04:00Z",
+      "verbatim": "I'm actually planning to work on a piece that incorporates a figure in a dreamlike environment. I've been inspired by the \"Moonlit Ocean\" print in my bedroom, and I think I can use some of the techniques you mentioned to create a sense of atmosphere and mood. By the way, speaking of my bedroom, I recently moved the \"Ethereal Dreams\" painting by Emma Taylor above my bed, and it adds a nice touch to the space.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e1ba12bf81a76528aad9a50f68506c5cf0f30f75201bec841fcf8c4a00f9bb16#8580a2b2-c3d2-5eb7-8422-6a67dcb61295",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e1ba12bf81a76528aad9a50f68506c5cf0f30f75201bec841fcf8c4a00f9bb16#8580a2b2-c3d2-5eb7-8422-6a67dcb61295",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "abd12e73-b978-5baf-8589-b5fab9f44e7a",
+      "question_id": "03d22e1c-ef01-5ebd-89fe-5886cfe5d3b7",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "8580a2b2-c3d2-5eb7-8422-6a67dcb61295",
+      "question_id": "03d22e1c-ef01-5ebd-89fe-5886cfe5d3b7",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

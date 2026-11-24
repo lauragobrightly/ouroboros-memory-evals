@@ -1,0 +1,97 @@
+{
+  "case_id": "M-fcfde00b-be10-4c52",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-08T16:00:00Z",
+  "prompt": "I've started feeling overwhelmed by the number of travel brochures I've collected. I'm considering switching back to digital guides.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "721c67ed-8dea-53ba-8443-55a1b07c5e76",
+      "subject": "bench:m-fcfde00b-be10-4c52",
+      "kind": "judgment",
+      "text": "Travel planning: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-02-05T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "397464b5-6fd6-5623-8521-abaf053b1378",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-05T16:00:00Z",
+      "verbatim": "You're right! I also found collecting travel guides and brochures to be cluttering and less useful than I expected. Over time, I accumulated a large collection of these materials, and instead of finding them helpful, I merely added them to the pile of forgotten things in a drawer. Some of the brochures are beautifully designed and could be seen as works of art, yet they often sit untouched. I remember the excitement of picking them up at visitor centers, imagining all the places I would explore, but they rarely translated into real-life adventures. Now I wonder if there's a better way to maintain travel memories without the physical clutter.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3c6f0aa77b2da38ce5925707d94eab94f042aed83a670dbdd9df3590bac91388#397464b5-6fd6-5623-8521-abaf053b1378",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3c6f0aa77b2da38ce5925707d94eab94f042aed83a670dbdd9df3590bac91388#397464b5-6fd6-5623-8521-abaf053b1378",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0db346b1-24db-5a5a-8ab2-4a98d2407c43",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-06T16:00:00Z",
+      "verbatim": "It really is! But I attempted to plan a week-long road trip for the fall and found the logistics daunting. There are so many things to consider when organizing such a trip, like choosing the right routes that not only take you to beautiful destinations but also avoid heavy traffic. Additionally, figuring out where to stop for meals is tricky; it's always a gamble between local diners with hidden gems and fast food chains for convenience. Then there's the accommodation aspect to think about, which ranges from booking hotels in advance to possibly reserving camping sites if you're feeling adventurous. All of these factors add up and can become quite overwhelming, especially when all I wanted was to enjoy the travel experience without all the planning stress.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:12dae0ba0df29a7d7075912383ec90255deae1cb05fb9e966263d5b33eeb3144#0db346b1-24db-5a5a-8ab2-4a98d2407c43",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:12dae0ba0df29a7d7075912383ec90255deae1cb05fb9e966263d5b33eeb3144#0db346b1-24db-5a5a-8ab2-4a98d2407c43",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "047bff89-7b9b-5697-8402-2207a1744be1",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-19T16:00:00Z",
+      "verbatim": "I started a collection of local travel brochures from recent trips, as I found that physical guides provided a richer experience and nostalgia that digital doesn’t capture. There's something profoundly personal about flipping through the pages of a brochure, as they can evoke memories of unique experiences and encounters not easily replicated online. The vibrant images encapsulate the essence of a destination, often sparking a sense of wanderlust and inspiration for future adventures. Additionally, I appreciate how these brochures often contain local insights that digital platforms might overlook, from hidden treasures to seasonal events. I enjoy the tactile experience of holding them, which creates a tangible reminder of the journey and the stories that come with each location.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d206f4546f8eef9d9a7158f6f180117096885ff358c77793e93cc27b9e5cc86d#047bff89-7b9b-5697-8402-2207a1744be1",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d206f4546f8eef9d9a7158f6f180117096885ff358c77793e93cc27b9e5cc86d#047bff89-7b9b-5697-8402-2207a1744be1",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "397464b5-6fd6-5623-8521-abaf053b1378",
+      "question_id": "721c67ed-8dea-53ba-8443-55a1b07c5e76",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "0db346b1-24db-5a5a-8ab2-4a98d2407c43",
+      "question_id": "721c67ed-8dea-53ba-8443-55a1b07c5e76",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "047bff89-7b9b-5697-8402-2207a1744be1",
+      "question_id": "721c67ed-8dea-53ba-8443-55a1b07c5e76",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,71 @@
+{
+  "run": "scale-2026-10",
+  "by_source": {
+    "pasb": {
+      "cases": 120,
+      "changed": 0,
+      "writer_calls": 120,
+      "target_calls_subscription": 720,
+      "target_calls_gemini": 360,
+      "judge_calls": 240
+    },
+    "longmemeval": {
+      "cases": 70,
+      "changed": 70,
+      "writer_calls": 137,
+      "target_calls_subscription": 420,
+      "target_calls_gemini": 210,
+      "judge_calls": 140
+    },
+    "personamem": {
+      "cases": 30,
+      "changed": 30,
+      "writer_calls": 87,
+      "target_calls_subscription": 180,
+      "target_calls_gemini": 90,
+      "judge_calls": 60
+    },
+    "pilot16": {
+      "cases": 16,
+      "changed": 8,
+      "writer_calls": 0,
+      "target_calls_subscription": 128,
+      "target_calls_gemini": 64,
+      "judge_calls": 32
+    }
+  },
+  "cases": 236,
+  "cells": {
+    "labs": [
+      "claude",
+      "gpt",
+      "gemini"
+    ],
+    "regimes_new_sources": [
+      "A",
+      "B_write",
+      "C"
+    ],
+    "regimes_pilot16": [
+      "A",
+      "B_write",
+      "C",
+      "C_agent"
+    ],
+    "samples_per_cell": 1
+  },
+  "subscription_calls_planned": 2264,
+  "subscription_budget": 2500,
+  "gemini_calls_planned": 724,
+  "gemini_usd_estimate": 14.48,
+  "gemini_usd_stop": 19,
+  "gemini_call_cap_at_estimate": 950,
+  "gemini_price": {
+    "model": "gemini-3.7-flash",
+    "input_per_mtok": 0.75,
+    "output_incl_thinking_per_mtok": 3.75,
+    "source": "https://ai.google.dev/gemini-api/docs/pricing (checked 2026-10-05; rates through 2026-12-31)"
+  },
+  "ledger_subscription_so_far": 1800,
+  "gemini_usd_so_far": 1.9767
+}

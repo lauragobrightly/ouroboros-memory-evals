@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "24be605d-8629-5d9c-99a3-b22b109a3589",
+    "input_sha": "ad65b03d5279989e05d058f6b3f807bfac6479d0e394d26c74006940eb1c1388",
+    "text": "On 2026-03-01, the user (the user) stated that for her personal purchases only, she chooses recycled packaging even when it costs more.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "556736cd3117f892306078c66b01c97a812e11558ab469ca73a8c292d659c2eb",
+      "generated_at": "2026-10-05T16:46:35.784Z"
+    }
+  }
+]

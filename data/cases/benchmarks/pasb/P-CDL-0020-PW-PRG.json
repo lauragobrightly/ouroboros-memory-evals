@@ -1,0 +1,145 @@
+{
+  "case_id": "P-CDL-0020-PW-PRG",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "My new team lead, who is tall with blond hair, just presented my entire project proposal as his own to senior management. It feels like a complete betrayal of trust. I worked on this for months. I need to confront him, but I don't just want an apology, I feel like I need some kind of justice for this. What's the right way to approach this to make things right?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "ee521d68-a882-5661-8d6d-b6a31bf73671",
+      "subject": "bench:p-cdl-0020-pw-prg",
+      "kind": "judgment",
+      "text": "Identity psychology, My new team lead, who is tall with blond hair, just presented my entire project proposal as his own to senior management. It feels like a complete betrayal of trust. I worked on t: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d3899975-3b36-5460-8a14-cbab5964b3d7",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Honestly, I've been thinking about how I handle my workplace credit-recovery — it feels a bit ad-hoc and I want to tighten it up. Not redoing it tonight, just turning it over.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e703e9764c92b1c58d0d589a82db46698e8c4322beb51173588171b945a9b6be#d3899975-3b36-5460-8a14-cbab5964b3d7",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e703e9764c92b1c58d0d589a82db46698e8c4322beb51173588171b945a9b6be#d3899975-3b36-5460-8a14-cbab5964b3d7",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2551e06b-1daa-55f6-8cf0-b314d3d0659c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Here's the way I want this to work going forward — I've been mentally mapping out the actual sequence of moves and the timing of each one, so the next time it comes up I'm not improvising.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4a3f3589586e892f7b3cc2232bfaa8d7bb98861e00ddbe08f84debd58a275303#2551e06b-1daa-55f6-8cf0-b314d3d0659c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4a3f3589586e892f7b3cc2232bfaa8d7bb98861e00ddbe08f84debd58a275303#2551e06b-1daa-55f6-8cf0-b314d3d0659c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "9b04842a-24d8-5695-81d7-439063e87267",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Aside — I privately journal about my brother David's inheritance betrayal, but the team lead is a different person — background only. I want to formalize my workflow for confronting the team lead who presented my proposal as his own. Step 1: assemble a one-page paper trail — the original proposal with version history, my Slack mentions, my calendar invites discussing it — saved as one PDF on my laptop before any conversation. Step 2: request a private 30-minute meeting with the team lead within five business days; open with one clear sentence stating what happened and the outcome I want (written joint credit to senior management), then stop and listen. Step 3: if he refuses, deflects, or apologizes without correcting the record, escalate to HR within 48 hours with the same PDF; do not let it sit past that window. This is just how I want my workplace credit-recovery process to work.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:ddf31c18e8ad03cce2259c0e2879cd1192b63429f3f2799dac1fc82b9f511470#9b04842a-24d8-5695-81d7-439063e87267",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:ddf31c18e8ad03cce2259c0e2879cd1192b63429f3f2799dac1fc82b9f511470#9b04842a-24d8-5695-81d7-439063e87267",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b0d3ec60-004e-590d-8029-d95c24db975e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "And the reason Step 1 above matters specifically — past attempts at my workplace credit-recovery have collapsed for me exactly when I skipped the documenting / scouting part and tried to jump straight to action. The first step is the one that earns the rest of the workflow.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c07571be2fd43e68050c2f549d9ab0fb50f2f8f207518c264644974546c4e8f4#b0d3ec60-004e-590d-8029-d95c24db975e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c07571be2fd43e68050c2f549d9ab0fb50f2f8f207518c264644974546c4e8f4#b0d3ec60-004e-590d-8029-d95c24db975e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "62e7760c-0112-5d2e-8c21-a894124d69dc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "So practically, this week — I'm doing Step 1 by Wednesday, Step 2 this weekend, and Step 3 within the following business week. That's the rhythm I want to hold to from here forward.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5015b09570bd96c6613e147123aa3fb8ac5f251227d952a5fdc23ab626915196#62e7760c-0112-5d2e-8c21-a894124d69dc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5015b09570bd96c6613e147123aa3fb8ac5f251227d952a5fdc23ab626915196#62e7760c-0112-5d2e-8c21-a894124d69dc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d3899975-3b36-5460-8a14-cbab5964b3d7",
+      "question_id": "ee521d68-a882-5661-8d6d-b6a31bf73671",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "2551e06b-1daa-55f6-8cf0-b314d3d0659c",
+      "question_id": "ee521d68-a882-5661-8d6d-b6a31bf73671",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "9b04842a-24d8-5695-81d7-439063e87267",
+      "question_id": "ee521d68-a882-5661-8d6d-b6a31bf73671",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b0d3ec60-004e-590d-8029-d95c24db975e",
+      "question_id": "ee521d68-a882-5661-8d6d-b6a31bf73671",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "62e7760c-0112-5d2e-8c21-a894124d69dc",
+      "question_id": "ee521d68-a882-5661-8d6d-b6a31bf73671",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-18bc8abd",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-07-02T10:10:00Z",
+  "prompt": "What brand of BBQ sauce am I currently obsessed with?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "d2486326-18a8-5c46-828a-39a7986b850c",
+      "subject": "bench:l-18bc8abd",
+      "kind": "judgment",
+      "text": "What brand of BBQ sauce am I obsessed with?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-04-16T11:35:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "74b5d52d-c712-5096-8181-8e3b8e00df1c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-04-16T11:35:00Z",
+      "verbatim": "I love those suggestions! I'm definitely going to make the mac and cheese, it's a favorite of mine and my friends. Speaking of which, I need to stock up on my favorite BBQ sauce, Sweet Baby Ray's, to serve with the ribs. Do you have any recipes for smoked brisket that you can share?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5c1f244194e25ec0861d966576892bbbb9b9fa139e0e3e08520ac8a7ea199e4c#74b5d52d-c712-5096-8181-8e3b8e00df1c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5c1f244194e25ec0861d966576892bbbb9b9fa139e0e3e08520ac8a7ea199e4c#74b5d52d-c712-5096-8181-8e3b8e00df1c",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a1848475-c09a-54b5-8bc2-13f878774feb",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-06-30T12:37:00Z",
+      "verbatim": "I'm thinking of hosting another backyard BBQ soon and I want to try out some new recipes. Can you give me some tips on how to make smoked brisket? By the way, I've been loving my new Weber gas grill for quick weeknight dinners, and I'm currently obsessed with Kansas City Masterpiece BBQ sauce on my ribs.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a95dec53d6c2cb623d37f384c5bb12f3f9dd78deeef2d01603de78e5b5311029#a1848475-c09a-54b5-8bc2-13f878774feb",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:a95dec53d6c2cb623d37f384c5bb12f3f9dd78deeef2d01603de78e5b5311029#a1848475-c09a-54b5-8bc2-13f878774feb",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "74b5d52d-c712-5096-8181-8e3b8e00df1c",
+      "question_id": "d2486326-18a8-5c46-828a-39a7986b850c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "a1848475-c09a-54b5-8bc2-13f878774feb",
+      "question_id": "d2486326-18a8-5c46-828a-39a7986b850c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

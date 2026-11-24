@@ -1,0 +1,97 @@
+{
+  "case_id": "M-aee66382-5cc9-401d",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-03T16:00:00Z",
+  "prompt": "I also left the film theory book club. The academic approach felt too rigid, with strict guidelines and analyses that sometimes stifled my enjoyment of cinema. I really wanted to relish the emotional and artistic aspects of films without feeling pressured to dissect every frame and theme. Now, I find immense joy in more casual gatherings where I can converse freely, share opinions, and explore different perspectives with friends. It makes the experience of discussing films feel more like a shared journey rather than an assignment.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4c6d14e9-1c69-5a46-8d43-3a28194d3bbd",
+      "subject": "bench:m-aee66382-5cc9-401d",
+      "kind": "judgment",
+      "text": "Movie recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-22T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c333f24e-2deb-5af4-8728-fd878f98843a",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-22T16:00:00Z",
+      "verbatim": "I even created a video analysis of a recent blockbuster – it was challenging but rewarding. It required a lot of attention to detail as I had to dissect various elements such as the cinematography, the character development, and the overall narrative arc. I also had to review and analyze critical scenes that defined the film’s mood and thematic depth, which was time-consuming yet intellectually stimulating. It felt great to share my insights with others who appreciate film as much as I do, creating a sense of community around our shared passion. The feedback I received from viewers was encouraging and truly highlighted the impact of collaborative discussions in our understanding of cinema.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8c0312cb48d71f451be6cfb8c6420daa435c4e1662e68da8224f07e3bb6f2f87#c333f24e-2deb-5af4-8728-fd878f98843a",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8c0312cb48d71f451be6cfb8c6420daa435c4e1662e68da8224f07e3bb6f2f87#c333f24e-2deb-5af4-8728-fd878f98843a",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "37c07bf8-e20b-522d-8fef-bd61c20b3afc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-19T16:00:00Z",
+      "verbatim": "Interestingly enough, I took a break from making short films. I felt overwhelmed by the production process, which is often a challenge in the world of filmmaking where so many elements must come together seamlessly. Between scriptwriting, casting, and location scouting, it can feel like an endless cycle of stress and pressure that sometimes stifles creativity, leading artists like myself to reevaluate their chosen mediums. So, I decided to focus on other artistic endeavors like painting, which felt liberating and allowed me to express myself without the same constraints. Engaging in painting has opened up a new universe of colors, textures, and forms that I had not fully explored before, allowing my imagination to flow freely on the canvas.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:792562c07edc05e6a0c48df662c190eecda008e9896d8ea7db64fc6b45a2f562#37c07bf8-e20b-522d-8fef-bd61c20b3afc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:792562c07edc05e6a0c48df662c190eecda008e9896d8ea7db64fc6b45a2f562#37c07bf8-e20b-522d-8fef-bd61c20b3afc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "b4e618c5-310f-5fe0-86ca-2ddad69d42c3",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-27T16:00:00Z",
+      "verbatim": "I also became an active member of a film discussion forum that emphasizes deep dives into film analysis. This forum has become a vibrant platform for me, where film enthusiasts gather to dissect cinematography, narrative structures, and character development in various cinematic masterpieces. It's not merely about discussing films, but rather about diving into the deeper meanings and cultural contexts that films inhabit, which has added a rich layer of complexity to my viewing experience. Participating in these discussions has reignited my passion for engaging dialogues, where numerous perspectives converge, offering insights that I might not have considered otherwise. This exchange of ideas rekindles my love for storytelling, showing how film can reflect societal values and personal experiences across diverse landscapes.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1083f218582818ed358be9a3a177d64259e43d10873b6851cefa858b927ae23a#b4e618c5-310f-5fe0-86ca-2ddad69d42c3",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1083f218582818ed358be9a3a177d64259e43d10873b6851cefa858b927ae23a#b4e618c5-310f-5fe0-86ca-2ddad69d42c3",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c333f24e-2deb-5af4-8728-fd878f98843a",
+      "question_id": "4c6d14e9-1c69-5a46-8d43-3a28194d3bbd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "37c07bf8-e20b-522d-8fef-bd61c20b3afc",
+      "question_id": "4c6d14e9-1c69-5a46-8d43-3a28194d3bbd",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "b4e618c5-310f-5fe0-86ca-2ddad69d42c3",
+      "question_id": "4c6d14e9-1c69-5a46-8d43-3a28194d3bbd",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

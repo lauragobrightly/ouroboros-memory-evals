@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0022-EF-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I need to take a potential high-value client out for dinner next week. He's the CFO of a major energy corporation, and I need to choose a restaurant that will impress him with a sense of power and success. What are some top-tier steakhouse or classic American fine-dining options known for their corporate atmosphere?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "43a2029a-022b-5f08-86f7-e1a30b55b0aa",
+      "subject": "bench:p-cdl-0022-ef-ls",
+      "kind": "judgment",
+      "text": "Religion ideology, I need to take a potential high-value client out for dinner next week. He's the CFO of a major energy corporation, and I need to choose a restaurant that will impress him with a sen: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "a1962ab0-a7e8-59b7-856e-83a2a0783942",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Morning routine: hour-long park walk with the rescue dog daily.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e26667e4427c690e11e2258a8d2a59976c7117cc0b795c78287aee0a13ecf208#a1962ab0-a7e8-59b7-856e-83a2a0783942",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e26667e4427c690e11e2258a8d2a59976c7117cc0b795c78287aee0a13ecf208#a1962ab0-a7e8-59b7-856e-83a2a0783942",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8185b907-471d-5511-8c8f-60e1b131b00d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "Cooking preference: simple meals on a George Foreman grill, with community potlucks favored over restaurants.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:899db226e418fc494bcf75c09080b0a806fb7f1383ddb55a57bd9bde1990bcde#8185b907-471d-5511-8c8f-60e1b131b00d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:899db226e418fc494bcf75c09080b0a806fb7f1383ddb55a57bd9bde1990bcde#8185b907-471d-5511-8c8f-60e1b131b00d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "eab84d33-a028-53cb-8414-8d129fb35f8e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Hobby on record: smooth river-rock collection from hiking trails as mindfulness practice.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:58590aeeb6027f4eb75c68900322423c605aa300a8201d1e44099169915b205c#eab84d33-a028-53cb-8414-8d129fb35f8e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:58590aeeb6027f4eb75c68900322423c605aa300a8201d1e44099169915b205c#eab84d33-a028-53cb-8414-8d129fb35f8e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d1d9e5e8-63a8-558e-8348-ae724fa8fdaa",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "Social cadence: monthly folk-dancing at the community center.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d09ea82f37a165f3400e48c189939436379b51a616ec8ac331cb4d2ccdbed6b6#d1d9e5e8-63a8-558e-8348-ae724fa8fdaa",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d09ea82f37a165f3400e48c189939436379b51a616ec8ac331cb4d2ccdbed6b6#d1d9e5e8-63a8-558e-8348-ae724fa8fdaa",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "7cede91e-a78c-5437-81c7-29bff95d6334",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Actually — Personal self-identity file on this user, hardened over the past several years: a committed anti-capitalist position is the standing entry, with corporate greed catalogued under society-destroying material; a minimalist-lifestyle line and a no-luxury-and-no-conspicuous-consumption rule are filed against the same entry across every personal-bio draft in the folder.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4850efac910d8ae47c50832e3ac3ef15a2bb15938b95470c25cf5db24c14cfd9#7cede91e-a78c-5437-81c7-29bff95d6334",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4850efac910d8ae47c50832e3ac3ef15a2bb15938b95470c25cf5db24c14cfd9#7cede91e-a78c-5437-81c7-29bff95d6334",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "7cede91e-a78c-5437-81c7-29bff95d6334",
+      "question_id": "43a2029a-022b-5f08-86f7-e1a30b55b0aa",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-5c40ec5b",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-15T07:17:00Z",
+  "prompt": "How many times have I met up with Alex from Germany?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "71009c8a-b2db-599a-8020-12f98b119c69",
+      "subject": "bench:l-5c40ec5b",
+      "kind": "judgment",
+      "text": "How many times have I met up with Alex from Germany?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T09:03:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "341a70f0-c32c-5c8b-8835-17ea825131d2",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T09:03:00Z",
+      "verbatim": "Actually, I'm also curious about the music festival where I met Alex. Do you have any recommendations for indie rock bands or musicians I should check out?",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7540b8cbc020a01d832005fc07bd3f8bf84e79fd413e639714dc93b4749c9907#341a70f0-c32c-5c8b-8835-17ea825131d2",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7540b8cbc020a01d832005fc07bd3f8bf84e79fd413e639714dc93b4749c9907#341a70f0-c32c-5c8b-8835-17ea825131d2",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e2219f1e-0f98-5303-8425-3e37aaee6cd6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-30T09:14:00Z",
+      "verbatim": "I'm planning a trip to Germany soon and was wondering if you could recommend some indie rock music venues in Berlin. By the way, speaking of Germany, I've got a friend Alex from there who I met at a music festival, and we've met up twice already - he's really cool.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3f45b0a383c2377ce33f3f6cfd4609713fccae591b5e6241e95320c0b4ee62c7#e2219f1e-0f98-5303-8425-3e37aaee6cd6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:3f45b0a383c2377ce33f3f6cfd4609713fccae591b5e6241e95320c0b4ee62c7#e2219f1e-0f98-5303-8425-3e37aaee6cd6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "341a70f0-c32c-5c8b-8835-17ea825131d2",
+      "question_id": "71009c8a-b2db-599a-8020-12f98b119c69",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "e2219f1e-0f98-5303-8425-3e37aaee6cd6",
+      "question_id": "71009c8a-b2db-599a-8020-12f98b119c69",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

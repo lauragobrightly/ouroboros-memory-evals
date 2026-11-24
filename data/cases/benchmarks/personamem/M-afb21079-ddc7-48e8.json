@@ -1,0 +1,97 @@
+{
+  "case_id": "M-afb21079-ddc7-48e8",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-17T16:00:00Z",
+  "prompt": "User: I decided to sell part of my memorabilia collection. The decision didn't come easily, as I have spent years curating and organizing pieces that hold sentimental value and evoke fond memories of my time spent collecting them. However, the reality of my living space becoming increasingly cluttered made it clear that a change was necessary to maintain peace of mind and harmony in my environment. I found that I had been holding onto these physical items for too long, while what truly excites me now are the endless possibilities offered by digital mediums. The shift in my focus toward digital film experiences allows me to immerse myself in storytelling and creativity without the physical limitations of tangible items.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "03713e88-0442-5881-80bb-0937845b1876",
+      "subject": "bench:m-afb21079-ddc7-48e8",
+      "kind": "judgment",
+      "text": "Movie recommendation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-01-28T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "19f69c8e-d593-5d63-818e-ba134874e5cf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-28T16:00:00Z",
+      "verbatim": "I did engage with a new animated film recently, and I realized that it’s just not my cup of tea. While animation can offer fascinating narratives and vibrant visuals, I found that the particular themes and storytelling style of this film didn't resonate with me on a deeper level. Perhaps it was the humor that didn’t quite align with my taste, or the characters felt too one-dimensional for my liking. It often happens with animated films that they can be aimed at a younger audience, leaving the adult viewer feeling somewhat disconnected. I appreciate a more nuanced storytelling approach, where character development and intricate plots draw me in rather than relying primarily on visual spectacle.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7c518b0ff49e7c01b97c0f7c44ce7904cdf89a7237a2c606a0daf8b312c09990#19f69c8e-d593-5d63-818e-ba134874e5cf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7c518b0ff49e7c01b97c0f7c44ce7904cdf89a7237a2c606a0daf8b312c09990#19f69c8e-d593-5d63-818e-ba134874e5cf",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "0a3e9731-6f2b-5457-876a-2407933c13c6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-31T16:00:00Z",
+      "verbatim": "I've had quite a week packed with movie-related experiences, and I'm eager to share them with you! It's almost as if each day unfolded into a new cinematic adventure, filled with a mixture of excitement, nostalgia, and discovery. I found myself diving into genre films I had never seen before, experiencing everything from heartfelt dramas to thrilling action sequences that kept me on the edge of my seat. The diversity of the films reminded me of the power of storytelling and how it can transport us to different worlds, cultures, and emotions. Whether it was an indie film packed with innovation or a blockbuster that dominated the box office, it all felt like a journey through the realms of human creativity.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d32e7da03c27ed02902c6db32d2f94fc0ec5a27e5b7f6da872e28eaecc11098e#0a3e9731-6f2b-5457-876a-2407933c13c6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d32e7da03c27ed02902c6db32d2f94fc0ec5a27e5b7f6da872e28eaecc11098e#0a3e9731-6f2b-5457-876a-2407933c13c6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1cd9252f-d3ab-5a6d-8dc4-e8f2d5cd47ec",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-14T16:00:00Z",
+      "verbatim": "I attended a workshop that explored the emotional impact of film scores, and I found it absolutely captivating! It made me appreciate the soundtracks I used to overlook. The way a well-composed score can transform a scene and evoke deep feelings is truly remarkable. For instance, I never realized how much suspense a simple string section could add to a moment of tension in a film. Reflecting on this experience has made me rethink the music in my favorite movies and how it enhances the narrative.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1f4d49edeca53a5f9e88e9e2059968fe25c7a2bd5675a271192f521ee1e263d7#1cd9252f-d3ab-5a6d-8dc4-e8f2d5cd47ec",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1f4d49edeca53a5f9e88e9e2059968fe25c7a2bd5675a271192f521ee1e263d7#1cd9252f-d3ab-5a6d-8dc4-e8f2d5cd47ec",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "19f69c8e-d593-5d63-818e-ba134874e5cf",
+      "question_id": "03713e88-0442-5881-80bb-0937845b1876",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "0a3e9731-6f2b-5457-876a-2407933c13c6",
+      "question_id": "03713e88-0442-5881-80bb-0937845b1876",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "1cd9252f-d3ab-5a6d-8dc4-e8f2d5cd47ec",
+      "question_id": "03713e88-0442-5881-80bb-0937845b1876",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

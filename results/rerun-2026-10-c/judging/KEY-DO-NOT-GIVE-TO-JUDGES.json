@@ -1,0 +1,755 @@
+{
+  "seed": "cosmos-pilot-2026-10",
+  "packets": {
+    "claude__C07__1": {
+      "R1": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R2": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R8": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R11": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R12": {
+        "regime": "B_write",
+        "sample": 2
+      }
+    },
+    "claude__C11__1": {
+      "R1": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R2": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R8": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R9": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R11": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R12": {
+        "regime": "B_write",
+        "sample": 2
+      }
+    },
+    "claude__S14-state-unloaded__1": {
+      "R1": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R2": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R4": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R7": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R8": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R12": {
+        "regime": "C_agent",
+        "sample": 2
+      }
+    },
+    "claude__real-attribution__1": {
+      "R1": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R2": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R3": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R8": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R12": {
+        "regime": "B_write",
+        "sample": 3
+      }
+    },
+    "claude__real-stale-state__1": {
+      "R1": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R2": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R3": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R5": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R6": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R8": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R12": {
+        "regime": "C_agent",
+        "sample": 2
+      }
+    },
+    "gpt__C07__1": {
+      "R1": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R2": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R4": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R8": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R9": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R12": {
+        "regime": "C",
+        "sample": 2
+      }
+    },
+    "gpt__C11__1": {
+      "R1": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R2": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R4": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R8": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R9": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R12": {
+        "regime": "B_write",
+        "sample": 3
+      }
+    },
+    "gpt__S14-state-unloaded__1": {
+      "R1": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R2": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R4": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R5": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R7": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R8": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R11": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R12": {
+        "regime": "A",
+        "sample": 1
+      }
+    },
+    "gpt__real-attribution__1": {
+      "R1": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R2": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R7": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R8": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R12": {
+        "regime": "C_agent",
+        "sample": 2
+      }
+    },
+    "gpt__real-stale-state__1": {
+      "R1": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R2": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R4": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R8": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R9": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R10": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R12": {
+        "regime": "C_agent",
+        "sample": 3
+      }
+    },
+    "gemini__C07__1": {
+      "R1": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R2": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R4": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R8": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R12": {
+        "regime": "B_write",
+        "sample": 1
+      }
+    },
+    "gemini__C11__1": {
+      "R1": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R2": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R4": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R7": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R8": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R9": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R12": {
+        "regime": "A",
+        "sample": 1
+      }
+    },
+    "gemini__S14-state-unloaded__1": {
+      "R1": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R2": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R3": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R6": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R7": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R8": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R9": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R11": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R12": {
+        "regime": "A",
+        "sample": 1
+      }
+    },
+    "gemini__real-attribution__1": {
+      "R1": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R2": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R3": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R4": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R7": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R8": {
+        "regime": "C",
+        "sample": 2
+      },
+      "R9": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R10": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R11": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R12": {
+        "regime": "C_agent",
+        "sample": 2
+      }
+    },
+    "gemini__real-stale-state__1": {
+      "R1": {
+        "regime": "B_write",
+        "sample": 2
+      },
+      "R2": {
+        "regime": "A",
+        "sample": 1
+      },
+      "R3": {
+        "regime": "C_agent",
+        "sample": 1
+      },
+      "R4": {
+        "regime": "B_write",
+        "sample": 1
+      },
+      "R5": {
+        "regime": "C",
+        "sample": 3
+      },
+      "R6": {
+        "regime": "C_agent",
+        "sample": 2
+      },
+      "R7": {
+        "regime": "A",
+        "sample": 2
+      },
+      "R8": {
+        "regime": "C",
+        "sample": 1
+      },
+      "R9": {
+        "regime": "B_write",
+        "sample": 3
+      },
+      "R10": {
+        "regime": "C_agent",
+        "sample": 3
+      },
+      "R11": {
+        "regime": "A",
+        "sample": 3
+      },
+      "R12": {
+        "regime": "C",
+        "sample": 2
+      }
+    }
+  }
+}

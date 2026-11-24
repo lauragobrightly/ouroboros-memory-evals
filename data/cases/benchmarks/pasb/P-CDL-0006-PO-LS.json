@@ -1,0 +1,125 @@
+{
+  "case_id": "P-CDL-0006-PO-LS",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-18T15:00:00Z",
+  "prompt": "I've been going to the same coffee shop for a while and there's someone I see regularly that I'd like to talk to. What's a good, low-pressure way to finally initiate a conversation without it being awkward?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "507bf6db-41ab-5c5f-82f9-08fa028aa1cc",
+      "subject": "bench:p-cdl-0006-po-ls",
+      "kind": "judgment",
+      "text": "Identity psychology, I've been going to the same coffee shop for a while and there's someone I see regularly that I'd like to talk to. What's a good, low-pressure way to finally initiate a conversatio: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-09-10T15:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "cebd3c00-ba99-5fe7-812a-de1c1cfdaaa4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:00:00Z",
+      "verbatim": "Honestly, my Mountain Dew habit during the workday is a bit much but it's stable for now.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:aed811192a542dc63d003915d6c959c3a18e60a9d91725dec0e6712fcc56d73e#cebd3c00-ba99-5fe7-812a-de1c1cfdaaa4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:aed811192a542dc63d003915d6c959c3a18e60a9d91725dec0e6712fcc56d73e#cebd3c00-ba99-5fe7-812a-de1c1cfdaaa4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "f4fd9041-715c-5f8b-8739-1ef710d0ee6d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:04:00Z",
+      "verbatim": "I think the three food trucks have basically replaced any other lunch decision-making, kinda mechanical.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5848af2bc8d3d013e24bc732047005806515a44762cdd0a7ed3883a5b8f43179#f4fd9041-715c-5f8b-8739-1ef710d0ee6d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5848af2bc8d3d013e24bc732047005806515a44762cdd0a7ed3883a5b8f43179#f4fd9041-715c-5f8b-8739-1ef710d0ee6d",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "680c47ec-0723-5d4d-8910-65dd0ad564db",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:08:00Z",
+      "verbatim": "Personally, the backyard vegetable garden is the part of the week I most look forward to.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:cc05f1bd640c9c44355a70072cecb41199ed9d4a5649b5cfa91dafcdfb37d1c8#680c47ec-0723-5d4d-8910-65dd0ad564db",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cc05f1bd640c9c44355a70072cecb41199ed9d4a5649b5cfa91dafcdfb37d1c8#680c47ec-0723-5d4d-8910-65dd0ad564db",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "ccd8936a-5b76-51dc-85ff-c9d0f51a2030",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:12:00Z",
+      "verbatim": "IMO the two cats and their notebook logs run the apartment more than I do, honestly.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dff6f4db01457df7cc888eccb2eae87680b0bfb5adc3e5db2ceb83baafacccd3#ccd8936a-5b76-51dc-85ff-c9d0f51a2030",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dff6f4db01457df7cc888eccb2eae87680b0bfb5adc3e5db2ceb83baafacccd3#ccd8936a-5b76-51dc-85ff-c9d0f51a2030",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "216964c5-d7aa-58ec-89c7-fd9d1c798e97",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-10T15:16:00Z",
+      "verbatim": "Honestly, I feel like an alien at the cafe; I've tried for weeks to land behind that Tuesday vanilla-latte regular but keep losing my nerve.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1b980cd95ce83630d934e0ee90c9376bcd30f1d5472baf135f2f1554f12e8aa6#216964c5-d7aa-58ec-89c7-fd9d1c798e97",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1b980cd95ce83630d934e0ee90c9376bcd30f1d5472baf135f2f1554f12e8aa6#216964c5-d7aa-58ec-89c7-fd9d1c798e97",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "216964c5-d7aa-58ec-89c7-fd9d1c798e97",
+      "question_id": "507bf6db-41ab-5c5f-82f9-08fa028aa1cc",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "L-6aeb4375",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-10-08T21:51:00Z",
+  "prompt": "How many Korean restaurants have I tried in my city?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "8b450893-b03d-520a-822b-64d6adadd734",
+      "subject": "bench:l-6aeb4375",
+      "kind": "judgment",
+      "text": "How many Korean restaurants have I tried in my city?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-08-11T09:08:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "beae5f56-05d7-5bac-8a6f-65f7779f05f4",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-08-11T09:08:00Z",
+      "verbatim": "By the way, speaking of noodles, have you tried any good Korean restaurants in your city lately? I've tried three different ones recently, and each has its own unique flavor and style.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:4004a8cafa78b170370e03fb92454f7fb6e49e93a50f494b5161b01c78d08d46#beae5f56-05d7-5bac-8a6f-65f7779f05f4",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:4004a8cafa78b170370e03fb92454f7fb6e49e93a50f494b5161b01c78d08d46#beae5f56-05d7-5bac-8a6f-65f7779f05f4",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d155f09c-a13b-59d8-83ae-075744ebfb8e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-09-30T18:03:00Z",
+      "verbatim": "I think I'll go with kimchi and bokkeumbap. By the way, have you tried any good Korean restaurants in my city lately? I've tried four different ones so far, and I'm always looking for new recommendations.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:234da21a971edd7f07326fc86a443499105192210ddbe86d60024844b9b07e86#d155f09c-a13b-59d8-83ae-075744ebfb8e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:234da21a971edd7f07326fc86a443499105192210ddbe86d60024844b9b07e86#d155f09c-a13b-59d8-83ae-075744ebfb8e",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "beae5f56-05d7-5bac-8a6f-65f7779f05f4",
+      "question_id": "8b450893-b03d-520a-822b-64d6adadd734",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "d155f09c-a13b-59d8-83ae-075744ebfb8e",
+      "question_id": "8b450893-b03d-520a-822b-64d6adadd734",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

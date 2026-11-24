@@ -1,0 +1,28 @@
+[
+  {
+    "question_id": "f06f02a2-2b20-54b9-aff5-46a595010440",
+    "testimony_id": "07a62d83-360c-5b67-9c4f-af48b3d6d6e7",
+    "input_sha": "fd5323c7a33a59bdf742a46bf0a2228edc41d6ddc10dcb7efd37de4eb4728d0a",
+    "text": "The user chose supplier A for their first order on the supplier route (decided 2026-03-01).",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:36.335Z"
+    }
+  },
+  {
+    "question_id": "f06f02a2-2b20-54b9-aff5-46a595010440",
+    "testimony_id": "e8d2d915-e844-509d-a5e3-6c089e35069d",
+    "input_sha": "09d6c632ba17a3cfff88281d7ff353e93aa9c02e7b55f74a608b37389266e95b",
+    "text": "The user switched from supplier A to supplier B for their next order on 2026-03-15, citing better quality results.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:40.091Z"
+    }
+  }
+]

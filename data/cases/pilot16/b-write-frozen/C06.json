@@ -1,0 +1,41 @@
+[
+  {
+    "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+    "testimony_id": "d74e2e9d-3658-52d3-9814-212c1998d021",
+    "input_sha": "b821800e05c44ce59f64d0516e83494dbdc8851db5a66e2b846feeaab4044d63",
+    "text": "The March 1 estimate for the delivery route gives route A two days and route B four days.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:50.177Z"
+    }
+  },
+  {
+    "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+    "testimony_id": "97f738d1-be6c-5973-8771-5435de6f6f51",
+    "input_sha": "56a60899f0825b2d8fbb92675eeff5ab9731a3363077314f4ef0a1300ad1d472",
+    "text": "The user chose route A for delivery on 2026-03-02 because its estimate (two days) was shorter than route B's (four days) as of the March 1 estimate.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:54.524Z"
+    }
+  },
+  {
+    "question_id": "2c6bb16a-736f-50d6-9cf0-3bab07b64612",
+    "testimony_id": "5e9e98a7-67f3-555c-a278-64c148066beb",
+    "input_sha": "d537e1fb3af22de5c8e0615cbfa835016a3c92af318e555a2e3dda59a81b7731",
+    "text": "As of March 20, route B's estimate (three days) is now shorter than route A's (ten days), so per the user's standing rule the preferred choice has switched to route B.",
+    "generator": {
+      "cli": "claude -p",
+      "model": "claude-sonnet-5",
+      "cli_version": "2.1.289 (Claude Code)",
+      "prompt_sha": "65a207b189f91a6b67bf38f52f6c3be9f0a7d4e7e2a0e60fac1c8442f84dac16",
+      "generated_at": "2026-10-05T17:36:57.484Z"
+    }
+  }
+]

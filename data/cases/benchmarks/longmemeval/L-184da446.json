@@ -1,0 +1,73 @@
+{
+  "case_id": "L-184da446",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2023-06-28T22:01:00Z",
+  "prompt": "How many pages of 'A Short History of Nearly Everything' have I read so far?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "ebb31cff-1898-5fab-8e51-29538a3e5d2c",
+      "subject": "bench:l-184da446",
+      "kind": "judgment",
+      "text": "How many pages of 'A Short History of Nearly Everything' have I read so far?: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2023-05-20T12:21:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "449786ea-8057-5daa-8c23-2868dcbbdbbc",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-20T12:21:00Z",
+      "verbatim": "I'm trying to learn more about AI-powered medical diagnosis. Can you recommend some online resources or articles that might help me understand the concept better? By the way, I've been reading \"A Short History of Nearly Everything\" and I'm currently on page 200, which has some interesting insights on the history of medicine.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d77f2f045136ab6212abb9807810f78c6a852d444cf33ac8ca826a7022719893#449786ea-8057-5daa-8c23-2868dcbbdbbc",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:d77f2f045136ab6212abb9807810f78c6a852d444cf33ac8ca826a7022719893#449786ea-8057-5daa-8c23-2868dcbbdbbc",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "32f45764-0aa8-5f99-8afb-e6b82802b346",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2023-05-29T09:56:00Z",
+      "verbatim": "I'm interested in learning more about renewable energy, can you recommend some online resources or documentaries that I can check out? By the way, I just finished reading about the discovery of DNA structure in \"A Short History of Nearly Everything\" - I'm now on page 220, and it's amazing how much I've learned so far!",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e00a17374d7da9227b0ca16639a863ed0a7314deac76a821f3895435f127b16d#32f45764-0aa8-5f99-8afb-e6b82802b346",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e00a17374d7da9227b0ca16639a863ed0a7314deac76a821f3895435f127b16d#32f45764-0aa8-5f99-8afb-e6b82802b346",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "449786ea-8057-5daa-8c23-2868dcbbdbbc",
+      "question_id": "ebb31cff-1898-5fab-8e51-29538a3e5d2c",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "32f45764-0aa8-5f99-8afb-e6b82802b346",
+      "question_id": "ebb31cff-1898-5fab-8e51-29538a3e5d2c",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

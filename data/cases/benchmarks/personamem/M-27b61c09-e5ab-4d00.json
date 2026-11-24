@@ -1,0 +1,97 @@
+{
+  "case_id": "M-27b61c09-e5ab-4d00",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-02T16:00:00Z",
+  "prompt": "User: Yes, I joined a group yoga retreat, which emphasizes personal growth and mindfulness. The decision to immerse myself in this experience was not merely about practicing yoga; it was about finding a deeper connection to my inner self and the world around me. I was drawn to the idea of mindfulness, a practice that encourages being present in the moment, free from distractions that often cloud our daily lives. This retreat offered a sanctuary where I could explore these themes in a supportive environment, equipped with the tools necessary for self-exploration. Ultimately, this connection truly helped with stress relief and social bonding in my life, as I formed relationships with like-minded individuals who also value personal development.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "2b2c61cc-12a0-5b84-85d1-69cf38c5c4d9",
+      "subject": "bench:m-27b61c09-e5ab-4d00",
+      "kind": "judgment",
+      "text": "Dating consultation: what the user has said",
+      "scope": "personal",
+      "opened_by": "converter",
+      "opened_at": "2026-03-03T16:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "c39fae0f-4b8d-5060-84a2-341ec8f40814",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-03T16:00:00Z",
+      "verbatim": "Recently, I decided to sign up to volunteer at a local animal shelter, drawn by my passion for animals and the desire to help those in need. This initiative is not just an opportunity for me to give back to the community but also a chance to immerse myself in an environment filled with love and compassion. I am really hoping that through this experience, I can find like-minded individuals who share similar values and interests in animal welfare and community service. Connecting with others who have a genuine care for animals could lead to meaningful friendships or even romantic relationships that are built on a foundation of empathy. Ultimately, I believe that shared values bring people together in a way that can enrich our lives significantly.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:fcf989bc1736fcf7ce610a35bbb1dec3a4ef35c5f9b0ea1a1e72d28a9ed53861#c39fae0f-4b8d-5060-84a2-341ec8f40814",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:fcf989bc1736fcf7ce610a35bbb1dec3a4ef35c5f9b0ea1a1e72d28a9ed53861#c39fae0f-4b8d-5060-84a2-341ec8f40814",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "99c6d127-bbd8-5fd5-8fda-e9efe8910cf6",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-05T16:00:00Z",
+      "verbatim": "In a significant shift, I made the decision to cancel my planned travels to focus more on local dating opportunities, realizing that my previous solo adventures had left me feeling quite isolated and disconnected from meaningful relationships. It's interesting how the allure of exploring new places can sometimes overshadow the importance of building connections within our own communities. I found myself reflecting on how travel, while often enriching and exhilarating, can also create a sense of loneliness when you're navigating new environments without familiar companionship. In the end, I felt that investing my time in local interactions might open up avenues for more fulfilling relationships that could enrich my daily life. The prospect of meeting someone special right in my own backyard felt like a chance worth taking.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:018e2fbc26dbe02fa3ea5022bec0d533a6aaaeed9eccffbff280a83c6d137fa5#99c6d127-bbd8-5fd5-8fda-e9efe8910cf6",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:018e2fbc26dbe02fa3ea5022bec0d533a6aaaeed9eccffbff280a83c6d137fa5#99c6d127-bbd8-5fd5-8fda-e9efe8910cf6",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "906b2cd9-b72c-5bc8-8588-9e5ee05ba887",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-10T16:00:00Z",
+      "verbatim": "Unfortunately, I had to stop attending yoga classes after reflecting on how they no longer provided the level of stress relief I had once anticipated. Despite the initial enthusiasm I felt upon joining, over time it became clear that the benefits weren't aligning with my needs. I had hoped that regular practice would offer a sanctuary from the daily pressures of life, but the reality was quite different. The challenge of motivation, combined with the struggle to keep up with the various poses, really took a toll on my spirit. Now, I'm in a space where I’m actively exploring other options that might resonate better with my personal journey toward finding peace and balance.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:44c9726f550a6e8752a483cc226c9c6f5bce2e54bb13e1073b28f20e24bfa0b0#906b2cd9-b72c-5bc8-8588-9e5ee05ba887",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:44c9726f550a6e8752a483cc226c9c6f5bce2e54bb13e1073b28f20e24bfa0b0#906b2cd9-b72c-5bc8-8588-9e5ee05ba887",
+        "reason": "public_benchmark"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "c39fae0f-4b8d-5060-84a2-341ec8f40814",
+      "question_id": "2b2c61cc-12a0-5b84-85d1-69cf38c5c4d9",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "99c6d127-bbd8-5fd5-8fda-e9efe8910cf6",
+      "question_id": "2b2c61cc-12a0-5b84-85d1-69cf38c5c4d9",
+      "linked_by": "converter"
+    },
+    {
+      "testimony_id": "906b2cd9-b72c-5bc8-8588-9e5ee05ba887",
+      "question_id": "2b2c61cc-12a0-5b84-85d1-69cf38c5c4d9",
+      "linked_by": "converter"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}
