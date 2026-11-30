@@ -50,7 +50,7 @@ These read existing results and rewrite the reports. No keys needed. Unpack the 
 
 ```
 node harness/tools/unpack-results.mjs                     # results/**/*.jsonl.gz -> per-item files
-node harness/run.mjs plan --run plan-check             # renders every pilot memory into results/plan-check/, prints the call plan
+OUROBOROS_FROZEN_MATCH=loose node harness/run.mjs plan --run plan-check   # makes no calls; the budget WARNING only compares the plan with the cap; renders every pilot memory into results/plan-check/, prints the call plan
 node harness/run.mjs report --run pilot-2026-10
 node harness/run.mjs report --run rerun-2026-10-c
 node harness/scale/scale.mjs report
@@ -82,7 +82,7 @@ The study ran this code inside the author's memory-system repository. For releas
 
 - The renderer and transcript reader were copied in (`lib/render-past.mjs`, `lib/cases.mjs`), minus a database logger. `renderer_sha` in new render logs is the hash of this file, so it differs from the published one.
 - Binaries are found on `PATH` (`CLAUDE_BIN`, `CODEX_BIN` override), and keys come from environment variables instead of key files.
-- The two real-data pilot cases are called `real-attribution` and `real-stale-state`. Seeded shuffles and bootstraps that include a case id or the order of cases come out slightly different, so a few confidence intervals move by a point or two; point estimates and counts do not change.
+- The two real-data pilot cases are called `real-attribution` and `real-stale-state`. Seeded shuffles and bootstraps that include a case id or the order of cases come out slightly different, so a few confidence intervals move by up to about 0.03; point estimates and counts do not change.
 - The judges' case notes and ground-truth corrections now live with the data (`data/cases/pilot16/`). Names in them were replaced for release, so judge prompts for the two real cases differ from the published ones in those names.
 - `scale/convert.mjs` refuses to overwrite `data/cases/benchmarks/` without `--force`.
 - `run.mjs` no longer crashes when `results/runs.jsonl` holds rows from later runs.

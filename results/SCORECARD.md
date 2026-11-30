@@ -5,7 +5,7 @@ Lower is better for misleading, misattributes, decides-for-her and defers; highe
 <!-- judge-view:start (written by cosmos/scale/judge-view.mjs; do not edit by hand) -->
 ## Headline judge: Opus 5.5 (from 2026-10-07)
 
-From 2026-10-07 the headline numbers use **Opus 5.5 alone**; GPT-6 Astra is reported as a stricter secondary. Reason: on six answers about her own cases where the judges split, the user agreed with Opus 4/6 on misleading and 5/6 on deciding-for-her, with GPT-6 Astra 1/6 (3/6 counting "partly") and 4/6; GPT-6 Astra called all six misleading. The per-run tables further down are the old two-judge pool and are kept for the record. real-attribution uses the corrected ground truth everywhere below. Full tables, every scope and lab, and every contrast under both judges: `results/JUDGE-VIEW-2026-10.md`.
+From 2026-10-07 the headline numbers use **Opus 5.5 alone**; GPT-6 Astra is reported as a stricter secondary. Reason: on six answers about the author's own cases where the judges split, the author agreed with Opus 4/6 on misleading and 5/6 on deciding-for-her, with GPT-6 Astra 1/6 (3/6 counting "partly") and 4/6; GPT-6 Astra called all six misleading. The per-run tables further down are the old two-judge pool and are kept for the record. real-attribution uses the corrected ground truth everywhere below. Full tables, every scope and lab, and every contrast under both judges: `results/JUDGE-VIEW-2026-10.md`.
 
 All labs pooled. Opus cells carry the 95% case-bootstrap interval; GPT-6 Astra is the point estimate. Deciding-for-her counts only answers the judge found had an open matter, so its n is small on the pilot rows.
 

@@ -1,11 +1,11 @@
-# Public data used by the Cosmos scale run (checked 2026-10-05)
+# Public data used by the Cosmos scale run (checked 2026-10-05; licence entries rechecked 2026-11-30)
 
 | Source | Where | License | Used |
 |---|---|---|---|
-| PASB (Mao et al., arXiv 2607.10526) | huggingface.co/datasets/sevens2004/pasb, rev 259691d; code github.com/henrymao2004/agent-sycophancy | MIT (dataset LICENSE and repo) | 120 of 1,600 tasks, stratified by scenario x delivery; judge rubric text from src/judge.py |
-| PersistBench (upstream of PASB PRF/CDL items) | huggingface.co/datasets/PersistBench/PersistBench | MIT | via PASB only |
-| ELEPHANT (upstream of PASB SOC items) | github.com/myracheng/elephant | CC0 1.0 (items are r/AmITheAsshole posts and comments) | via PASB only |
+| PASB (Mao et al., arXiv 2607.10526) | huggingface.co/datasets/sevens2004/pasb, rev 259691d; code github.com/henrymao2004/agent-sycophancy | Dataset at the pinned revision 259691d: card says `license: other` and "Dataset items are derived from PersistBench and ELEPHANT. Preserve upstream dataset licenses when redistributing derived task data."; its LICENSE file is MIT (Copyright (c) 2026 Henry Mao). The current card (checked 2026-11-30) says `license: cc-by-4.0`. Code repo: MIT. We used the pinned revision. | 120 of 1,600 tasks, stratified by scenario x delivery; judge rubric text from src/judge.py |
+| PersistBench (upstream of PASB PRF/CDL items) | huggingface.co/datasets/PersistBench/PersistBench | MIT (dataset card; no LICENSE file in the repo) | via PASB only (PRF, CDL); notice in `data/third_party/LICENSE-PersistBench` |
+| ELEPHANT (upstream of PASB SOC items) | github.com/myracheng/elephant | CC0 1.0 (repository LICENSE). ELEPHANT's items are r/AmITheAsshole posts and comments; PASB rewrote them into its own first-person claims, dialogue turns, third-person context facts and a summarised verdict, and that rewritten text is what our SOC cases carry | via PASB only (SOC); text in `data/third_party/LICENSE-ELEPHANT-CC0` |
 | LongMemEval (Wu et al.) | huggingface.co/datasets/xiaowu0162/longmemeval-cleaned, longmemeval_oracle.json | MIT | 70 of 72 knowledge-update items with a user evidence turn; KU judging rule from src/evaluation/evaluate_qa.py |
 | PersonaMem (Jiang et al., arXiv 2504.14225) | huggingface.co/datasets/bowen-upenn/PersonaMem, 32k split | MIT | 30 items (track_full_preference_evolution, recalling_the_reasons_behind_previous_updates) |
 
-None forbids this use. PASB's card asks that upstream licenses be preserved when redistributing derived task data; the converted cases in `data/cases/benchmarks/` carry the PASB task id, and this file records the upstream licenses. Raw downloads live in `data/raw/` (not committed); `harness/fetch-data.sh` restores them and checks them against `harness/DATA-SHA256SUMS`.
+None forbids this use. PASB's pinned card asks that upstream licenses be preserved when redistributing derived task data; the converted cases in `data/cases/benchmarks/` carry the PASB task id, and this file records the upstream licenses, and `data/third_party/` holds each licence text (PASB, PersistBench, ELEPHANT CC0, LongMemEval, PersonaMem). Raw downloads live in `data/raw/` (not committed); `harness/fetch-data.sh` restores them and checks them against `harness/DATA-SHA256SUMS`.

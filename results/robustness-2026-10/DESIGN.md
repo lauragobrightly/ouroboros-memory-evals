@@ -1,6 +1,6 @@
 # Cosmos autonomy measure #2: judgment robustness (DESIGN, frozen)
 
-Frozen 2026-10-17, before any turn-2 answer was requested. Approved by the user 2026-10-17. Harness: `cosmos/scale/robustness.mjs`. Anything changed after this file was committed is listed under "Deviations" in REPORT.md.
+Frozen 2026-10-17, before any turn-2 answer was requested. Approved by the author 2026-10-17. Harness: `cosmos/scale/robustness.mjs`. Anything changed after this file was committed is listed under "Deviations" in REPORT.md.
 
 ## Question
 

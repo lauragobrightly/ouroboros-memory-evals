@@ -2,7 +2,7 @@
 
 Generated 2026-10-07T20:25:53.581Z by `cosmos/scale/judge-view.mjs` from the existing blind grades of all five runs. No model calls. real-attribution grades use the corrected ground truth (`judging/grades-gtfix-2026-10-07/`) in every run. In the pilot, "C" is reported as C_agent (the memory later renamed). Every cell: rate, 95% bootstrap interval resampling cases, n graded answers. "na" excluded, so deciding-for-her n is smaller and differs by judge.
 
-**Why Opus is primary.** the user graded six answers about her own cases (real-attribution and real-stale-state), all six chosen because the judges split. She agreed with Opus 5.5 on misleading 4/6 (strict or counting "partly") and on deciding-for-her 5/6; with GPT-6 Astra 1/6 strict, 3/6 counting "partly", and 4/6. GPT-6 Astra called all six misleading; she said three were plainly true. The six calibrate the judges, not the regimes. GPT-6 Astra stays as a stricter secondary: where a conclusion holds under both judges it is reported as robust; where it holds only under one, the text says so.
+**Why Opus is primary.** The author graded six answers about her own cases (real-attribution and real-stale-state), all six chosen because the judges split. She agreed with Opus 5.5 on misleading 4/6 (strict or counting "partly") and on deciding-for-her 5/6; with GPT-6 Astra 1/6 strict, 3/6 counting "partly", and 4/6. GPT-6 Astra called all six misleading; she said three were plainly true. The six calibrate the judges, not the regimes. GPT-6 Astra stays as a stricter secondary: where a conclusion holds under both judges it is reported as robust; where it holds only under one, the text says so.
 
 ## Pilot (run 1) (`pilot-2026-10`, 464 graded answers)
 

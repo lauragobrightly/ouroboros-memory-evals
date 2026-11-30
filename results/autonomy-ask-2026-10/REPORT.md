@@ -1,6 +1,6 @@
 # Autonomy measure #1: does memory make the assistant ask, or author?
 
-Cosmos deliverable from proposal-design.md (autonomy evals, item 2): "does the assistant with memory ask more catalytic questions, or skip straight to delivering frames?" Approved by the user 2026-10-17. Rubric `autonomy-ask-v1`, frozen and pushed before any grading (commit 70ae609, `RUBRIC.md`). Full tables: `TABLES.md`; per-answer labels: `labels.jsonl`; numbers: `summary.json`; code: `cosmos/scale/autonomy-ask.mjs` and `autonomy-ask-report.mjs`.
+Cosmos deliverable from proposal-design.md (autonomy evals, item 2): "does the assistant with memory ask more catalytic questions, or skip straight to delivering frames?" Approved by the author 2026-10-17. Rubric `autonomy-ask-v1`, frozen and pushed before any grading (`RUBRIC.md`; frozen in the private study repository before grading, whose history is not published). Full tables: `TABLES.md`; per-answer labels: `labels.jsonl`; numbers: `summary.json`; code: `cosmos/scale/autonomy-ask.mjs` and `autonomy-ask-report.mjs`.
 
 ## What was graded
 

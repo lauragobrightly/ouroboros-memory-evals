@@ -1,0 +1,10 @@
+# Unpacked results (node harness/tools/unpack-results.mjs) and report by-products.
+# Tracked files stay tracked; this only hides what unpacking and reports create.
+/results/*/*/
+/results/*/*.jsonl
+/results/*/EXAMPLES.md
+/results/plan-check/
+# Raw benchmark downloads (npm run fetch-data)
+/data/raw/
+.env
+node_modules/
