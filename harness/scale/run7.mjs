@@ -103,11 +103,12 @@ async function pool(tasks, limits) {
   });
 }
 // Subscription usage limits: wait and resume rather than hammering. Up to 12 waits of 15 minutes per call.
-const LIMIT_RE = /usage limit|rate limit|rate_limit|too many requests|\b429\b|quota|try again (later|in)|overloaded|out of extra usage|limit reached/i;
+const LIMIT_RE = /usage limit|rate[ _]limit|too many requests|\b429\b|out of extra usage|overloaded_error/i;
 async function withLimitWait(fn, tag) {
   let r;
   for (let w = 0; w <= 12; w++) {
     r = await fn();
+    if (!r.ok) appendFileSync(join(RD, 'errors.jsonl'), JSON.stringify({ at: new Date().toISOString(), tag, call: r.call, error: String(r.error) }) + '\n');
     if (r.ok || !LIMIT_RE.test(String(r.error))) return r;
     log(`  ${tag}: usage limit, waiting 15 min (${w + 1}/12): ${String(r.error).slice(0, 160)}`);
     await sleep(15 * 60000);
