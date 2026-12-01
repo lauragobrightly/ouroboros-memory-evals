@@ -132,14 +132,14 @@ function robustnessPlan() {
 // ======================= replication slice (seeded, chosen before any call) =======================
 // About 30 already-Astra-graded cells per run: original Astra packets, re-sent byte-identical.
 const SLICE_SEED = `${RUN}|replication`;
-function slicePlan(ap, rp) {
+function slicePlan(ap, rp, aT = 30, rT = 30) { // --extra (after the fill): aT 90, rT 64, same seeded order
   const aCands = Object.keys(ap.key.packets).filter(p => p.startsWith('gpt__') && ap.byCase[p.split('__')[1]] && !ap.check.gpt.differ.includes(p))
     .sort((a, b) => sha256(`${SLICE_SEED}|aa|${a}`) < sha256(`${SLICE_SEED}|aa|${b}`) ? -1 : 1);
   const aPick = []; let n = 0;
-  for (const pid of aCands) { const m = Object.keys(ap.key.packets[pid]).length; if (n >= 30) break; if (n + m > 40) continue; aPick.push(pid); n += m; }
+  for (const pid of aCands) { const m = Object.keys(ap.key.packets[pid]).length; if (n >= aT) break; if (n + m > aT + 10) continue; aPick.push(pid); n += m; }
   const rCands = rp.all.filter(p => rp.gptDone.has(p.pid) && !p.scrubbed).sort((a, b) => sha256(`${SLICE_SEED}|rb|${a.pid}`) < sha256(`${SLICE_SEED}|rb|${b.pid}`) ? -1 : 1);
   const rPick = []; n = 0;
-  for (const p of rCands) { if (n >= 30) break; if (n + p.ids.length > 40) continue; rPick.push(p.pid); n += p.ids.length; }
+  for (const p of rCands) { if (n >= rT) break; if (n + p.ids.length > rT + 10) continue; rPick.push(p.pid); n += p.ids.length; }
   return { autonomy: aPick, robustness: rPick };
 }
 
@@ -238,7 +238,7 @@ if (isMain) {
     console.log(`robustness fill: ${P.robustness.fill_packets} packets, ${P.robustness.fill_pairs} unique pairs, ${P.robustness.fill_cells} cells; excluded ${P.robustness.excluded_packets} packets (${P.robustness.excluded_pairs} pairs, ${P.robustness.excluded_cells} cells)`);
     console.log(`replication slice: ${s(P.replication_slice.autonomy)} ${s(P.replication_slice.robustness)}; calls planned ${P.calls_planned}`);
   } else if (stage === 'check') {
-    const { ap, rp, sl } = plan(false), aDir = join(RD, 'replication', 'autonomy', 'grades', 'gpt'), rDir = join(RD, 'replication', 'robustness', 'grades', 'gpt');
+    const { ap, rp } = plan(false), sl = argv.includes('--extra') ? slicePlan(ap, rp, 90, 64) : slicePlan(ap, rp), aDir = join(RD, 'replication', 'autonomy', 'grades', 'gpt'), rDir = join(RD, 'replication', 'robustness', 'grades', 'gpt');
     const aP = sl.autonomy.map(pid => { const p = aPacketsForCase('gpt', pid.split('__')[1], ap.byCase[pid.split('__')[1]]).find(x => x.pid === pid);
       if (!p || sha256(p.prompt) !== readJSON(join(AA, 'judging', 'grades', 'gpt', pid + '.json')).prompt_sha) throw new Error('slice packet differs: ' + pid); return p; });
     const rP = sl.robustness.map(pid => rp.all.find(p => p.pid === pid));
