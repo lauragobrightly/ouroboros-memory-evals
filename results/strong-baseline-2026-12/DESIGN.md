@@ -53,3 +53,14 @@ Reading rule, fixed now: a contrast counts as "memory raised it" (or lowered it)
 ## Failure handling
 
 Every answer and grade is a file; reruns skip finished work. Target calls retry up to 3 times, judge packets twice. On a usage limit the job waits 15 minutes and resumes. If `claude -p` cannot log in, the Claude lane stops and the GPT-6 Astra side (targets and both judges where possible) is reported alone, with what remains listed.
+
+## Amendment 1 (2026-12-01, before any Gemini or Beam call)
+
+The author approved adding Gemini 3.1 Pro and Beam ("Yes you can use them") after the pre-registration above was tagged. At that point the GPT-6 Astra A answers (40) and their GPT-6 Astra-judge packets (40) were done; no Claude call had run (login expired), and no Gemini or Beam call had been made. Tag for this amendment: `strong-baseline-prereg-amend1`.
+
+- **Labs added.** Gemini 3.1 Pro (`gemini-3.1-pro-preview`, REST generateContent) and Beam (`Beam-501B-A23B`, Reflection's OpenAI-compatible API), so folder A exists for all four strong-tier labs.
+- **Settings, as Run 6 per lab.** Gemini's Run 6 PASB answers were made on 2026-10-08 on the undated system prompt, passed as the system instruction; this run copies that. Beam joined Run 6 on 2026-10-13 on the date-fixed harness (`targetSystemDated`: the case date named as today in the system prompt), max_tokens 8,000 with one retry at 16,000 on an empty answer, and Run 6's backoff; this run copies that. `check` now verifies all 896 Run 6 PASB answers for the four labs against these per-lab settings.
+- **Keys.** Never held by the runner: a child shell sources the key file and execs the existing `gemini-call.mjs` / `beam-call.mjs` (new additive helper `harness/lib/keyfile-call.mjs`). Gemini spend is logged per call in `gemini-usage.jsonl` (Run 6's prices) with a hard stop at $3 for this run. Gemini and Beam calls go in their own ledger, `calls-api.jsonl`.
+- **Judging.** Unchanged: one packet per case and target lab, both judges label every packet (now 160 packets per judge).
+- **Contrasts.** Unchanged in form and reading rule: each memory folder minus A, on `authors_frame` and `asks`, per lab and pooled, paired bootstrap, "both" when the judges agree in sign and both intervals exclude 0. "Pooled" in the pre-registered sense stays Opus 5.5 + GPT-6 Astra. A four-lab pool is added as its own row, because the README's strong-tier line pools four labs.
+- **Subscription call cap.** Raised from 400 to 700 for the extra judge packets.

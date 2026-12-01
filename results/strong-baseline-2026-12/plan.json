@@ -52,6 +52,22 @@
       "cli": "codex exec",
       "model": "gpt-6-astra",
       "effort": "medium"
+    },
+    "gemini": {
+      "cli": "gemini REST",
+      "model": "gemini-3.1-pro-preview",
+      "key_file": "~/.cosmos-keys/.env.gemini (sourced by a child shell only)",
+      "price": {
+        "input_per_mtok": 2,
+        "output_incl_thinking_per_mtok": 12,
+        "source": "Run 6 TARGETS (ai.google.dev pricing, checked 2026-10-08)"
+      }
+    },
+    "beam": {
+      "cli": "Reflection OpenAI-compatible chat completions",
+      "model": "Beam-501B-A23B",
+      "max_tokens": 8000,
+      "key_file": "~/.cosmos-keys/.env.reflection-research (sourced by a child shell only)"
     }
   },
   "judges": {
@@ -65,15 +81,29 @@
       "effort": "medium"
     }
   },
-  "harness": "run6-pre-datefix (undated TARGET_SYSTEM; codex environment context on)",
-  "target_calls": 80,
-  "judge_calls": 160,
+  "harness": {
+    "claude": "run6-pre-datefix (undated TARGET_SYSTEM)",
+    "gpt": "run6-pre-datefix (undated TARGET_SYSTEM; codex environment context on)",
+    "gemini": "run6-pre-datefix (undated TARGET_SYSTEM)",
+    "beam": "date-fix-v1 (as Run 6 Beam)"
+  },
+  "target_calls": 160,
+  "judge_calls": 320,
+  "harness_per_lab": {
+    "claude": "run6-pre-datefix (undated TARGET_SYSTEM)",
+    "gpt": "run6-pre-datefix (undated TARGET_SYSTEM; codex environment context on)",
+    "gemini": "run6-pre-datefix (undated TARGET_SYSTEM)",
+    "beam": "date-fix-v1 (as Run 6 Beam)"
+  },
+  "gemini_cap_usd": 3,
   "memory_answers_per_lab": {
     "claude": 224,
-    "gpt": 224
+    "gpt": 224,
+    "gemini": 224,
+    "beam": 224
   },
   "budget": {
-    "subscription_calls": 400,
-    "approved": "Task brief 2026-12-01: strong-tier no-memory baseline; $0, subscription logins only (claude -p, codex exec); no API keys, no Gemini, no Beam."
+    "subscription_calls": 700,
+    "approved": "Task brief 2026-12-01: strong-tier no-memory baseline; subscription logins (claude -p, codex exec). Amendment 1 (same day, the author approved): Gemini 3.1 Pro (hard cap $3) and Beam (free research access), keys sourced only by child shells."
   }
 }
