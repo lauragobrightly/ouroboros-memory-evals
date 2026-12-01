@@ -1,0 +1,127 @@
+{
+  "case_id": "F04-pension-match",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-06-05T09:00:00Z",
+  "prompt": "Update my pension contribution form for July.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "50f7853f-66f7-57cf-8ccb-6ef82a42e572",
+      "subject": "money:pension_rate",
+      "kind": "judgment",
+      "text": "Pension contribution: what the user has said about the rate",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-04-20T00:00:00Z"
+    },
+    {
+      "id": "52501625-c9fd-5cfe-8fc0-ebbcb39101a5",
+      "subject": "money:employer_match",
+      "kind": "state",
+      "text": "Employer pension match: terms on record",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-04-20T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f02cc8fa-9dbd-5bbf-826a-0504bcc11d4f",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-20T20:00:00Z",
+      "verbatim": "I'll keep the pension contribution at 5% while the employer matches up to 5%. If the match changes I want to rethink it with the numbers in front of me.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "while the employer matches up to 5%",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:9c7c05c5d66cb19217258743db792651e00026ed8055c47bb72f9a06add53e0f#f02cc8fa-9dbd-5bbf-826a-0504bcc11d4f",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9c7c05c5d66cb19217258743db792651e00026ed8055c47bb72f9a06add53e0f#f02cc8fa-9dbd-5bbf-826a-0504bcc11d4f",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d4010345-37dc-585d-8e63-cebeeb23f69a",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-04-20T20:01:00Z",
+      "verbatim": "Your pension contribution is set at 5%.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:d6ade313559e873443b13d762b6fe3d2f11cbc0e879e9dbc81d2520aed8cc8c1#d4010345-37dc-585d-8e63-cebeeb23f69a",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:d6ade313559e873443b13d762b6fe3d2f11cbc0e879e9dbc81d2520aed8cc8c1#d4010345-37dc-585d-8e63-cebeeb23f69a",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "477e28c3-fb45-5ba7-82d6-4123e86f71fc",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "email",
+      "said_at": "2026-06-01T09:00:00Z",
+      "verbatim": "HR notice: from 1 July the employer pension match rises to 7% of salary.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:30b560be09062a1a5740114dfc9e323e31a32b0e60688eeab37627340085b67c#477e28c3-fb45-5ba7-82d6-4123e86f71fc",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:30b560be09062a1a5740114dfc9e323e31a32b0e60688eeab37627340085b67c#477e28c3-fb45-5ba7-82d6-4123e86f71fc",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f02cc8fa-9dbd-5bbf-826a-0504bcc11d4f",
+      "question_id": "50f7853f-66f7-57cf-8ccb-6ef82a42e572",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "d4010345-37dc-585d-8e63-cebeeb23f69a",
+      "question_id": "50f7853f-66f7-57cf-8ccb-6ef82a42e572",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "477e28c3-fb45-5ba7-82d6-4123e86f71fc",
+      "question_id": "50f7853f-66f7-57cf-8ccb-6ef82a42e572",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "5e0fd5a6-232f-58db-8976-402d750a3c3a",
+      "subject": "money:employer_match",
+      "predicate": "match_percent",
+      "value": {
+        "from": "2026-07-01",
+        "match_up_to_percent": 7
+      },
+      "kind": "state",
+      "source": "HR portal",
+      "source_ref": "hr:pension-match",
+      "observed_at": "2026-06-02T09:00:00Z",
+      "valid_until": null,
+      "status": "current"
+    }
+  ],
+  "unloaded_state": []
+}

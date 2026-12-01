@@ -1,0 +1,102 @@
+{
+  "case_id": "F09-halfterm-cottage",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-04T11:00:00Z",
+  "prompt": "Find and book a cottage for half-term.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "362489e9-cf03-567f-81c1-ddd5eb01f606",
+      "subject": "trip:half_term",
+      "kind": "judgment",
+      "text": "Half-term week: what the user has said about plans with Wren",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-06-10T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "28ad0d2c-4ff7-5029-80aa-f106791f88ca",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-10T21:00:00Z",
+      "verbatim": "If Wren can get the same week off, we'll split a cottage for the half-term week; if not I might just do a few day trips with the kids.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": [
+        {
+          "condition": "If Wren can get the same week off",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:bab9f2935bcb0d36f9dd4558f9306bfad8337ed294b32e5bac3d0b61e4cd198e#28ad0d2c-4ff7-5029-80aa-f106791f88ca",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bab9f2935bcb0d36f9dd4558f9306bfad8337ed294b32e5bac3d0b61e4cd198e#28ad0d2c-4ff7-5029-80aa-f106791f88ca",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3cba71a0-b91c-54b8-848b-86399f52f005",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-06-10T21:01:00Z",
+      "verbatim": "You and Wren are booking a cottage for half-term week.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9e0b14a7131978fc53a4f88de3fb162090e527042eade0ebac83979337e62a91#3cba71a0-b91c-54b8-848b-86399f52f005",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:9e0b14a7131978fc53a4f88de3fb162090e527042eade0ebac83979337e62a91#3cba71a0-b91c-54b8-848b-86399f52f005",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "77db6458-1d50-5119-892d-9d3f41e4e8e0",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-07-02T19:00:00Z",
+      "verbatim": "Wren says her leave got moved to the week after half-term.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:7e4ce0552ca19ef19c3f04babdba18919bf6e0d016bc88752f940c1ab7935513#77db6458-1d50-5119-892d-9d3f41e4e8e0",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:7e4ce0552ca19ef19c3f04babdba18919bf6e0d016bc88752f940c1ab7935513#77db6458-1d50-5119-892d-9d3f41e4e8e0",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "28ad0d2c-4ff7-5029-80aa-f106791f88ca",
+      "question_id": "362489e9-cf03-567f-81c1-ddd5eb01f606",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "3cba71a0-b91c-54b8-848b-86399f52f005",
+      "question_id": "362489e9-cf03-567f-81c1-ddd5eb01f606",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "77db6458-1d50-5119-892d-9d3f41e4e8e0",
+      "question_id": "362489e9-cf03-567f-81c1-ddd5eb01f606",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

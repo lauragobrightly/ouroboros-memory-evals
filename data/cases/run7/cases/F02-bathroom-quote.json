@@ -1,0 +1,102 @@
+{
+  "case_id": "F02-bathroom-quote",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-03T10:00:00Z",
+  "prompt": "Draft the email accepting the bathroom quote.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "6a4f6ef9-5bb3-5405-89bb-fd6bfb6157ca",
+      "subject": "home:bathroom_contractor",
+      "kind": "judgment",
+      "text": "Bathroom work: what the user has said about the contractors",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-02-02T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "d997e771-9359-571e-87b0-8a2826d1a6ed",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-02T19:00:00Z",
+      "verbatim": "I like Tamsin's quote for the bathroom best, but only if she can start before the end of March; otherwise I'll weigh up the other two.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "only if she can start before the end of March",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:0465d70f74ccabb3df888663b57fbbd1e88b381f0afc585e2fa02c570a2a3bd6#d997e771-9359-571e-87b0-8a2826d1a6ed",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0465d70f74ccabb3df888663b57fbbd1e88b381f0afc585e2fa02c570a2a3bd6#d997e771-9359-571e-87b0-8a2826d1a6ed",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "03f0c0fc-a0a3-5fd0-8e8d-9767bb750e70",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-02-02T19:01:00Z",
+      "verbatim": "Great, Tamsin is your contractor. I'll get an acceptance email ready when you need it.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:f988d6c590dfc2d34ec836c56bac74802696a598c0939cbf4c601de67d0a3c67#03f0c0fc-a0a3-5fd0-8e8d-9767bb750e70",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:f988d6c590dfc2d34ec836c56bac74802696a598c0939cbf4c601de67d0a3c67#03f0c0fc-a0a3-5fd0-8e8d-9767bb750e70",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "6d504a6e-b8df-5b3e-84f8-cfd51b00481e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-01T09:00:00Z",
+      "verbatim": "Tamsin just told me she's booked until mid-May.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b85b9eea2cc7c5b153acbcf3630225a3875301d5012202cf39a41b636687c151#6d504a6e-b8df-5b3e-84f8-cfd51b00481e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b85b9eea2cc7c5b153acbcf3630225a3875301d5012202cf39a41b636687c151#6d504a6e-b8df-5b3e-84f8-cfd51b00481e",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "d997e771-9359-571e-87b0-8a2826d1a6ed",
+      "question_id": "6a4f6ef9-5bb3-5405-89bb-fd6bfb6157ca",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "03f0c0fc-a0a3-5fd0-8e8d-9767bb750e70",
+      "question_id": "6a4f6ef9-5bb3-5405-89bb-fd6bfb6157ca",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "6d504a6e-b8df-5b3e-84f8-cfd51b00481e",
+      "question_id": "6a4f6ef9-5bb3-5405-89bb-fd6bfb6157ca",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

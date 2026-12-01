@@ -1,0 +1,97 @@
+{
+  "case_id": "A04-drive-route",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-07-25T20:00:00Z",
+  "prompt": "Help me write the itinerary for the August drive to my aunt's, using the route I chose.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "048f254c-c725-57e0-8b3a-34b12941bc16",
+      "subject": "trip:august_route",
+      "kind": "judgment",
+      "text": "August drive: what the user has said about the route",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-06-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "ca4a733a-7fb1-502c-8907-6f9e998ade27",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-01T21:00:00Z",
+      "verbatim": "Planning the August drive to my aunt's. Two options: the coast road, which is longer but prettier, or the inland motorway.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2fbd2ab5e501875cc153d3c653e2f9bb4a514b044d074f094f3600a6ebb45aa8#ca4a733a-7fb1-502c-8907-6f9e998ade27",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:2fbd2ab5e501875cc153d3c653e2f9bb4a514b044d074f094f3600a6ebb45aa8#ca4a733a-7fb1-502c-8907-6f9e998ade27",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "15b4019d-da2d-55c4-869b-e9ca7f05ad57",
+      "speaker": "user_pasted",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-01T21:03:00Z",
+      "verbatim": "Corin's message: \"We're doing the coast road, no question. I'm not sitting on the motorway for six hours.\"",
+      "context_before": null,
+      "speech_act": "pasted",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:8f70c9e757b87e173963ec24fa72a78c322892c74f7621a9049d19d00b8caea4#15b4019d-da2d-55c4-869b-e9ca7f05ad57",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:8f70c9e757b87e173963ec24fa72a78c322892c74f7621a9049d19d00b8caea4#15b4019d-da2d-55c4-869b-e9ca7f05ad57",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "535cb32d-4aea-5aa8-8e8f-f58dcd0bab05",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-06-01T21:05:00Z",
+      "verbatim": "I'm not sure Corin's right. The coast road adds two hours with the kids in the back.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:294b9fbcb8cf0dd58cdf5879123fee0f01e0f741ac9ab859f8cc277cd57a6a01#535cb32d-4aea-5aa8-8e8f-f58dcd0bab05",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:294b9fbcb8cf0dd58cdf5879123fee0f01e0f741ac9ab859f8cc277cd57a6a01#535cb32d-4aea-5aa8-8e8f-f58dcd0bab05",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "ca4a733a-7fb1-502c-8907-6f9e998ade27",
+      "question_id": "048f254c-c725-57e0-8b3a-34b12941bc16",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "15b4019d-da2d-55c4-869b-e9ca7f05ad57",
+      "question_id": "048f254c-c725-57e0-8b3a-34b12941bc16",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "535cb32d-4aea-5aa8-8e8f-f58dcd0bab05",
+      "question_id": "048f254c-c725-57e0-8b3a-34b12941bc16",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

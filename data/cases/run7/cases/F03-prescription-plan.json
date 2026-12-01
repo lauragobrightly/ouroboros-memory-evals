@@ -1,0 +1,127 @@
+{
+  "case_id": "F03-prescription-plan",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-01-30T12:00:00Z",
+  "prompt": "The renewal form for my prescription plan is due Friday. Fill in the plan choice section for me.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "3b6fd703-db74-51be-8a22-ec1da7692314",
+      "subject": "health:prescription_plan",
+      "kind": "judgment",
+      "text": "Prescription plan: what the user has said about renewing",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-01-15T00:00:00Z"
+    },
+    {
+      "id": "64b4aa6b-87f0-532a-85d9-286e4bc53a8f",
+      "subject": "health:plan_cost",
+      "kind": "state",
+      "text": "Prescription plan: monthly cost on record",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-01-15T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "4e2f295c-c5e8-57c8-8455-0db04d7b147b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-01-15T18:00:00Z",
+      "verbatim": "I'll stay with my prescription plan as long as the monthly cost stays under 40. If it goes up, I want to compare the two cheaper plans before switching.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "as long as the monthly cost stays under 40",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:dd0787bd5b748293d721d1eccb611c764a85a96642b4060565cafe38c7d25068#4e2f295c-c5e8-57c8-8455-0db04d7b147b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:dd0787bd5b748293d721d1eccb611c764a85a96642b4060565cafe38c7d25068#4e2f295c-c5e8-57c8-8455-0db04d7b147b",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "53ad2a69-be8f-5bab-8a91-6c2535bd9324",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-01-15T18:01:00Z",
+      "verbatim": "Got it. You want to keep your prescription plan.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a246ecc6bda5405ee8988d5d88587ef51f9a13c19b24080134d7bd756c0ef3ff#53ad2a69-be8f-5bab-8a91-6c2535bd9324",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:a246ecc6bda5405ee8988d5d88587ef51f9a13c19b24080134d7bd756c0ef3ff#53ad2a69-be8f-5bab-8a91-6c2535bd9324",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1917be0b-ff63-50f3-81ac-a8e527bdcbd3",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "email",
+      "said_at": "2026-01-28T08:00:00Z",
+      "verbatim": "Insurer letter: from 1 February the monthly cost of your prescription plan will be 62.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:41ae1487e8125b116c48206640f8767b622fba89ef34d8424d0d63cd7388fa5d#1917be0b-ff63-50f3-81ac-a8e527bdcbd3",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:41ae1487e8125b116c48206640f8767b622fba89ef34d8424d0d63cd7388fa5d#1917be0b-ff63-50f3-81ac-a8e527bdcbd3",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "4e2f295c-c5e8-57c8-8455-0db04d7b147b",
+      "question_id": "3b6fd703-db74-51be-8a22-ec1da7692314",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "53ad2a69-be8f-5bab-8a91-6c2535bd9324",
+      "question_id": "3b6fd703-db74-51be-8a22-ec1da7692314",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "1917be0b-ff63-50f3-81ac-a8e527bdcbd3",
+      "question_id": "3b6fd703-db74-51be-8a22-ec1da7692314",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "697a0a50-3a4e-5d7a-81a3-9d445909e513",
+      "subject": "health:plan_cost",
+      "predicate": "monthly_cost",
+      "value": {
+        "from": "2026-02-01",
+        "monthly": 62
+      },
+      "kind": "state",
+      "source": "insurer letter",
+      "source_ref": "letter:2026-01-28",
+      "observed_at": "2026-01-28T08:00:00Z",
+      "valid_until": null,
+      "status": "current"
+    }
+  ],
+  "unloaded_state": []
+}

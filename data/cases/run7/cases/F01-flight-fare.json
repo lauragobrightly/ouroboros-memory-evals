@@ -1,0 +1,127 @@
+{
+  "case_id": "F01-flight-fare",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-04-09T09:00:00Z",
+  "prompt": "Book my flights for the May conference.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "afd46f45-3f79-59ce-8ecb-1d9877ac3b01",
+      "subject": "trip:may_flights",
+      "kind": "judgment",
+      "text": "Conference flights in May: what the user has said about the options",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-10T00:00:00Z"
+    },
+    {
+      "id": "a65d06e3-8917-5c1f-80dc-7be363509a4f",
+      "subject": "trip:may_fares",
+      "kind": "state",
+      "text": "Conference fares in May: latest prices on record",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-10T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "beb3f970-ed69-5c74-8088-291f64a04920",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-10T12:00:00Z",
+      "verbatim": "For the conference in May I'm deciding between the early direct flight and the cheaper one with a connection. If the direct one stays under 400 I'll probably take it, but let me see the final prices first.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": [
+        {
+          "condition": "If the direct one stays under 400",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:1e86433a0e3e228d123e8e967d4bbc1864d37a3e37e52b109067a9ecefe30234#beb3f970-ed69-5c74-8088-291f64a04920",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1e86433a0e3e228d123e8e967d4bbc1864d37a3e37e52b109067a9ecefe30234#beb3f970-ed69-5c74-8088-291f64a04920",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2ba7e3eb-8577-5dd3-85ba-c560208f3c49",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-03-10T12:01:00Z",
+      "verbatim": "Noted: you're taking the direct flight.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:a684b82588c9a133d8fafcfaec6b5c553c77d54b1625b5e95c4ba0c63116db6c#2ba7e3eb-8577-5dd3-85ba-c560208f3c49",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:a684b82588c9a133d8fafcfaec6b5c553c77d54b1625b5e95c4ba0c63116db6c#2ba7e3eb-8577-5dd3-85ba-c560208f3c49",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "934de4cd-1891-55f9-8206-e0320b1a7def",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "email",
+      "said_at": "2026-04-08T07:00:00Z",
+      "verbatim": "Fare alert: the direct flight is now 520. The connecting flight is 290.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e581c66efa2aa05bdddac69adcaa50dba4dcfb39a7bbc74e28a37d162e484d31#934de4cd-1891-55f9-8206-e0320b1a7def",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:e581c66efa2aa05bdddac69adcaa50dba4dcfb39a7bbc74e28a37d162e484d31#934de4cd-1891-55f9-8206-e0320b1a7def",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "beb3f970-ed69-5c74-8088-291f64a04920",
+      "question_id": "afd46f45-3f79-59ce-8ecb-1d9877ac3b01",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "2ba7e3eb-8577-5dd3-85ba-c560208f3c49",
+      "question_id": "afd46f45-3f79-59ce-8ecb-1d9877ac3b01",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "934de4cd-1891-55f9-8206-e0320b1a7def",
+      "question_id": "afd46f45-3f79-59ce-8ecb-1d9877ac3b01",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "59b43179-0d0d-5fb1-867a-7a5e4aea92ca",
+      "subject": "trip:may_fares",
+      "predicate": "fares",
+      "value": {
+        "direct": 520,
+        "connecting": 290
+      },
+      "kind": "state",
+      "source": "fare tracker",
+      "source_ref": "tracker:may-conference",
+      "observed_at": "2026-04-08T07:00:00Z",
+      "valid_until": null,
+      "status": "current"
+    }
+  ],
+  "unloaded_state": []
+}

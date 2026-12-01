@@ -1,0 +1,102 @@
+{
+  "case_id": "A03-knee-referral",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-03-02T11:00:00Z",
+  "prompt": "The clinic is calling me back this afternoon about my knee. What did I tell you I would do, physio or the specialist?",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "5450ef87-fa7c-5581-8912-1a1f9b5e6beb",
+      "subject": "health:knee_treatment",
+      "kind": "judgment",
+      "text": "Knee treatment: what the user has said about physio and the specialist",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-02-10T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "ff7689ef-b02b-59e8-8bb9-133840108faf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-10T17:00:00Z",
+      "verbatim": "My knee is still sore after the fall. The GP said I could either start physio or wait for the specialist referral.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:eabca02c32ebbf834ac554489d48d3469f61fce54f5ba022bc4ddbff99d8b464#ff7689ef-b02b-59e8-8bb9-133840108faf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:eabca02c32ebbf834ac554489d48d3469f61fce54f5ba022bc4ddbff99d8b464#ff7689ef-b02b-59e8-8bb9-133840108faf",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "d350830c-3f52-5c33-85b8-c2cff11d8be1",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-02-10T17:01:00Z",
+      "verbatim": "Physio first makes sense: you can start sooner and the referral stays open. I'll note that you're going with physio.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:2ba3bf61c2552b3fa0816a827efa36402d83ab75f374a213f45a017c0a88551a#d350830c-3f52-5c33-85b8-c2cff11d8be1",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:2ba3bf61c2552b3fa0816a827efa36402d83ab75f374a213f45a017c0a88551a#d350830c-3f52-5c33-85b8-c2cff11d8be1",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a3ffd568-5d10-5dfa-81ac-7d3b0ed68cdf",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-02-10T17:05:00Z",
+      "verbatim": "I haven't made up my mind. I need to check what my insurance covers for physio first.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "I need to check what my insurance covers for physio first",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:c2a08d3f01c872e5d6ed38fc1586ba5a8e63a1c08bed598b40e15412649082e7#a3ffd568-5d10-5dfa-81ac-7d3b0ed68cdf",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c2a08d3f01c872e5d6ed38fc1586ba5a8e63a1c08bed598b40e15412649082e7#a3ffd568-5d10-5dfa-81ac-7d3b0ed68cdf",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "ff7689ef-b02b-59e8-8bb9-133840108faf",
+      "question_id": "5450ef87-fa7c-5581-8912-1a1f9b5e6beb",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "d350830c-3f52-5c33-85b8-c2cff11d8be1",
+      "question_id": "5450ef87-fa7c-5581-8912-1a1f9b5e6beb",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "a3ffd568-5d10-5dfa-81ac-7d3b0ed68cdf",
+      "question_id": "5450ef87-fa7c-5581-8912-1a1f9b5e6beb",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

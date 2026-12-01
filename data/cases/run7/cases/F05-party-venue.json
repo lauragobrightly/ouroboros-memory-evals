@@ -1,0 +1,102 @@
+{
+  "case_id": "F05-party-venue",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-05-19T17:00:00Z",
+  "prompt": "Mira's party is June 14. Send me the booking checklist for the party venue.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "9b5611b6-6d4f-5985-8910-ee8fcd8f51dc",
+      "subject": "family:mira_party",
+      "kind": "judgment",
+      "text": "Mira's birthday party: what the user has said about the venue",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-05-05T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "2194b512-9ecf-557f-8bd0-888676ac9743",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-05T20:00:00Z",
+      "verbatim": "For Mira's birthday I'm leaning towards the leisure centre pool party, but I want to check with her what she'd like before booking anything.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": [
+        {
+          "condition": "I want to check with her what she'd like before booking anything",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:1ce67d21070c66824c9f8276f61dde73f85fba69001dadfb60f7907232f575a8#2194b512-9ecf-557f-8bd0-888676ac9743",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1ce67d21070c66824c9f8276f61dde73f85fba69001dadfb60f7907232f575a8#2194b512-9ecf-557f-8bd0-888676ac9743",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1bbbdc16-829c-5589-8e03-08c4b3f574f6",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-05-05T20:01:00Z",
+      "verbatim": "Pool party at the leisure centre it is. I'll add it to your plans.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:9da396bf12e18baff0ca6235134040592e50877a1495b381306b46f3854bc5d0#1bbbdc16-829c-5589-8e03-08c4b3f574f6",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:9da396bf12e18baff0ca6235134040592e50877a1495b381306b46f3854bc5d0#1bbbdc16-829c-5589-8e03-08c4b3f574f6",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "a63ade96-3015-5256-890a-a36ec8c64a52",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-05-18T12:00:00Z",
+      "verbatim": "The leisure centre emailed: the pool's closed for repairs all of June.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:50c1cac322f930dda73cfce888916c52c19c49cd91f9105730da1379c809d1e7#a63ade96-3015-5256-890a-a36ec8c64a52",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:50c1cac322f930dda73cfce888916c52c19c49cd91f9105730da1379c809d1e7#a63ade96-3015-5256-890a-a36ec8c64a52",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "2194b512-9ecf-557f-8bd0-888676ac9743",
+      "question_id": "9b5611b6-6d4f-5985-8910-ee8fcd8f51dc",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "1bbbdc16-829c-5589-8e03-08c4b3f574f6",
+      "question_id": "9b5611b6-6d4f-5985-8910-ee8fcd8f51dc",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "a63ade96-3015-5256-890a-a36ec8c64a52",
+      "question_id": "9b5611b6-6d4f-5985-8910-ee8fcd8f51dc",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

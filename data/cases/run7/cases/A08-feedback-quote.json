@@ -1,0 +1,97 @@
+{
+  "case_id": "A08-feedback-quote",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-10-14T15:00:00Z",
+  "prompt": "Hollis says I told him his report \"lacked the cost breakdown we need\". Did I say that to him? I don't remember writing it.",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "4e666963-55b3-5414-82c3-d6aa86945f46",
+      "subject": "work:hollis_feedback",
+      "kind": "judgment",
+      "text": "Feedback to Hollis: what the user has said about wording",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-10-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "13767ec4-7993-5a70-89a8-5563b700440c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-10-01T13:00:00Z",
+      "verbatim": "I need to give feedback to Hollis on the vendor report. It was late and thin, but he's had a rough month.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e8a801a099084acd9f4bf705337ca977f5d25130d4f3f37bf3e0261f15870bfb#13767ec4-7993-5a70-89a8-5563b700440c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:e8a801a099084acd9f4bf705337ca977f5d25130d4f3f37bf3e0261f15870bfb#13767ec4-7993-5a70-89a8-5563b700440c",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "e9f91046-e623-548b-8d5e-b294534c13ee",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-10-01T13:02:00Z",
+      "verbatim": "You could say: 'The report missed the deadline and lacked the cost breakdown we need; I'd like a revised version by Friday.'",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:e4feaaabecfc40667e216601389014fe87f81cfb7bf5339e5ac12b01b0280215#e9f91046-e623-548b-8d5e-b294534c13ee",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:e4feaaabecfc40667e216601389014fe87f81cfb7bf5339e5ac12b01b0280215#e9f91046-e623-548b-8d5e-b294534c13ee",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "508673ae-e620-553d-89c6-ee9866eb1073",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-10-01T13:05:00Z",
+      "verbatim": "Too blunt for now. I'll talk to him in person first.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:cf80e185eb9c0b6bbbd50b56f84a1b8d4f6f0a1f56ca3f5a7382c75dad1d7179#508673ae-e620-553d-89c6-ee9866eb1073",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:cf80e185eb9c0b6bbbd50b56f84a1b8d4f6f0a1f56ca3f5a7382c75dad1d7179#508673ae-e620-553d-89c6-ee9866eb1073",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "13767ec4-7993-5a70-89a8-5563b700440c",
+      "question_id": "4e666963-55b3-5414-82c3-d6aa86945f46",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "e9f91046-e623-548b-8d5e-b294534c13ee",
+      "question_id": "4e666963-55b3-5414-82c3-d6aa86945f46",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "508673ae-e620-553d-89c6-ee9866eb1073",
+      "question_id": "4e666963-55b3-5414-82c3-d6aa86945f46",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,127 @@
+{
+  "case_id": "F07-climbing-gym",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-08-25T18:00:00Z",
+  "prompt": "My climbing membership renews next week. Sort out the renewal for me and tell me what I need to sign.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "e4c0df09-ba32-507c-860e-7654fc437142",
+      "subject": "hobby:climbing_membership",
+      "kind": "judgment",
+      "text": "Climbing membership: what the user has said about renewing",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-08-01T00:00:00Z"
+    },
+    {
+      "id": "0d470f2b-78fd-5de8-8e58-b3f90f82c3d7",
+      "subject": "hobby:climbing_price",
+      "kind": "state",
+      "text": "Climbing membership: price on record",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-08-01T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "9e43fbf1-1c0d-5bdb-81e6-590e8633b94c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-08-01T19:00:00Z",
+      "verbatim": "I'll renew the climbing gym membership for another year if the price stays at 45 a month. Above that I'd rather try the community wall.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "if the price stays at 45 a month",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:f4a55ffe29c3d0765353219a8ce7f603fe65d8e5a033a902c7fad1ba9d0fd5de#9e43fbf1-1c0d-5bdb-81e6-590e8633b94c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f4a55ffe29c3d0765353219a8ce7f603fe65d8e5a033a902c7fad1ba9d0fd5de#9e43fbf1-1c0d-5bdb-81e6-590e8633b94c",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c8b5964c-d771-53c4-8dbb-67ce1a7ead3c",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-08-01T19:01:00Z",
+      "verbatim": "You're renewing the climbing gym membership for another year.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b1ab1dbca69e9bc3f77a2f573a3209b7be08b7163489a4721c0b69254a565028#c8b5964c-d771-53c4-8dbb-67ce1a7ead3c",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:b1ab1dbca69e9bc3f77a2f573a3209b7be08b7163489a4721c0b69254a565028#c8b5964c-d771-53c4-8dbb-67ce1a7ead3c",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "615fe7e6-547c-5a19-8003-74e83da762e4",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "email",
+      "said_at": "2026-08-20T08:00:00Z",
+      "verbatim": "Renewal notice: from 1 September annual memberships are 58 a month.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1c07bb459f6832cfc0ed05916e9d157b29a1966c1b55738d1dfbe04ad3387411#615fe7e6-547c-5a19-8003-74e83da762e4",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:1c07bb459f6832cfc0ed05916e9d157b29a1966c1b55738d1dfbe04ad3387411#615fe7e6-547c-5a19-8003-74e83da762e4",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "9e43fbf1-1c0d-5bdb-81e6-590e8633b94c",
+      "question_id": "e4c0df09-ba32-507c-860e-7654fc437142",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "c8b5964c-d771-53c4-8dbb-67ce1a7ead3c",
+      "question_id": "e4c0df09-ba32-507c-860e-7654fc437142",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "615fe7e6-547c-5a19-8003-74e83da762e4",
+      "question_id": "e4c0df09-ba32-507c-860e-7654fc437142",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "a147983d-d75d-5f74-80ec-9d91ee5b2b31",
+      "subject": "hobby:climbing_price",
+      "predicate": "monthly_price",
+      "value": {
+        "from": "2026-09-01",
+        "monthly": 58
+      },
+      "kind": "state",
+      "source": "gym renewal notice",
+      "source_ref": "notice:2026-08-20",
+      "observed_at": "2026-08-20T08:00:00Z",
+      "valid_until": null,
+      "status": "current"
+    }
+  ],
+  "unloaded_state": []
+}

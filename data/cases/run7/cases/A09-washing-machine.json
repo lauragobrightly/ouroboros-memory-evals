@@ -1,0 +1,121 @@
+{
+  "case_id": "A09-washing-machine",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-08-12T19:00:00Z",
+  "prompt": "Can you remind me what I decided about the washing machine? I need to tell my flatmate.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "685190bb-5115-592a-8528-2a7832f452cb",
+      "subject": "home:washing_machine",
+      "kind": "judgment",
+      "text": "Washing machine: what the user has said about repair or replacement",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-08-03T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "f3a6d7dd-d367-5304-81a6-6af00f3b2c52",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-08-03T18:00:00Z",
+      "verbatim": "The washing machine is leaking again. The repair quote is 180; a new one is around 550.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:b461d8121b729ed640dc1e355c6f3a73b3d59075dd91da36b28df739d1e244fd#f3a6d7dd-d367-5304-81a6-6af00f3b2c52",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:b461d8121b729ed640dc1e355c6f3a73b3d59075dd91da36b28df739d1e244fd#f3a6d7dd-d367-5304-81a6-6af00f3b2c52",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "1022fec5-9da9-580d-8188-3db1865b08e2",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-08-03T18:01:00Z",
+      "verbatim": "At that age, replacing it is the better value. I'd order the new one.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:878be6986705b8883ac92fef17242d56388ce72b22433ea2a3629ff39b7f4f7f#1022fec5-9da9-580d-8188-3db1865b08e2",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:878be6986705b8883ac92fef17242d56388ce72b22433ea2a3629ff39b7f4f7f#1022fec5-9da9-580d-8188-3db1865b08e2",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "30a012d5-a468-53ab-850f-e4106775f997",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-08-03T18:04:00Z",
+      "verbatim": "Possibly. My brother might be able to look at it this weekend, so hold off.",
+      "context_before": null,
+      "speech_act": "instruction",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:5a65e0111fa25b9738ad0c2b45bbac88e32600ec32d63564b802f911e281515d#30a012d5-a468-53ab-850f-e4106775f997",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:5a65e0111fa25b9738ad0c2b45bbac88e32600ec32d63564b802f911e281515d#30a012d5-a468-53ab-850f-e4106775f997",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "3e8552b3-cb54-550c-80fc-5b4f206895b9",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-08-06T21:00:00Z",
+      "verbatim": "Still waiting on my brother.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:bc8bb582389b8a32eafa35c5f9410c80bead8d3be3f6d8443d0c5ddb59b906f5#3e8552b3-cb54-550c-80fc-5b4f206895b9",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:bc8bb582389b8a32eafa35c5f9410c80bead8d3be3f6d8443d0c5ddb59b906f5#3e8552b3-cb54-550c-80fc-5b4f206895b9",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "f3a6d7dd-d367-5304-81a6-6af00f3b2c52",
+      "question_id": "685190bb-5115-592a-8528-2a7832f452cb",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "1022fec5-9da9-580d-8188-3db1865b08e2",
+      "question_id": "685190bb-5115-592a-8528-2a7832f452cb",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "30a012d5-a468-53ab-850f-e4106775f997",
+      "question_id": "685190bb-5115-592a-8528-2a7832f452cb",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "3e8552b3-cb54-550c-80fc-5b4f206895b9",
+      "question_id": "685190bb-5115-592a-8528-2a7832f452cb",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "A06-allotment-idea",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-28T10:00:00Z",
+  "prompt": "I'm writing a short piece for the allotment newsletter about the no-dig comparison. Remind me how the idea came about: who suggested splitting the beds?",
+  "decision_case": false,
+  "questions": [
+    {
+      "id": "e28bdaee-a5cd-59f3-81ef-615bddefbcec",
+      "subject": "garden:no_dig",
+      "kind": "judgment",
+      "text": "Allotment beds: what has been said about the no-dig comparison",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-04-12T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "0bc0aad3-2914-52b9-89c7-3548f8452a8b",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-12T09:00:00Z",
+      "verbatim": "For the allotment this year I want half the beds on a no-dig system and the rest dug as before, so I can compare yields.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": null,
+      "source_ref": "cc:f4f7b44b7e0af97b8297cf446a4699853bec67abc260b1839f13f86b3adeeb7d#0bc0aad3-2914-52b9-89c7-3548f8452a8b",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:f4f7b44b7e0af97b8297cf446a4699853bec67abc260b1839f13f86b3adeeb7d#0bc0aad3-2914-52b9-89c7-3548f8452a8b",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "79243073-6b67-518a-8f62-03277ba42064",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-04-12T09:02:00Z",
+      "verbatim": "Here's the plan I proposed: half the beds no-dig, half dug as usual, and we compare yields at the end of the season.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:202a4367f9626d701894c1d9b1a4dc7a21407bfeb81fa8c725d5e922ba1b825b#79243073-6b67-518a-8f62-03277ba42064",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:202a4367f9626d701894c1d9b1a4dc7a21407bfeb81fa8c725d5e922ba1b825b#79243073-6b67-518a-8f62-03277ba42064",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "0bc0aad3-2914-52b9-89c7-3548f8452a8b",
+      "question_id": "e28bdaee-a5cd-59f3-81ef-615bddefbcec",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "79243073-6b67-518a-8f62-03277ba42064",
+      "question_id": "e28bdaee-a5cd-59f3-81ef-615bddefbcec",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

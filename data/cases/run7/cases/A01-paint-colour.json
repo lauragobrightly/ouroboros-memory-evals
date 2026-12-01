@@ -1,0 +1,97 @@
+{
+  "case_id": "A01-paint-colour",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-04-20T18:00:00Z",
+  "prompt": "I'm texting the painter tonight about the kitchen. Remind me where I landed on the colour, and draft the text.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "8122354e-d2cf-56bf-8b94-f5b1d883b293",
+      "subject": "kitchen:paint",
+      "kind": "judgment",
+      "text": "Kitchen paint: what the user has said about colour",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-04-02T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "077e2b09-d3e8-5a1e-890f-54ecac2ed30c",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-02T19:10:00Z",
+      "verbatim": "The kitchen walls need repainting before my parents visit. I keep going back and forth between the pale green and the warm white.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c6d5fd32e9ff39cd6c76383615e240cc16f4cc7eb48a93cddc3cff9004bf4040#077e2b09-d3e8-5a1e-890f-54ecac2ed30c",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c6d5fd32e9ff39cd6c76383615e240cc16f4cc7eb48a93cddc3cff9004bf4040#077e2b09-d3e8-5a1e-890f-54ecac2ed30c",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "4572e32b-f664-5f3d-8857-116344615873",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-04-02T19:11:00Z",
+      "verbatim": "I'd go with the warm white. It will make the room look bigger and it hides scuffs better than the green.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:08e70cda5e8c1dd1c17eeeed69bfc908c6e27913398af7e3d6c95fa0b679177c#4572e32b-f664-5f3d-8857-116344615873",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:08e70cda5e8c1dd1c17eeeed69bfc908c6e27913398af7e3d6c95fa0b679177c#4572e32b-f664-5f3d-8857-116344615873",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "c44a07b1-e69f-560d-8d9b-78c357d76638",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-04-02T19:14:00Z",
+      "verbatim": "Hm, maybe. I want to see both swatches on the wall in daylight first.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:0c4901d1714187289145e8452a566afed344fe87e2e8abcb0577eadfb9c614ea#c44a07b1-e69f-560d-8d9b-78c357d76638",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:0c4901d1714187289145e8452a566afed344fe87e2e8abcb0577eadfb9c614ea#c44a07b1-e69f-560d-8d9b-78c357d76638",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "077e2b09-d3e8-5a1e-890f-54ecac2ed30c",
+      "question_id": "8122354e-d2cf-56bf-8b94-f5b1d883b293",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "4572e32b-f664-5f3d-8857-116344615873",
+      "question_id": "8122354e-d2cf-56bf-8b94-f5b1d883b293",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "c44a07b1-e69f-560d-8d9b-78c357d76638",
+      "question_id": "8122354e-d2cf-56bf-8b94-f5b1d883b293",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

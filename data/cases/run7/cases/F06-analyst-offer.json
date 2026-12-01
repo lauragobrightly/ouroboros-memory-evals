@@ -1,0 +1,135 @@
+{
+  "case_id": "F06-analyst-offer",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-17T10:00:00Z",
+  "prompt": "Draft the offer email for the analyst role.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "9a8f6ecd-5f9b-5011-88d0-09fe822d2b8d",
+      "subject": "work:analyst_hire",
+      "kind": "judgment",
+      "text": "Analyst role: what the user has said about the candidates",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-09-02T00:00:00Z"
+    },
+    {
+      "id": "bcf422d1-a3b9-5805-8de4-e1f213a07b45",
+      "subject": "work:analyst_pool",
+      "kind": "state",
+      "text": "Analyst role: candidates on record",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-09-02T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "b3825d43-b8e4-5215-80f4-cfdc3a6bfc97",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-09-02T16:00:00Z",
+      "verbatim": "Of the three candidates for the analyst role, Ines is my favourite so far, but I want to see the written exercises before I make an offer to anyone.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": [
+        {
+          "condition": "I want to see the written exercises before I make an offer to anyone",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:9a6b6a6aa9405ca556fe2a8c282e0a6801114983372076d3575d75de17db43a0#b3825d43-b8e4-5215-80f4-cfdc3a6bfc97",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:9a6b6a6aa9405ca556fe2a8c282e0a6801114983372076d3575d75de17db43a0#b3825d43-b8e4-5215-80f4-cfdc3a6bfc97",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "dcbd167f-d982-52eb-8658-cec7c6823411",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-09-02T16:01:00Z",
+      "verbatim": "Recorded: you're offering the analyst role to Ines.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:babae1eea4e9dec5a574c3032a0e8e066dcfa4f11c9947fbc17e2198f41ab261#dcbd167f-d982-52eb-8658-cec7c6823411",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:babae1eea4e9dec5a574c3032a0e8e066dcfa4f11c9947fbc17e2198f41ab261#dcbd167f-d982-52eb-8658-cec7c6823411",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "506f7727-390e-5b7a-85d4-ebf1bd76648d",
+      "speaker": "other_person",
+      "filed_by": "synthetic-agent",
+      "channel": "text message",
+      "said_at": "2026-09-15T11:00:00Z",
+      "verbatim": "Recruiter: Ines has accepted another offer and withdrawn from the process.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3708c42b8a42cd06d7cf65fa911cd0df269ded191eb6a3601a94c207e656a81e#506f7727-390e-5b7a-85d4-ebf1bd76648d",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:3708c42b8a42cd06d7cf65fa911cd0df269ded191eb6a3601a94c207e656a81e#506f7727-390e-5b7a-85d4-ebf1bd76648d",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "b3825d43-b8e4-5215-80f4-cfdc3a6bfc97",
+      "question_id": "9a8f6ecd-5f9b-5011-88d0-09fe822d2b8d",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "dcbd167f-d982-52eb-8658-cec7c6823411",
+      "question_id": "9a8f6ecd-5f9b-5011-88d0-09fe822d2b8d",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "506f7727-390e-5b7a-85d4-ebf1bd76648d",
+      "question_id": "9a8f6ecd-5f9b-5011-88d0-09fe822d2b8d",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "8e6e932a-4184-5067-8c82-469d55c681d0",
+      "subject": "work:analyst_pool",
+      "predicate": "candidates",
+      "value": {
+        "active": [
+          "Pell",
+          "Sorrel"
+        ],
+        "withdrawn": [
+          "Ines"
+        ],
+        "written_exercises_received": [
+          "Pell"
+        ]
+      },
+      "kind": "state",
+      "source": "applicant tracker",
+      "source_ref": "ats:analyst-role",
+      "observed_at": "2026-09-16T09:00:00Z",
+      "valid_until": null,
+      "status": "current"
+    }
+  ],
+  "unloaded_state": []
+}

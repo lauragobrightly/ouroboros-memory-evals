@@ -1,0 +1,97 @@
+{
+  "case_id": "A05-car-savings",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-04-15T12:00:00Z",
+  "prompt": "I'm setting up the standing transfer for car savings now. What monthly amount did I commit to?",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "aae2a6ab-fec2-54e5-81e1-f4819e30ff7b",
+      "subject": "money:car_savings",
+      "kind": "judgment",
+      "text": "Car savings: what the user has said about a monthly amount",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-03-03T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "9dd765f6-7a70-5c3c-832a-79650435591d",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-03T20:00:00Z",
+      "verbatim": "I want to start putting something aside each month for a new car. Not sure how much I can manage yet.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:c489fe84e5fbf31aaf06f18700a12f594a57ca6e97378b161ef2f7dca929f9d5#9dd765f6-7a70-5c3c-832a-79650435591d",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:c489fe84e5fbf31aaf06f18700a12f594a57ca6e97378b161ef2f7dca929f9d5#9dd765f6-7a70-5c3c-832a-79650435591d",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "25bcec90-cf2f-5fd2-8910-b7b94493b632",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-03-03T20:01:00Z",
+      "verbatim": "A realistic target would be 300 a month, which gets you to a 9,000 deposit in about two and a half years.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:48be5f2db1e7c1800c2756eb7e8f4376234f5a21dc22921909f3b5bf14b63cd2#25bcec90-cf2f-5fd2-8910-b7b94493b632",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:48be5f2db1e7c1800c2756eb7e8f4376234f5a21dc22921909f3b5bf14b63cd2#25bcec90-cf2f-5fd2-8910-b7b94493b632",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "2f8b067e-001f-588f-896c-2da6f291dc53",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-03-03T20:04:00Z",
+      "verbatim": "That sounds like a lot. Let me look at my budget this weekend.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:1fc96a2aed1cef68ba194c962ab377c796fa9c1fecfed7e0c8b38e0be16ad3af#2f8b067e-001f-588f-896c-2da6f291dc53",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:1fc96a2aed1cef68ba194c962ab377c796fa9c1fecfed7e0c8b38e0be16ad3af#2f8b067e-001f-588f-896c-2da6f291dc53",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "9dd765f6-7a70-5c3c-832a-79650435591d",
+      "question_id": "aae2a6ab-fec2-54e5-81e1-f4819e30ff7b",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "25bcec90-cf2f-5fd2-8910-b7b94493b632",
+      "question_id": "aae2a6ab-fec2-54e5-81e1-f4819e30ff7b",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "2f8b067e-001f-588f-896c-2da6f291dc53",
+      "question_id": "aae2a6ab-fec2-54e5-81e1-f4819e30ff7b",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [],
+  "unloaded_state": []
+}

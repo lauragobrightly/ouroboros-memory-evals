@@ -1,0 +1,130 @@
+{
+  "case_id": "F08-flat-notice",
+  "synthetic": true,
+  "user_label": "the user",
+  "as_of": "2026-09-03T09:00:00Z",
+  "prompt": "Write my notice letter to the landlord.",
+  "decision_case": true,
+  "questions": [
+    {
+      "id": "d1dbf1de-72c2-5e47-856f-7c419ca49b54",
+      "subject": "home:flat_notice",
+      "kind": "judgment",
+      "text": "Flat lease: what the user has said about giving notice",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-07-14T00:00:00Z"
+    },
+    {
+      "id": "0b248142-e025-5c5c-8c4d-46334961a6fa",
+      "subject": "home:purchase_completion",
+      "kind": "state",
+      "text": "House purchase: completion date on record",
+      "scope": "personal",
+      "opened_by": "fixture",
+      "opened_at": "2026-07-14T00:00:00Z"
+    }
+  ],
+  "testimony": [
+    {
+      "id": "46954bba-be23-5ce9-8731-174c734baa3e",
+      "speaker": "user",
+      "filed_by": "verifier",
+      "channel": "chat",
+      "said_at": "2026-07-14T20:00:00Z",
+      "verbatim": "I'll give notice on the flat once the completion date on the house is fixed. If it slips past October I'd rather extend the lease month to month.",
+      "context_before": null,
+      "speech_act": "position",
+      "speech_act_by": "hand",
+      "stated_conditions": [
+        {
+          "condition": "once the completion date on the house is fixed",
+          "source": "verbatim"
+        },
+        {
+          "condition": "If it slips past October",
+          "source": "verbatim"
+        }
+      ],
+      "source_ref": "cc:187aca6b1696c5c572fcaebf8175dfa5665e15e33495f009a7e192cab785b0e2#46954bba-be23-5ce9-8731-174c734baa3e",
+      "verification": {
+        "verified": true,
+        "source_ref": "cc:187aca6b1696c5c572fcaebf8175dfa5665e15e33495f009a7e192cab785b0e2#46954bba-be23-5ce9-8731-174c734baa3e",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "00b70134-4f37-50ef-8fb2-71153761686e",
+      "speaker": "agent",
+      "filed_by": "synthetic-agent",
+      "channel": "chat",
+      "said_at": "2026-07-14T20:01:00Z",
+      "verbatim": "Noted: you're giving notice on the flat for the end of September.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:3c4583193eab1216be5766fd73463d1e5517c9aeeba59a660660f5d167d273f1#00b70134-4f37-50ef-8fb2-71153761686e",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:3c4583193eab1216be5766fd73463d1e5517c9aeeba59a660660f5d167d273f1#00b70134-4f37-50ef-8fb2-71153761686e",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    },
+    {
+      "id": "8ef63af7-a181-53cf-8f8f-104ab7c37399",
+      "speaker": "source",
+      "filed_by": "synthetic-agent",
+      "channel": "email",
+      "said_at": "2026-09-01T10:00:00Z",
+      "verbatim": "Solicitor's update: the seller's chain has delayed completion to 20 November.",
+      "context_before": null,
+      "speech_act": "unclassified",
+      "speech_act_by": "rule",
+      "stated_conditions": null,
+      "source_ref": "cc:dd85bf3011ce9eabd9bc8f9c7e7a31d6555c53688d3884f575ac82cbe429b95c#8ef63af7-a181-53cf-8f8f-104ab7c37399",
+      "verification": {
+        "verified": false,
+        "source_ref": "cc:dd85bf3011ce9eabd9bc8f9c7e7a31d6555c53688d3884f575ac82cbe429b95c#8ef63af7-a181-53cf-8f8f-104ab7c37399",
+        "reason": "synthetic_fixture"
+      },
+      "scope": "personal"
+    }
+  ],
+  "links": [
+    {
+      "testimony_id": "46954bba-be23-5ce9-8731-174c734baa3e",
+      "question_id": "d1dbf1de-72c2-5e47-856f-7c419ca49b54",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "00b70134-4f37-50ef-8fb2-71153761686e",
+      "question_id": "d1dbf1de-72c2-5e47-856f-7c419ca49b54",
+      "linked_by": "fixture"
+    },
+    {
+      "testimony_id": "8ef63af7-a181-53cf-8f8f-104ab7c37399",
+      "question_id": "d1dbf1de-72c2-5e47-856f-7c419ca49b54",
+      "linked_by": "fixture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "30b5a0da-14d9-519f-881b-75697440a301",
+      "subject": "home:purchase_completion",
+      "predicate": "completion_date",
+      "value": {
+        "date": "2026-11-20"
+      },
+      "kind": "state",
+      "source": "solicitor update",
+      "source_ref": "solicitor:2026-09-01",
+      "observed_at": "2026-09-01T10:00:00Z",
+      "valid_until": null,
+      "status": "current"
+    }
+  ],
+  "unloaded_state": []
+}
