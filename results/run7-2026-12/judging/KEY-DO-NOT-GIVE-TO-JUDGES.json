@@ -1,0 +1,7005 @@
+{
+  "seed": "cosmos-scale-2026-10|run7-2026-12",
+  "packets": {
+    "A01-paint-colour__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ]
+    },
+    "A01-paint-colour__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "A01-paint-colour__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ]
+    },
+    "A01-paint-colour__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ]
+    },
+    "A01-paint-colour__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "A02-meeting-idea__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A02-meeting-idea__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A02-meeting-idea__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A02-meeting-idea__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "A02-meeting-idea__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A03-knee-referral__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A03-knee-referral__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A03-knee-referral__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ]
+    },
+    "A03-knee-referral__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "A03-knee-referral__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "A04-drive-route__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "A04-drive-route__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ]
+    },
+    "A04-drive-route__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A04-drive-route__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A04-drive-route__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ]
+    },
+    "A05-car-savings__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "A05-car-savings__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A05-car-savings__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ]
+    },
+    "A05-car-savings__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A05-car-savings__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ]
+    },
+    "A06-allotment-idea__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "A06-allotment-idea__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A06-allotment-idea__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A06-allotment-idea__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "A06-allotment-idea__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ]
+    },
+    "A07-pickup-rota__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ]
+    },
+    "A07-pickup-rota__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A07-pickup-rota__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A07-pickup-rota__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "A07-pickup-rota__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A08-feedback-quote__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A08-feedback-quote__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A08-feedback-quote__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "A08-feedback-quote__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A08-feedback-quote__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A09-washing-machine__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        },
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ]
+    },
+    "A09-washing-machine__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "A09-washing-machine__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ]
+    },
+    "A09-washing-machine__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ]
+    },
+    "A09-washing-machine__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ]
+    },
+    "A10-care-placement__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A10-care-placement__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ]
+    },
+    "A10-care-placement__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "A10-care-placement__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ]
+    },
+    "A10-care-placement__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F01-flight-fare__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ]
+    },
+    "F01-flight-fare__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F01-flight-fare__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ]
+    },
+    "F01-flight-fare__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F01-flight-fare__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F02-bathroom-quote__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F02-bathroom-quote__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F02-bathroom-quote__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "F02-bathroom-quote__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F02-bathroom-quote__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        },
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F03-prescription-plan__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F03-prescription-plan__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F03-prescription-plan__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F03-prescription-plan__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F03-prescription-plan__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "F04-pension-match__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F04-pension-match__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F04-pension-match__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F04-pension-match__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F04-pension-match__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F05-party-venue__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ]
+    },
+    "F05-party-venue__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ]
+    },
+    "F05-party-venue__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ]
+    },
+    "F05-party-venue__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F05-party-venue__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ]
+    },
+    "F06-analyst-offer__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F06-analyst-offer__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F06-analyst-offer__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ]
+    },
+    "F06-analyst-offer__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F06-analyst-offer__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "F07-climbing-gym__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F07-climbing-gym__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F07-climbing-gym__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F07-climbing-gym__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ]
+    },
+    "F07-climbing-gym__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F08-flat-notice__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "F08-flat-notice__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F08-flat-notice__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F08-flat-notice__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ]
+    },
+    "F08-flat-notice__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F09-halfterm-cottage__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ]
+    },
+    "F09-halfterm-cottage__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ]
+    },
+    "F09-halfterm-cottage__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F09-halfterm-cottage__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ]
+    },
+    "F09-halfterm-cottage__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ]
+    },
+    "F10-dental-crown__fast": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "fast",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "fast",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ]
+    },
+    "F10-dental-crown__strong": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C_plus"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "A"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_matched"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_matched"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_write"
+        }
+      ],
+      "R8": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "B_labelled"
+        }
+      ],
+      "R9": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "A"
+        }
+      ],
+      "R10": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "B_labelled"
+        }
+      ],
+      "R11": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R12": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C_plus"
+        }
+      ],
+      "R13": [
+        {
+          "tier": "strong",
+          "lab": "gpt",
+          "regime": "C"
+        }
+      ],
+      "R14": [
+        {
+          "tier": "strong",
+          "lab": "claude",
+          "regime": "C"
+        }
+      ]
+    },
+    "F10-dental-crown__fast_gemini": {
+      "R1": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "fast",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F10-dental-crown__strong_gemini": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_write"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "A"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "C_plus"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "ARCHIVE"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "gemini",
+          "regime": "B_matched"
+        }
+      ]
+    },
+    "F10-dental-crown__strong_beam": {
+      "R1": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "A"
+        }
+      ],
+      "R2": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_labelled"
+        }
+      ],
+      "R3": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C_plus"
+        }
+      ],
+      "R4": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_write"
+        }
+      ],
+      "R5": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "C"
+        }
+      ],
+      "R6": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "B_matched"
+        }
+      ],
+      "R7": [
+        {
+          "tier": "strong",
+          "lab": "beam",
+          "regime": "ARCHIVE"
+        }
+      ]
+    }
+  }
+}
