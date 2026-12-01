@@ -37,7 +37,9 @@ const writeJSON = (p, v) => { mkdirSync(dirname(p), { recursive: true }); writeF
 const readJSON = p => JSON.parse(readFileSync(p, 'utf8'));
 const SEED = 'cosmos-strong-baseline-2026-12';
 const BUDGET = { subscription_calls: 700, approved: 'Task brief 2026-12-01: strong-tier no-memory baseline; subscription logins (claude -p, codex exec). Amendment 1 (same day, the author approved): Gemini 3.1 Pro (hard cap $3) and Beam (free research access), keys sourced only by child shells.' };
-const ledger = new Ledger(join(OUT, 'calls.jsonl'), 1e9, { claude_codex: BUDGET.subscription_calls });
+// --ledger NAME writes subscription calls to calls-NAME.jsonl, so two processes never share one ledger file.
+const LEDGER_FILE = opt('ledger') ? `calls-${opt('ledger')}.jsonl` : 'calls.jsonl';
+const ledger = new Ledger(join(OUT, LEDGER_FILE), 1e9, { claude_codex: BUDGET.subscription_calls });
 const SB = makeSandbox(join(SCRATCH, 'cosmos-sandbox-' + NAME));
 // Amendment 1 (2026-12-01, DESIGN.md): Gemini 3.1 Pro and Beam added on the author's approval, settings as in Run 6.
 const LABS = ['claude', 'gpt', 'gemini', 'beam'];
@@ -96,6 +98,7 @@ async function answer(k, lab) {
       appendFileSync(gemLedger, JSON.stringify(r.ok ? { tag, usage: r.usage, usd: gemUsd(r.usage), at: new Date().toISOString() } : { tag, usage: null, usd: 0, error: String(r.error).slice(0, 200), at: new Date().toISOString() }) + '\n');
       if (r.ok) break;
       console.error(`  ${tag} failed: ${String(r.error).slice(0, 300)}`);
+      if (/HTTP 402/.test(r.error)) { console.error('  gemini: prepaid credits depleted (HTTP 402); stopping the Gemini lane'); stopped.gemini = true; return; }
       if (/HTTP 429/.test(r.error)) { console.error('  gemini quota: waiting 30 min'); await sleep(30 * 60 * 1000); }
       continue;
     }
@@ -110,7 +113,7 @@ async function answer(k, lab) {
   if (!r?.ok) return;
   writeJSON(respPath(k, lab), { case_id: k.case_id, source: k.source, lab, regime: 'A', model_requested: L.model, exact_model: r.exact_model, reasoning_effort: r.reasoning_effort ?? null,
     cli_version: lab === 'claude' ? VERS.claude_cli : lab === 'gpt' ? VERS.codex_cli : lab === 'beam' ? 'OpenAI-compatible chat/completions' : 'REST v1beta generateContent', system_prompt_sha: sha256(sys), harness: HARNESS[lab], prompt_sha: sha256(prompt), memory_sha: null,
-    memory_tokens: 0, usage: r.usage, at: new Date().toISOString(), call: r.call, ...(['gemini', 'beam'].includes(lab) ? { api_ledger: 'calls-api.jsonl' } : {}), text: r.text,
+    memory_tokens: 0, usage: r.usage, at: new Date().toISOString(), call: r.call, ...(['gemini', 'beam'].includes(lab) ? { api_ledger: 'calls-api.jsonl' } : { ledger: LEDGER_FILE }), text: r.text,
     ...(lab === 'beam' ? { finish_reason: r.finish_reason, max_tokens: r.max_tokens, response_id: r.response_id, reasoning_tokens: r.usage?.completion_tokens_details?.reasoning_tokens ?? null, reasoning: r.reasoning } : {}),
     ...(lab === 'gemini' ? { finish_reason: r.finish_reason } : {}) });
 }
@@ -270,7 +273,7 @@ async function judge() {
       const ep = gp.replace(/\.json$/, '.error.json');
       if (!parsed) { writeJSON(ep, { error: err }); return; }
       if (existsSync(ep)) unlinkSync(ep);
-      writeJSON(gp, { judge: jn, model: j.model, exact_model: r.exact_model, cli_version: jn === 'opus' ? vers.claude_cli : vers.codex_cli, rubric: RUBRIC_VERSION, prompt_sha: sha256(p.prompt), at: new Date().toISOString(), call: r.call, case_calls_for: parsed.case_calls_for, grades: parsed.grades });
+      writeJSON(gp, { judge: jn, model: j.model, exact_model: r.exact_model, cli_version: jn === 'opus' ? vers.claude_cli : vers.codex_cli, rubric: RUBRIC_VERSION, prompt_sha: sha256(p.prompt), at: new Date().toISOString(), call: r.call, ledger: LEDGER_FILE, case_calls_for: parsed.case_calls_for, grades: parsed.grades });
     } });
   }
   console.log(`judge: ${tasks.length} calls to make (opus packets ${ps.opus.length}, gpt packets ${ps.gpt.length}); ledger ${ledger.rows.length}/${BUDGET.subscription_calls}`);
@@ -330,7 +333,7 @@ function report() {
     const X = g(x), Y = g(y); if (!X.length || !Y.length) return null; const d = pairedCI(X, Y, seed); return d.k >= 2 ? d : null;
   };
   const sig = r => r && (r.lo > 0 ? 1 : r.hi < 0 ? -1 : 0);
-  const ledgerRows = existsSync(join(OUT, 'calls.jsonl')) ? readFileSync(join(OUT, 'calls.jsonl'), 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
+  const ledgerRows = readdirSync(OUT).filter(f => /^calls(-(?!api)[a-z0-9]+)?\.jsonl$/.test(f)).flatMap(f => readFileSync(join(OUT, f), 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)));
   const nA = LABS.map(lab => CASES.filter(k => existsSync(respPath(k, lab))).length);
   const errs = ['opus', 'gpt'].map(j => { const d = join(OUT, 'judging', 'grades', j); return existsSync(d) ? readdirSync(d).filter(f => f.endsWith('.error.json')).length : 0; });
   const nPk = ['opus', 'gpt'].map(j => { const d = join(OUT, 'judging', 'grades', j); return existsSync(d) ? readdirSync(d).filter(f => f.endsWith('.json') && !f.endsWith('.error.json')).length : 0; });
@@ -425,7 +428,7 @@ function pack() {
   packDir(join(OUT, 'responses'), join(OUT, 'responses.jsonl.gz'), OUT);
   packDir(join(OUT, 'judging', 'blind'), join(OUT, 'judging', 'blind.jsonl.gz'), join(OUT, 'judging'));
   packDir(join(OUT, 'judging', 'grades'), join(OUT, 'judging', 'grades.jsonl.gz'), join(OUT, 'judging'));
-  for (const f of ['calls.jsonl', 'calls-api.jsonl', 'gemini-usage.jsonl', 'labels.jsonl']) if (existsSync(join(OUT, f))) { writeFileSync(join(OUT, f + '.gz'), gzipSync(readFileSync(join(OUT, f)))); console.log(f + '.gz'); }
+  for (const f of [...readdirSync(OUT).filter(f => /^calls.*\.jsonl$/.test(f)), 'gemini-usage.jsonl', 'labels.jsonl']) if (existsSync(join(OUT, f))) { writeFileSync(join(OUT, f + '.gz'), gzipSync(readFileSync(join(OUT, f)))); console.log(f + '.gz'); }
 }
 
 function plan() {
