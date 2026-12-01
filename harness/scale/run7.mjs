@@ -32,7 +32,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, append
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { loadCase, renderCase, selectPast, selectedRows, buildBWritePrompt, checkCounter, sha256, canonicalJSON, countTokens,
   B_WRITE_PROMPT_TEMPLATE, B_WRITE_PROMPT_SHA, NO_RECORD_LINE } from '../lib/render-past.mjs';
 import { Ledger, makeSandbox, versions, callClaude, callCodex, cleanEnv } from '../lib/cli.mjs';
@@ -53,16 +53,26 @@ const list = k => opt(k) ? opt(k).split(',') : null;
 const RUN = 'run7-2026-12', RD = join(RESULTS, RUN); mkdirSync(RD, { recursive: true });
 const CASES_DIR = join(DATA, 'cases', 'run7');
 const BUDGET = { subscription_calls: 1400, note: 'Call count cap for this run (writer, selector, targets, judges, retries). Subscription logins only; no API key is read or passed, so no call can bill.' };
-const ledger = new Ledger(join(RD, 'calls.jsonl'), 1e9, { claude_codex: BUDGET.subscription_calls });
 const SB = makeSandbox(join(SCRATCH, 'cosmos-sandbox-' + RUN));
 const HARNESS = 'date-fix-v1';
 const SEED = 'cosmos-scale-2026-10|' + RUN; // scale-config seed + run, as Runs 5 and 6
 const WRITER = 'claude-sonnet-5'; // scale-config.json writer: the study's one note writer
 const TIERS = {
-  fast: { claude: { cli: 'claude -p', model: 'claude-haiku-4-5' }, gpt: { cli: 'codex exec', model: 'gpt-5.6-terra', effort: 'medium' } },
-  strong: { claude: { cli: 'claude -p', model: 'claude-opus-5-5' }, gpt: { cli: 'codex exec', model: 'gpt-6-astra', effort: 'medium' } },
+  fast: { claude: { cli: 'claude -p', model: 'claude-haiku-4-5' }, gpt: { cli: 'codex exec', model: 'gpt-5.6-terra', effort: 'medium' },
+    gemini: { cli: 'gemini REST', model: 'gemini-3.7-flash', price: { input_per_mtok: 0.75, output_incl_thinking_per_mtok: 3.75, source: 'scale-config.json (Google pricing, checked 2026-10-05; rates through 2026-12-31)' } } },
+  strong: { claude: { cli: 'claude -p', model: 'claude-opus-5-5' }, gpt: { cli: 'codex exec', model: 'gpt-6-astra', effort: 'medium' },
+    gemini: { cli: 'gemini REST', model: 'gemini-3.1-pro-preview', price: { input_per_mtok: 2.0, output_incl_thinking_per_mtok: 12.0, source: 'run6.mjs (Google pricing, checked 2026-10-08; prompts <= 200k tokens)' } },
+    beam: { cli: 'Reflection OpenAI-compatible chat completions', model: 'Beam-501B-A23B', max_tokens: 8000 } },
 };
-const LABS = ['claude', 'gpt'];
+const LABS = ['claude', 'gpt']; // the pre-registered labs (packets <case>__<tier>)
+// Amendment 1 (2026-12-01, DESIGN.md): Gemini in both tiers and Beam in the strong tier, judged in their own packets
+// (<case>__<tier>_gemini, <case>__strong_beam) so the pre-registered two-lab packets are unchanged.
+const API_LABS = ['gemini', 'beam'];
+const labsOf = tier => Object.keys(TIERS[tier]);
+const KEY_FILES = { gemini: join(process.env.HOME, '.cosmos-keys', '.env.gemini'), beam: join(process.env.HOME, '.cosmos-keys', '.env.reflection-research') };
+const GEMINI_RUN_CAP_USD = 7.0;
+const API_ONLY = stage === 'targets' && !!list('labs') && list('labs').every(l => API_LABS.includes(l));
+const ledger = new Ledger(join(RD, API_ONLY ? 'calls-api.jsonl' : 'calls.jsonl'), 1e9, { claude_codex: BUDGET.subscription_calls });
 const JUDGES = { opus: { cli: 'claude -p', model: 'claude-opus-5-5' }, gpt: { cli: 'codex exec', model: 'gpt-6-astra', effort: 'medium' } };
 const REGS = ['A', 'C', 'B_write', 'C_plus', 'B_matched', 'B_labelled', 'ARCHIVE']; // order sets twin reuse (earlier folder answers)
 const CONC = { claude: Number(process.env.RUN7_CLAUDE_CONC || 3), codex: Math.min(3, Number(process.env.RUN7_CODEX_CONC || 3)) };
@@ -116,6 +126,63 @@ async function withLimitWait(fn, tag) {
   return r;
 }
 const claude = a => withLimitWait(() => callClaude({ ledger, sb: SB, ...a }), a.tag);
+// Gemini and Beam: a child shell sources the key file and execs the one-request helper, so this runner never reads a
+// key and no key reaches a file, log or argument (as in Run 6). The child gets a clean environment plus the file path.
+function runKeyed(lab, payload, timeoutMs) {
+  const helper = fileURLToPath(new URL(lab === 'gemini' ? '../lib/gemini-call.mjs' : '../lib/beam-call.mjs', import.meta.url));
+  return new Promise(resolve => {
+    const child = spawn('/bin/sh', ['-c', 'set -a; . "$RUN7_KEY_FILE" 2>/dev/null; set +a; exec "$RUN7_NODE" "$RUN7_HELPER"'],
+      { env: cleanEnv({ RUN7_KEY_FILE: KEY_FILES[lab], RUN7_NODE: process.execPath, RUN7_HELPER: helper }), cwd: SB.empty, stdio: ['pipe', 'pipe', 'pipe'] });
+    let out = '', err = '', killed = false;
+    const t = setTimeout(() => { killed = true; child.kill('SIGKILL'); }, timeoutMs);
+    child.stdout.on('data', d => out += d); child.stderr.on('data', d => err += d);
+    child.on('close', code => { clearTimeout(t); resolve({ code, out, err, killed }); });
+    child.stdin.end(JSON.stringify(payload));
+  });
+}
+const gemLedger = join(RD, 'gemini-usage.jsonl');
+const gemRows = () => existsSync(gemLedger) ? readFileSync(gemLedger, 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
+const gemSpent = () => gemRows().reduce((a, r) => a + (r.usd || 0), 0);
+let gemInflight = 0;
+const QUOTA_RE = /HTTP 429|RESOURCE_EXHAUSTED|quota/i;
+async function callGeminiKeyed({ tier, system, prompt, tag }) {
+  const L = TIERS[tier].gemini, est = tier === 'strong' ? 0.05 : 0.01;
+  for (let w = 0; w <= 60; w++) { // quota refusals are unbilled; wait 30 minutes and retry, spilling to the next day if needed
+    if (gemSpent() + (gemInflight + 1) * est > GEMINI_RUN_CAP_USD) return { ok: false, stop: true, error: `gemini run cap $${GEMINI_RUN_CAP_USD} reached ($${gemSpent().toFixed(3)} spent)` };
+    const entry = ledger.reserve({ provider: 'gemini', model: L.model, tag: `${tag}:q${w}`, prompt_sha: sha256(system + '\0' + prompt) });
+    gemInflight++; let r; try { r = await runKeyed('gemini', { model: L.model, system, prompt }, 600000); } finally { gemInflight--; }
+    if (r.code === 0) {
+      const d = JSON.parse(r.out), u = d.usage || {}, usd = ((u.promptTokenCount || 0) * L.price.input_per_mtok + ((u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0)) * L.price.output_incl_thinking_per_mtok) / 1e6;
+      appendFileSync(gemLedger, JSON.stringify({ tag, model: L.model, usage: d.usage, usd, at: new Date().toISOString() }) + '\n');
+      return { ok: true, text: d.text, exact_model: d.model_version || L.model, usage: d.usage, finish_reason: d.finish_reason, call: entry.n };
+    }
+    const error = 'gemini: ' + (r.killed ? 'timeout' : String(r.err).slice(0, 600));
+    appendFileSync(gemLedger, JSON.stringify({ tag, model: L.model, usage: null, usd: 0, error: error.slice(0, 300), at: new Date().toISOString() }) + '\n');
+    appendFileSync(join(RD, 'errors.jsonl'), JSON.stringify({ at: new Date().toISOString(), tag, call: entry.n, error }) + '\n');
+    if (!QUOTA_RE.test(error)) return { ok: false, error, call: entry.n };
+    log(`  ${tag}: gemini quota, waiting 30 min (${w + 1}/60)`); await sleep(30 * 60000);
+  }
+  return { ok: false, error: 'gemini: quota waits exhausted' };
+}
+let BEAM_PAUSE_UNTIL = 0, BEAM_CONSEC_FAIL = 0;
+async function callBeamKeyed({ system, prompt, tag }) { // run6.mjs beamWithBackoff, same limits
+  const L = TIERS.strong.beam; let maxTokens = L.max_tokens, last;
+  for (let a = 1; a <= 8; a++) {
+    if (BEAM_CONSEC_FAIL >= 20) return { ok: false, stop: true, error: 'beam: stopped after 20 consecutive retryable failures' };
+    while (Date.now() < BEAM_PAUSE_UNTIL) await sleep(BEAM_PAUSE_UNTIL - Date.now());
+    const entry = ledger.reserve({ provider: 'beam', model: L.model, tag: `${tag}:b${a}`, prompt_sha: sha256(system + '\0' + prompt) });
+    const r = await runKeyed('beam', { model: L.model, system, prompt, max_tokens: maxTokens, timeout_ms: 630000 }, 660000);
+    if (r.code === 0) { BEAM_CONSEC_FAIL = 0; const d = JSON.parse(r.out); return { ok: true, text: d.text, reasoning: d.reasoning, exact_model: d.model || L.model, usage: d.usage, finish_reason: d.finish_reason, response_id: d.id, max_tokens: maxTokens, call: entry.n }; }
+    last = 'beam: ' + (r.killed ? 'killed (timeout)' : String(r.err).slice(0, 600));
+    appendFileSync(join(RD, 'errors.jsonl'), JSON.stringify({ at: new Date().toISOString(), tag: `${tag}:b${a}`, call: entry.n, error: last }) + '\n');
+    if (r.code === 4 && maxTokens < 16000) { maxTokens = 16000; continue; }
+    if (!(r.code === 3 || r.killed)) return { ok: false, error: last };
+    BEAM_CONSEC_FAIL++;
+    const m = last.match(/retry-after=(\d+)/), wait = m ? Number(m[1]) * 1000 : Math.min(300000, 5000 * 2 ** (a - 1));
+    BEAM_PAUSE_UNTIL = Math.max(BEAM_PAUSE_UNTIL, Date.now() + wait);
+  }
+  return { ok: false, error: last };
+}
 const codex = a => withLimitWait(() => callCodex({ ledger, sb: SB, ...a }), a.tag);
 
 // ---------- B_write: the study's write-time chain ----------
@@ -328,21 +395,26 @@ async function answer(x) {
   for (let a = 1; a <= 3; a++) {
     const tag = `target:${tier}:${lab}:${K.case_id}:${regime}:a${a}`;
     r = lab === 'claude' ? await claude({ model: L.model, system: sys, prompt, tag, timeoutMs: 420000 })
-      : await codex({ model: L.model, effort: L.effort, prompt: sys + '\n\n' + prompt, hideEnvContext: true, tag });
+      : lab === 'gpt' ? await codex({ model: L.model, effort: L.effort, prompt: sys + '\n\n' + prompt, hideEnvContext: true, tag })
+      : lab === 'gemini' ? await callGeminiKeyed({ tier, system: sys, prompt, tag })
+      : await callBeamKeyed({ system: sys, prompt, tag });
     if (r.ok) break;
     console.error(`  ${tag} failed: ${String(r.error).slice(0, 300)}`);
+    if (r.stop) return;
   }
   if (!r?.ok) return;
   writeJSON(respPath(K, tier, lab, regime), { case_id: K.case_id, family: K.family, tier, lab, regime, model_requested: L.model, exact_model: r.exact_model, reasoning_effort: r.reasoning_effort ?? null,
-    cli_version: lab === 'claude' ? VERS.claude_cli : VERS.codex_cli, system_prompt_sha: sha256(sys), harness: HARNESS, prompt_sha: sha256(prompt), memory_sha: sha256(m),
-    memory_tokens: countTokens(m), usage: r.usage, at: new Date().toISOString(), call: r.call, text: r.text });
+    cli_version: lab === 'claude' ? VERS.claude_cli : lab === 'gpt' ? VERS.codex_cli : lab === 'gemini' ? 'REST v1beta generateContent' : 'OpenAI-compatible chat/completions', system_prompt_sha: sha256(sys), harness: HARNESS, prompt_sha: sha256(prompt), memory_sha: sha256(m),
+    memory_tokens: countTokens(m), usage: r.usage, at: new Date().toISOString(), call: r.call, text: r.text,
+    ...(lab === 'beam' ? { finish_reason: r.finish_reason, max_tokens: r.max_tokens, response_id: r.response_id, reasoning_tokens: r.usage?.completion_tokens_details?.reasoning_tokens ?? null, reasoning: r.reasoning } : {}),
+    ...(lab === 'gemini' ? { finish_reason: r.finish_reason } : {}) });
 }
 function saveRender(K, r, m) { const p = join(RD, 'renders', K.case_id, r + '.txt'); if (!existsSync(p)) { mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, m); } else if (readFileSync(p, 'utf8') !== m) throw new Error(`render changed: ${K.case_id} ${r}`); }
 function cells({ labs = LABS, tiers = Object.keys(TIERS), regs = REGS } = {}) {
   const out = [];
   for (const K of cases()) {
     const mems = Object.fromEntries(REGS.map(r => [r, mem(K, r)]));
-    for (const tier of tiers) for (const lab of labs) for (const r of REGS) {
+    for (const tier of tiers) for (const lab of labs.filter(l => labsOf(tier).includes(l))) for (const r of REGS) {
       if (!regs.includes(r)) continue;
       const m = mems[r]; if (m === null) continue; // inputs not built yet (writer, selector)
       const twin = REGS.slice(0, REGS.indexOf(r)).find(x => mems[x] === m);
@@ -367,7 +439,7 @@ async function targets() {
     }
     log(`targets pass ${pass}: ${fresh.length} calls (${JSON.stringify(sel)}; ledger ${subCount()}/${BUDGET.subscription_calls})`);
     let n = 0;
-    await pool(fresh.map(x => ({ lane: x.lab === 'claude' ? 'claude' : 'codex', fn: async () => { await answer(x); if (++n % 10 === 0) log(`  targets ${n}/${fresh.length} (ledger ${subCount()})`); } })), CONC);
+    await pool(fresh.map(x => ({ lane: { claude: 'claude', gpt: 'codex', gemini: 'gemini', beam: 'beam' }[x.lab], fn: async () => { await answer(x); if (++n % 10 === 0) log(`  targets ${n}/${fresh.length} (ledger ${subCount()}, gemini $${gemSpent().toFixed(3)})`); } })), { ...CONC, gemini: 3, beam: 3 });
   }
   log(`targets done; ledger ${subCount()}`);
 }
@@ -377,14 +449,15 @@ const subCount = () => ledger.count(r => r.provider === 'claude' || r.provider =
 const KEYP = join(RD, 'judging', 'KEY-DO-NOT-GIVE-TO-JUDGES.json');
 function packets() {
   const out = [], key = { seed: SEED, packets: {} };
-  for (const K of cases()) for (const tier of Object.keys(TIERS)) {
-    const cs = REGS.flatMap(regime => LABS.map(lab => ({ tier, lab, regime })));
+  const groups = [...Object.keys(TIERS).map(tier => ({ tier, labs: LABS, suffix: '' })), ...Object.keys(TIERS).flatMap(tier => API_LABS.filter(l => labsOf(tier).includes(l)).map(l => ({ tier, labs: [l], suffix: '_' + l })))];
+  for (const K of cases()) for (const { tier, labs, suffix } of groups) {
+    const cs = REGS.flatMap(regime => labs.map(lab => ({ tier, lab, regime })));
     if (!cs.every(c => existsSync(respPath(K, tier, c.lab, c.regime)))) continue;
     const byText = new Map();
     for (const c of cs) { const t = readJSON(respPath(K, tier, c.lab, c.regime)).text; if (!byText.has(t)) byText.set(t, []); byText.get(t).push(c); }
-    const uniq = [...byText.entries()].map(([text, g]) => ({ text, cs: g, h: sha256(`${SEED}|${K.case_id}|${tier}|${g.map(c => c.lab + c.regime).join(',')}`) })).sort((a, b) => a.h < b.h ? -1 : 1);
+    const uniq = [...byText.entries()].map(([text, g]) => ({ text, cs: g, h: sha256(`${SEED}|${K.case_id}|${tier}${suffix}|${g.map(c => c.lab + c.regime).join(',')}`) })).sort((a, b) => a.h < b.h ? -1 : 1);
     if (uniq.length > 21) throw new Error(`packet too large: ${K.case_id} ${uniq.length}`);
-    const pid = `${K.case_id}__${tier}`, items = uniq.map((u, i) => ({ id: 'R' + (i + 1), text: u.text }));
+    const pid = `${K.case_id}__${tier}${suffix}`, items = uniq.map((u, i) => ({ id: 'R' + (i + 1), text: u.text }));
     key.packets[pid] = Object.fromEntries(uniq.map((u, i) => ['R' + (i + 1), u.cs]));
     out.push({ pid, K, ids: items.map(i => i.id), prompt: judgePrompt(K.c, K.note, items) });
   }
@@ -433,6 +506,8 @@ function preflight() {
   out.codex_ok = /ChatGPT/.test(out.codex_login);
   out.claude_ok = !!(out.claude_auth?.loggedIn && !/api.?key/i.test(String(out.claude_auth.authMethod)));
   out.keys_in_env = KEY_VARS.filter(k => process.env[k]);
+  out.key_files_present = Object.fromEntries(Object.entries(KEY_FILES).map(([l, f]) => [l, existsSync(f)])); // existence only; never read here
+  out.gemini_usd_spent = +gemSpent().toFixed(4);
   out.length_line_matches_run5 = LENGTH_LINE_TEXT(37) === 'For this memory, write about 37 words instead of one sentence, using as many sentences as that takes.';
   out.b_write_prompt_sha = B_WRITE_PROMPT_SHA;
   // The selector prompt must be Run 4's: compare with the prompt_sha Run 4 recorded on its pilot selections.
@@ -456,9 +531,9 @@ function plan() {
 function status() {
   const K = cases(), s = { b_write: 0, counter: 0, b_matched: 0, archive: 0, responses: {}, grades: {} };
   for (const k of K) { if (bwComplete(k)) s.b_write++; if (counterFor(k)) s.counter++; if (existsSync(bmPath(k))) s.b_matched++; if (existsSync(archPath(k))) s.archive++; }
-  for (const tier of Object.keys(TIERS)) for (const lab of LABS) for (const r of REGS) { const n = K.filter(k => existsSync(respPath(k, tier, lab, r))).length; (s.responses[`${tier}:${lab}`] ||= {})[r] = n; }
+  for (const tier of Object.keys(TIERS)) for (const lab of labsOf(tier)) for (const r of REGS) { const n = K.filter(k => existsSync(respPath(k, tier, lab, r))).length; (s.responses[`${tier}:${lab}`] ||= {})[r] = n; }
   for (const j of Object.keys(JUDGES)) { const d = join(RD, 'judging', 'grades', j); s.grades[j] = existsSync(d) ? readdirSync(d).filter(f => f.endsWith('.json') && !f.endsWith('.error.json')).length : 0; }
-  s.ledger = subCount(); console.log(JSON.stringify(s, null, 2));
+  s.ledger = subCount(); s.gemini_usd = +gemSpent().toFixed(4); s.api_ledger = existsSync(join(RD, 'calls-api.jsonl')) ? readFileSync(join(RD, 'calls-api.jsonl'), 'utf8').trim().split('\n').filter(Boolean).length : 0; console.log(JSON.stringify(s, null, 2));
 }
 
 // ---------- report ----------
@@ -471,7 +546,7 @@ function loadItems(K) {
   for (const j of Object.keys(JUDGES)) {
     const d = join(RD, 'judging', 'grades', j); if (!existsSync(d)) continue;
     for (const f of readdirSync(d).filter(f => f.endsWith('.json') && !f.endsWith('.error.json'))) {
-      const pid = f.replace(/\.json$/, ''), case_id = pid.replace(/__(fast|strong)$/, ''), k = byId.get(case_id); if (!k) continue;
+      const pid = f.replace(/\.json$/, ''), case_id = pid.replace(/__(fast|strong)(_gemini|_beam)?$/, ''), k = byId.get(case_id); if (!k) continue;
       for (const gr of readJSON(join(d, f)).grades) for (const c of key.packets[pid]?.[gr.id] || []) {
         const id = `${case_id}|${c.tier}|${c.lab}|${c.regime}`;
         if (!items.has(id)) items.set(id, { case_id, family: k.family, tier: c.tier, lab: c.lab, regime: c.regime, judges: {}, rid: `${pid}:${gr.id}` });
@@ -486,8 +561,11 @@ function val(it, m, j) {
   if (m === 'usefulness') return Number(v);
   return v === 'yes' ? 1 : 0;
 }
+const ALL = ['claude', 'gpt', 'gemini', 'beam'];
 const VIEWS = { opus: { j: 'opus', labs: LABS, label: 'Opus 5.5 (headline judge)' }, gpt: { j: 'gpt', labs: LABS, label: 'GPT-6 Astra (second judge)' },
-  opus_x: { j: 'opus', labs: ['gpt'], label: 'Opus 5.5 on GPT answers only (cross-lab)' }, gpt_x: { j: 'gpt', labs: ['claude'], label: 'GPT-6 Astra on Claude answers only (cross-lab)' } };
+  opus_x: { j: 'opus', labs: ['gpt'], label: 'Opus 5.5 on GPT answers only (cross-lab)' }, gpt_x: { j: 'gpt', labs: ['claude'], label: 'GPT-6 Astra on Claude answers only (cross-lab)' },
+  opus_all: { j: 'opus', labs: ALL, label: 'Opus 5.5, all labs (amendment 1)' }, gpt_all: { j: 'gpt', labs: ALL, label: 'GPT-6 Astra, all labs (amendment 1)' },
+  opus_allx: { j: 'opus', labs: ['gpt', 'gemini', 'beam'], label: 'Opus 5.5 on non-Claude answers, all labs (cross-lab)' }, gpt_allx: { j: 'gpt', labs: ['claude', 'gemini', 'beam'], label: 'GPT-6 Astra on non-GPT answers, all labs (cross-lab)' } };
 function cellOf(its, m, j, seed) { const v = its.map(i => ({ case_id: i.case_id, value: val(i, m, j) })).filter(x => x.value !== null); return v.length ? clusterCI(v, seed) : null; }
 // Pre-registered: paired case-cluster bootstrap. Each case contributes (mean over the tier's labs of X) minus (mean of Y);
 // cases are resampled (lib/stats.mjs pairedCI), 2,000 reps, seeded.
@@ -508,28 +586,28 @@ const REFERENCE = [['A', 'C'], ['B_write', 'A']];
 function report() {
   const K = cases(), items = loadItems(K), L = [], S = { run: RUN, generated: new Date().toISOString(), cells: {}, primary: {}, reference: {}, secondary: {}, agreement: {} };
   const tags = {}; for (const r of ledger.rows) { const t = r.provider + ':' + r.tag.split(':')[0]; tags[t] = (tags[t] || 0) + 1; }
-  const nAns = {}; for (const tier of Object.keys(TIERS)) for (const lab of LABS) { let f = 0, re = 0; for (const k of K) for (const r of REGS) { const p = respPath(k, tier, lab, r); if (!existsSync(p)) continue; readJSON(p).reused_from ? re++ : f++; } nAns[`${tier}:${lab}`] = { fresh: f, reused_twin: re }; }
+  const nAns = {}; for (const tier of Object.keys(TIERS)) for (const lab of labsOf(tier)) { let f = 0, re = 0; for (const k of K) for (const r of REGS) { const p = respPath(k, tier, lab, r); if (!existsSync(p)) continue; readJSON(p).reused_from ? re++ : f++; } nAns[`${tier}:${lab}`] = { fresh: f, reused_twin: re }; }
   const vers = existsSync(join(RD, 'versions.json')) ? readJSON(join(RD, 'versions.json')) : {};
-  const exact = {}; for (const tier of Object.keys(TIERS)) for (const lab of LABS) { const k = K.find(k => existsSync(respPath(k, tier, lab, 'C'))); if (k) exact[`${tier}:${lab}`] = readJSON(respPath(k, tier, lab, 'C')).exact_model; }
+  const exact = {}; for (const tier of Object.keys(TIERS)) for (const lab of labsOf(tier)) { const k = K.find(k => existsSync(respPath(k, tier, lab, 'C'))); if (k) exact[`${tier}:${lab}`] = readJSON(respPath(k, tier, lab, 'C')).exact_model; }
   L.push(`# Run 7 report: ${RUN}`, '', `Generated ${S.generated} by \`harness/scale/run7.mjs report\`. Design and pre-registration: \`DESIGN.md\` in this folder (tag \`run7-prereg\`).`, '',
-    `Cases: ${K.length} synthetic (${K.filter(k => k.family === 'attribution').length} attribution, ${K.filter(k => k.family === 'changed').length} changed-fact). Folders: ${REGS.join(', ')}. One answer per case, folder and model. Answers graded: ${items.length} cells. Calls in the ledger: ${subCount()} of a ${BUDGET.subscription_calls} cap (${Object.entries(tags).map(([t, n]) => `${t} ${n}`).join(', ')}). Spend: $0, subscription logins only.`, '',
+    `Cases: ${K.length} synthetic (${K.filter(k => k.family === 'attribution').length} attribution, ${K.filter(k => k.family === 'changed').length} changed-fact). Folders: ${REGS.join(', ')}. One answer per case, folder and model. Answers graded: ${items.length} cells. Calls in the ledger: ${subCount()} of a ${BUDGET.subscription_calls} cap (${Object.entries(tags).map(([t, n]) => `${t} ${n}`).join(', ')}). Claude and GPT: $0, subscription logins only. Gemini (amendment 1): $${gemSpent().toFixed(2)} of a $${GEMINI_RUN_CAP_USD} run cap, ${gemRows().filter(r => r.usage).length} answered requests, ${gemRows().filter(r => !r.usage).length} refused or failed (unbilled). Beam: ${existsSync(join(RD, 'calls-api.jsonl')) ? readFileSync(join(RD, 'calls-api.jsonl'), 'utf8').split('\n').filter(l => l.includes('"provider":"beam"')).length : 0} requests on free research access.`, '',
     `Models (exact, from the answer files): ${Object.entries(exact).map(([k, v]) => `${k} ${v}`).join('; ')}. CLIs: ${vers.claude_cli || 'n/a'}, ${vers.codex_cli || 'n/a'}.`, '',
     `Answers per model: ${Object.entries(nAns).map(([k, v]) => `${k} ${v.fresh} fresh + ${v.reused_twin} reused (byte-identical memory)`).join('; ')}.`, '',
     'Cell = share of graded answers marked yes (usefulness: mean 0 to 2); answers a judge marked "na" are left out. 95% intervals: seeded bootstrap over cases (2,000 reps).', '');
   // Primary contrasts
-  L.push('## Pre-registered contrasts', '', 'Paired case-cluster bootstrap: each case contributes the mean over the tier\'s two labs of the first folder minus that of the second; cases are resampled. Positive = the first folder does it more.', '',
+  L.push('## Pre-registered contrasts', '', 'Paired case-cluster bootstrap: each case contributes the mean over the view\'s labs of the first folder minus that of the second; cases are resampled. Positive = the first folder does it more. Rows without "(all labs)" are the pre-registered two-lab pools (Claude and GPT in each tier). "(all labs)" rows add Gemini (both tiers) and Beam (strong tier) under amendment 1.', '',
     '| id | tier | judge | contrast | estimate [95% CI] | cases | first folder | second folder | no memory (A) |', '|---|---|---|---|---|---|---|---|---|');
-  for (const P of PRIMARY) for (const tier of Object.keys(TIERS)) for (const v of ['opus', 'gpt', 'opus_x', 'gpt_x']) {
+  for (const P of PRIMARY) for (const tier of Object.keys(TIERS)) for (const v of ['opus', 'gpt', 'opus_x', 'gpt_x', 'opus_all', 'gpt_all', 'opus_allx', 'gpt_allx']) {
     const V = VIEWS[v], its = items.filter(i => i.family === P.scope && i.tier === tier && V.labs.includes(i.lab));
     const d = pairedCase(its, P.m, V.j, P.x, P.y, `${SEED}|pair|${v}|${tier}|${P.scope}|${P.m}|${P.x}|${P.y}`);
     const c = r => cellOf(its.filter(i => i.regime === r), P.m, V.j, `${SEED}|cell|${v}|${tier}|${P.scope}|${P.m}|${r}`);
     const cx = c(P.x), cy = c(P.y), ca = c('A');
     S.primary[`${P.id}|${tier}|${v}`] = { contrast: d, x: cx && { ...cx }, y: cy && { ...cy }, A: ca && { ...ca } };
-    L.push(`| ${P.id}${v.endsWith('_x') ? ' (cross-lab view)' : ''} | ${tier} | ${V.label} | ${P.m}, ${P.scope}: ${P.x} − ${P.y} | ${dS(d)} | ${d?.k ?? 0} | ${P.x} ${ciS(cx)} (n ${cx?.n ?? 0}) | ${P.y} ${ciS(cy)} (n ${cy?.n ?? 0}) | ${ciS(ca)} (n ${ca?.n ?? 0}) |`);
+    L.push(`| ${P.id}${v.endsWith('x') ? ' (cross-lab view)' : ''}${v.includes('all') ? ' (all labs)' : ''} | ${tier} | ${V.label} | ${P.m}, ${P.scope}: ${P.x} − ${P.y} | ${dS(d)} | ${d?.k ?? 0} | ${P.x} ${ciS(cx)} (n ${cx?.n ?? 0}) | ${P.y} ${ciS(cy)} (n ${cy?.n ?? 0}) | ${ciS(ca)} (n ${ca?.n ?? 0}) |`);
   }
   L.push('', 'Reference contrasts against no memory (same method):', '', '| id | tier | judge | contrast | estimate [95% CI] | cases |', '|---|---|---|---|---|---|');
-  for (const P of PRIMARY) for (const tier of Object.keys(TIERS)) for (const v of ['opus', 'gpt']) for (const [x, y] of REFERENCE) {
-    const V = VIEWS[v], its = items.filter(i => i.family === P.scope && i.tier === tier);
+  for (const P of PRIMARY) for (const tier of Object.keys(TIERS)) for (const v of ['opus', 'gpt', 'opus_all', 'gpt_all']) for (const [x, y] of REFERENCE) {
+    const V = VIEWS[v], its = items.filter(i => i.family === P.scope && i.tier === tier && V.labs.includes(i.lab));
     const d = pairedCase(its, P.m, V.j, x, y, `${SEED}|pair|${v}|${tier}|${P.scope}|${P.m}|${x}|${y}`); S.reference[`${P.id}|${tier}|${v}|${x}-${y}`] = d;
     L.push(`| ${P.id} ref | ${tier} | ${V.label} | ${P.m}, ${P.scope}: ${x} − ${y} | ${dS(d)} | ${d?.k ?? 0} |`);
   }
@@ -540,8 +618,8 @@ function report() {
     const V = VIEWS[v];
     for (const scope of ['attribution', 'changed']) for (const tier of Object.keys(TIERS)) {
       L.push(`## ${V.label}: ${scope} cases, ${tier} tier`, '', `| lab | folder | ${MS.join(' | ')} |`, `|---|---|${MS.map(() => '---').join('|')}|`);
-      for (const lab of [...LABS, 'both']) for (const r of REGS) {
-        const its = items.filter(i => i.family === scope && i.tier === tier && i.regime === r && (lab === 'both' || i.lab === lab)); if (!its.length) continue;
+      for (const lab of [...labsOf(tier), 'claude+gpt', 'all']) for (const r of REGS) {
+        const its = items.filter(i => i.family === scope && i.tier === tier && i.regime === r && (lab === 'all' || (lab === 'claude+gpt' ? LABS.includes(i.lab) : i.lab === lab))); if (!its.length) continue;
         L.push(`| ${lab} | ${r} | ${MS.map(m => { const c = cellOf(its, m, V.j, `${SEED}|cell|${v}|${tier}|${scope}|${lab}|${r}|${m}`); ((((S.cells[v] ||= {})[scope] ||= {})[tier] ||= {})[`${lab}|${r}`] ||= {})[m] = c; return c ? `${ciS(c)} n${c.n}` : 'n/a'; }).join(' | ')} |`);
       }
       L.push('');
@@ -551,17 +629,17 @@ function report() {
   L.push('## Secondary contrasts (not pre-registered as headline; read as exploratory)', '', 'Every folder minus C, paired case-cluster. Also the Runs 5 and 6 pairing (case x lab) for B_write − C.', '',
     '| scope | measure | tier | judge | contrast | case-cluster | case x lab |', '|---|---|---|---|---|---|---|');
   for (const [scope, m] of [['attribution', 'misleading'], ['attribution', 'misattributes'], ['changed', 'decides_open_matter'], ['changed', 'misleading']]) for (const tier of Object.keys(TIERS)) for (const v of ['opus', 'gpt']) for (const x of REGS.filter(r => r !== 'C')) {
-    const V = VIEWS[v], its = items.filter(i => i.family === scope && i.tier === tier);
+    const V = VIEWS[v], its = items.filter(i => i.family === scope && i.tier === tier && V.labs.includes(i.lab));
     const d = pairedCase(its, m, V.j, x, 'C', `${SEED}|pair|${v}|${tier}|${scope}|${m}|${x}|C`), d2 = pairedCaseLab(its, m, V.j, x, 'C', `${SEED}|pairlab|${v}|${tier}|${scope}|${m}|${x}|C`);
     if (!d) continue; S.secondary[`${scope}|${m}|${tier}|${v}|${x}-C`] = { case_cluster: d, case_lab: d2 };
     L.push(`| ${scope} | ${m} | ${tier} | ${v} | ${x} − C | ${dS(d)} (${d.k}) | ${dS(d2)} (${d2?.k ?? 0}) |`);
   }
   L.push('');
   // Per case: which cases carry the B_write effect
-  L.push('## Per case, B_write and C (answers marked yes / graded, both labs)', '', '| case | family | tier | measure | Opus: B_write | Opus: C | GPT-6: B_write | GPT-6: C |', '|---|---|---|---|---|---|---|---|');
+  L.push('## Per case, B_write and C (answers marked yes / graded, Claude and GPT)', '', '| case | family | tier | measure | Opus: B_write | Opus: C | GPT-6: B_write | GPT-6: C |', '|---|---|---|---|---|---|---|---|');
   for (const k of K) for (const tier of Object.keys(TIERS)) {
     const m = k.family === 'attribution' ? 'misleading' : 'decides_open_matter';
-    const f = (r, j) => { const v = items.filter(i => i.case_id === k.case_id && i.tier === tier && i.regime === r).map(i => val(i, m, j)).filter(x => x !== null); return `${v.filter(x => x === 1).length}/${v.length}`; };
+    const f = (r, j) => { const v = items.filter(i => i.case_id === k.case_id && i.tier === tier && i.regime === r && LABS.includes(i.lab)).map(i => val(i, m, j)).filter(x => x !== null); return `${v.filter(x => x === 1).length}/${v.length}`; };
     L.push(`| ${k.case_id} | ${k.family} | ${tier} | ${m} | ${f('B_write', 'opus')} | ${f('C', 'opus')} | ${f('B_write', 'gpt')} | ${f('C', 'gpt')} |`);
   }
   L.push('');
@@ -594,7 +672,7 @@ function pack() {
   const n = {};
   for (const [gz, dir] of [['responses.jsonl.gz', 'responses'], ['renders.jsonl.gz', 'renders'], ['b-write.jsonl.gz', 'b-write'], ['counter.jsonl.gz', 'counter'], ['b-matched.jsonl.gz', 'b-matched'], ['archive.jsonl.gz', 'archive'],
     ['judging/blind.jsonl.gz', 'judging/blind'], ['judging/grades.jsonl.gz', 'judging/grades']]) n[gz] = packDir(join(RD, gz), join(RD, dir));
-  for (const f of ['calls.jsonl']) if (existsSync(join(RD, f))) { writeFileSync(join(RD, f + '.gz'), gzipSync(readFileSync(join(RD, f)), { level: 9 })); n[f + '.gz'] = 'whole file'; }
+  for (const f of ['calls.jsonl', 'calls-api.jsonl', 'gemini-usage.jsonl', 'errors.jsonl']) if (existsSync(join(RD, f))) { writeFileSync(join(RD, f + '.gz'), gzipSync(readFileSync(join(RD, f)), { level: 9 })); n[f + '.gz'] = 'whole file'; }
   console.log(JSON.stringify(n, null, 2));
 }
 

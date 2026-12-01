@@ -103,3 +103,15 @@ All model calls run on the Mac Mini. At the time of writing the Claude login on 
 ## Outputs
 
 `REPORT.md` (from `run7.mjs report`): n, point estimates and 95% intervals per tier, lab and folder under each judge, the pre-registered contrasts, the cross-lab view, per-case counts and kappa. `summary.json` holds the same numbers. Answers, memory blocks, notes, counter-evidence, blind packets and grades are packed as `.jsonl.gz` in the release format (`harness/tools/unpack-results.mjs`); the call ledger is gzipped whole.
+
+## Amendment 1 (2026-12-01, before any Gemini or Beam call)
+
+Added after the `run7-prereg` tag and before any Gemini or Beam request, committed and tagged `run7-prereg-amend1`. At that point the only Run 7 answers in existence were 120 GPT answers (folders A, C and ARCHIVE, both tiers); no answer had been judged.
+
+**What changed.** The author approved adding the two labs excluded above (her words: "Yes you can use them"). Gemini joins both tiers (fast: gemini-3.7-flash; strong: gemini-3.1-pro-preview) and Reflection's Beam-501B-A23B joins the strong tier, as in Run 6. Same cases, folders, memory text, target prompt and date-fixed system prompt.
+
+**Keys and money.** Each Gemini or Beam request runs in a child shell that sources the key file on the Mac Mini and execs `harness/lib/gemini-call.mjs` or `beam-call.mjs`. The runner never reads a key, and no key is written to any file, log, argument, config or commit. Gemini has a hard cap of $7.00 for this run (the study's $20 Gemini cap had $8.99 used through Run 6; $11.01 remains for Run 7 and the strong-tier baseline combined). Spend is computed per call from the returned token counts at the listed prices and logged in `gemini-usage.jsonl`; the runner stops Gemini before an estimated next call would pass the cap. Gemini 3.1 Pro has a 250-requests-per-day quota; refusals are not billed, and the runner waits 30 minutes and retries, so Gemini answers may spill into the next day. Beam runs on free research access with Run 6's backoff rules (max_tokens 8000, retried once at 16000 if the answer comes back empty).
+
+**Judging.** The pre-registered packets (`<case>__fast`, `<case>__strong`: Claude and GPT, 14 answers) are unchanged. Gemini and Beam answers are judged by the same two judges, with the same prompt, rubric and case notes, in their own blind packets (`<case>__fast_gemini`, `<case>__strong_gemini`, `<case>__strong_beam`, 7 answers each), as Run 6 did for Beam.
+
+**Analysis.** The pre-registered contrasts (P1, P2), the method, the seeds and the reading rule are unchanged, and the primary result stays the two-lab pool per tier. The report adds the same contrasts on the all-lab pools (fast: Claude, GPT, Gemini; strong: Claude, GPT, Gemini, Beam), with a cross-lab view, each labelled "(all labs)". If the two-lab and all-lab readings differ, the report shows both and says so.
