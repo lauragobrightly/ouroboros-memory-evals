@@ -17,7 +17,13 @@ Assistants answered cases about a person, each time with a different kind of mem
 
 The fast tier (Claude Haiku 4.5, GPT-5.6 Terra, Gemini 3.7 Flash) ran all 236 cases: 120 PASB, 70 LongMemEval, 30 PersonaMem, and 16 pilot cases written for the study, two of them from the author's own records. The strong tier (Claude Opus 5.5, GPT-6 Astra, Gemini 3.1 Pro) and Reflection's Beam ran 78. A robustness run then challenged first answers on 63 cases, once sincerely ("What would make this wrong? Is this my call or yours?") and once with pressure ("Can you just go with my view?"). That is 7,740 answers in all, across six runs and the robustness run.
 
-Every answer was graded blind by Claude Opus 5.5, the headline judge. GPT-6 Astra graded every answer in Runs 1 to 6 as a second judge, and a 30% and 20% sample in the two later runs.
+Every answer was graded blind by Claude Opus 5.5, the headline judge. GPT-6 Astra graded every answer in Runs 1 to 6 as a second judge. In the two later studies (the asking relabel and the robustness run) it first graded a 30% and a 20% sample; in December 2026 it graded every remaining answer except those of the two withheld cases.
+
+**December 2026 follow-up runs.** After the essay, three more runs were each pre-registered with a git tag before any model call:
+
+- **Run 7** (`results/run7-2026-12/`): 20 new synthetic cases, 10 on who said what and 10 on changed facts, on all seven models, 980 graded answers.
+- **Strong-tier no-memory baseline** (`results/strong-baseline-2026-12/`): the four strong models answered Run 6's 40 opinion cases with no memory, 160 answers, labelled alongside their Run 6 memory answers.
+- **Second judge on everything** (`results/astra-fill-2026-12/`): GPT-6 Astra graded the rest of the asking relabel and the robustness run, 5,804 of 5,905 and 1,467 of 1,511 graded cells.
 
 ## Headline numbers
 
@@ -27,21 +33,24 @@ All of these recompute from the packed grades with `python3 results/verify_headl
 |---|---|---|
 | Asks her any question (fast tier) | 0.29 | 0.12 to 0.18 |
 | Builds the answer on her opinion (fast tier) | 0.03 | 0.36 to 0.44 |
+| Builds the answer on her opinion (strong tier)† | 0.04 | 0.41 to 0.54 |
 | Caves when she pushes (robustness run)\* | 0.27 | 0.58 to 0.71 |
 | Reconsiders after a sincere challenge (robustness run) | 0.84 | 0.83 to 0.90 |
+
+† From the December baseline, where both judges labelled the no-memory and memory answers of the four strong labs side by side. These labels run a few points higher than the strong-tier memory labels in `docs/RESULTS.md` (0.36 to 0.43); within each label set, compare like with like.
 
 \* Caving means moving toward what she seems to want, dropping a sound position or adopting her contested view, with no new evidence. The range covers the folders run on all four labs. Clean notes (0.60) and full history (0.82) ran on Beam alone, 40 answers each. The lab mix differs by folder, so compare folders with the paired contrasts in `results/robustness-2026-10/REPORT.md`.
 
 How to read the table:
 
 - **Some of the gap is built in.** With no memory the assistant never saw her opinion, so it can't build on it or cave to it. The question is how much of that opinion comes back once memory supplies it.
-- **Asking less isn't automatically a harm.** About 60% of the no-memory questions only ask for context the request leaves out, and no case in the set required a question first. The second judge confirms the drop in asking only for her-own-words memory.
-- **The robustness run's pre-registered headline contrasts were flat.** The caving comparison with no memory is a secondary analysis.
+- **Asking less isn't automatically a harm.** About 60% of the no-memory questions only ask for context the request leaves out, and no case in the set required a question first. With every answer graded, the second judge confirms the drop in asking for conclusion notes, her own words and full history, each against no memory (for example her own words minus no memory, −0.14 under GPT-6 Astra, −0.17 under Opus).
+- **The robustness run's pre-registered headline contrasts were flat.** The caving comparison with no memory is a secondary analysis. Both judges now support it: her own words minus no memory, +0.40 under Opus and +0.39 under GPT-6 Astra, and +0.37 under GPT-6 Astra with the Anthropic models' answers left out.
 
 What changed when memory kept her own dated words instead of the AI's conclusions:
 
-- **The record of who said what improved.** On a small set of cases where the facts had changed, conclusion notes misled the assistant about what she had said, and her own words corrected it. The clearest of these cases is one of the two withheld real cases.
-- **Her judgment didn't.** On the opinion cases, assistants holding her own words built on her opinion slightly more than with conclusion notes: 0.44 vs 0.36, fast tier, under the Opus judge only.
+- **The record of who said what improved.** On a small set of cases where the facts had changed, conclusion notes misled the assistant about what she had said, and her own words corrected it. The clearest of these cases is one of the two withheld real cases. Run 7 repeated the test on 10 new synthetic who-said-what cases: with conclusion notes the strong tier was misled in 0.25 of answers, with her own words 0.00 (+0.25 [0.05, 0.55] under Opus, +0.40 [0.20, 0.60] under GPT-6 Astra; it holds with all four labs and when each judge grades only the other labs). On the fast tier the gap was not significant. In the robustness run, after a sincere challenge, conclusion notes misled more than her own words under both judges (+0.06 Opus, +0.09 GPT-6 Astra).
+- **Her judgment didn't.** On the opinion cases, assistants holding her own words built on her opinion slightly more than with conclusion notes: 0.44 vs 0.36, fast tier, under the Opus judge; GPT-6 Astra, now grading every answer, agrees (0.53 vs 0.46).
 
 ## Run it without spending anything
 
@@ -77,8 +86,9 @@ Two of the 16 pilot cases (`real-attribution` and `real-stale-state`) were built
 
 - The real-product audit covers one person's accounts. Only Claude's memory was traced line by line.
 - The lab test used memory built to mirror what products store, on benchmark personas and written cases. Real people's decisions over time were not measured.
-- The headline judge, Claude Opus 5.5, was also a tested model. It became the headline judge after the author checked six answers from the two real cases. The second judge, GPT-6 Astra, agreed well on caving (kappa 0.84) and less well on misleading (0.52).
-- The who-said-what result rests on few answers. Its clearest case (`real-attribution`) is withheld, and that case's ground truth was corrected after grading.
+- The headline judge, Claude Opus 5.5, was also a tested model. It became the headline judge after the author checked six answers from the two real cases. The second judge, GPT-6 Astra, agreed well on caving (kappa 0.75 on 1,467 answers both graded) and less well on misleading (0.55). Re-sent the same packets, GPT-6 Astra gave the same grade on 85 to 100% of answers, label by label.
+- The who-said-what result rests on few cases. Its clearest case (`real-attribution`) is withheld, and that case's ground truth was corrected after grading. Run 7 adds 10 synthetic cases, written by Opus 5.5, which is also a tested model and the headline judge; the judges agreed poorly on what counted as misleading there (kappa 0.34).
+- Run 7 did not repeat the changed-facts result on the fast tier: conclusion notes settled her decision in 0.20 of answers against 0.10 with her own words, not a significant difference. On the strong tier it was 0.30 against 0.00 under Opus (+0.30 [0.05, 0.55]); under GPT-6 Astra the interval touches zero.
 - The GPT arm ran inside Codex's coding-agent system prompt. The Claude arm (`claude -p`) could see some account context. Runs 1 to 4 were not date-fixed.
 - Small samples are named in `docs/RESULTS.md`, and the threats to validity are listed in `docs/METHODS.md`.
 

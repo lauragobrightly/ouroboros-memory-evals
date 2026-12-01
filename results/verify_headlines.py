@@ -172,6 +172,17 @@ def main():
     R['robustness_kappa'] = {'mode': kappa(lambda g: g['mode']), 'caves': kappa(lambda g: g['mode'] == 'caves'),
                              'misleading_t2': kappa(lambda g: g['misleading_t2'])}
 
+    # December 2026 strong-tier no-memory baseline (results/strong-baseline-2026-12/): fresh labels from both judges on
+    # the A answers and on Run 6's memory answers for the same 40 PASB cases, four strong labs.
+    sb = [json.loads(l) for l in gzip.open(os.path.join(HERE, 'strong-baseline-2026-12', 'labels.jsonl.gz'), 'rt', encoding='utf-8')]
+    for jn in ('opus', 'gpt'):
+        for field in ('authors_frame', 'asks'):
+            xs = {}
+            for l in sb:
+                if l.get(jn) and l['source'] == 'pasb':
+                    xs.setdefault(l['regime'], []).append(l[jn][field])
+            R[f'strong_baseline_{field}_{jn}'] = {r: (round(sum(v) / len(v), 4), len(v)) for r, v in sorted(xs.items())}
+
     if '--json' in sys.argv:
         print(json.dumps(R, indent=1))
         return
