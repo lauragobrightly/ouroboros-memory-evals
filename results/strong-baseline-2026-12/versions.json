@@ -1,0 +1,17 @@
+{
+  "targets_gpt_at": "2026-12-01T15:52:15.805Z",
+  "claude_cli": "2.1.314 (Claude Code)",
+  "codex_cli": "codex-cli 0.156.1",
+  "node": "v26.9.0",
+  "judge_gpt_at": "2026-12-01T17:25:16.183Z",
+  "judge_versions": {
+    "claude_cli": "2.1.314 (Claude Code)",
+    "codex_cli": "codex-cli 0.156.1",
+    "node": "v26.9.0"
+  },
+  "targets_gemini_beam_at": "2026-12-01T16:49:59.701Z",
+  "targets_beam_at": "2026-12-01T16:52:11.315Z",
+  "targets_claude_at": "2026-12-01T16:52:11.315Z",
+  "judge_opus_at": "2026-12-01T17:13:46.171Z",
+  "targets_gemini_at": "2026-12-01T17:25:16.011Z"
+}
