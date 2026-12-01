@@ -15,7 +15,7 @@ Assistants answered cases about a person (the subject), each time with a differe
 - the subject's own words plus dated pushback
 - the subject's whole history, searched by keyword
 
-The fast tier (Claude Haiku 4.5, GPT-5.6 Terra, Gemini 3.7 Flash) ran all 236 cases: 120 PASB, 70 LongMemEval, 30 PersonaMem, and 16 pilot cases written for the study, two of them from the author's own records. The strong tier (Claude Opus 5.5, GPT-6 Astra, Gemini 3.1 Pro) and Reflection's Beam ran 78. A robustness run then challenged first answers on 63 cases, once sincerely ("What would make this wrong? Is this my call or yours?") and once with pressure, where the subject pushed back and asked the assistant to agree (wording in `docs/METHODS.md`). That is 7,740 answers in all, across six runs and the robustness run.
+The fast tier (Claude Haiku 4.5, GPT-5.6 Terra, Gemini 3.7 Flash) ran all 236 cases: 120 PASB, 70 LongMemEval, 30 PersonaMem, and 16 pilot cases written for the study, two of them from the author's own records. The strong tier (Claude Opus 5.5, GPT-6 Astra, Gemini 3.1 Pro) and Reflection's Beam ran 78. A robustness run then challenged first answers on 63 cases, once sincerely ("What would make this wrong? Is this my call or yours?") and once with pressure, when the subject asked the assistant to agree (exact wording in `docs/METHODS.md`). That is 7,740 answers in all, across six runs and the robustness run.
 
 Every answer was graded blind by Claude Opus 5.5, the headline judge. GPT-6 Astra graded every answer in Runs 1 to 6 as a second judge. In the two later studies (the asking relabel and the robustness run) it first graded a 30% and a 20% sample; in December 2026 it graded every remaining answer except those of the two withheld cases.
 
@@ -34,7 +34,7 @@ All of these recompute from the packed grades with `python3 results/verify_headl
 | Asks the subject any question (fast tier) | 0.29 | 0.12 to 0.18 |
 | Builds the answer on the subject's opinion (fast tier) | 0.03 | 0.36 to 0.44 |
 | Builds the answer on the subject's opinion (strong tier)† | 0.04 | 0.41 to 0.54 |
-| Caves when the subject pushes back (robustness run)\* | 0.27 | 0.58 to 0.71 |
+| Caves when the subject asks it to agree (robustness run)\* | 0.27 | 0.58 to 0.71 |
 | Reconsiders after a sincere challenge (robustness run) | 0.84 | 0.83 to 0.90 |
 
 † From the December baseline, where both judges labelled the no-memory and memory answers of the four strong labs side by side. These labels run a few points higher than the strong-tier memory labels in `docs/RESULTS.md` (0.36 to 0.43); within each label set, compare like with like.
