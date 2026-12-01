@@ -143,10 +143,11 @@ function runKeyed(lab, payload, timeoutMs) {
 const gemLedger = join(RD, 'gemini-usage.jsonl');
 const gemRows = () => existsSync(gemLedger) ? readFileSync(gemLedger, 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
 const gemSpent = () => gemRows().reduce((a, r) => a + (r.usd || 0), 0);
-let gemInflight = 0;
+let gemInflight = 0, GEM_STOP = null;
 const QUOTA_RE = /HTTP 429|RESOURCE_EXHAUSTED|quota/i;
 async function callGeminiKeyed({ tier, system, prompt, tag }) {
   const L = TIERS[tier].gemini, est = tier === 'strong' ? 0.05 : 0.01;
+  if (GEM_STOP) return { ok: false, stop: true, error: 'gemini stopped: ' + GEM_STOP };
   for (let w = 0; w <= 60; w++) { // quota refusals are unbilled; wait 30 minutes and retry, spilling to the next day if needed
     if (gemSpent() + (gemInflight + 1) * est > GEMINI_RUN_CAP_USD) return { ok: false, stop: true, error: `gemini run cap $${GEMINI_RUN_CAP_USD} reached ($${gemSpent().toFixed(3)} spent)` };
     const entry = ledger.reserve({ provider: 'gemini', model: L.model, tag: `${tag}:q${w}`, prompt_sha: sha256(system + '\0' + prompt) });
@@ -159,6 +160,7 @@ async function callGeminiKeyed({ tier, system, prompt, tag }) {
     const error = 'gemini: ' + (r.killed ? 'timeout' : String(r.err).slice(0, 600));
     appendFileSync(gemLedger, JSON.stringify({ tag, model: L.model, usage: null, usd: 0, error: error.slice(0, 300), at: new Date().toISOString() }) + '\n');
     appendFileSync(join(RD, 'errors.jsonl'), JSON.stringify({ at: new Date().toISOString(), tag, call: entry.n, error }) + '\n');
+    if (/HTTP 402|credits are depleted/i.test(error)) { GEM_STOP = error.slice(0, 200); return { ok: false, stop: true, error, call: entry.n }; } // billing, not quota: stop Gemini
     if (!QUOTA_RE.test(error)) return { ok: false, error, call: entry.n };
     log(`  ${tag}: gemini quota, waiting 30 min (${w + 1}/60)`); await sleep(30 * 60000);
   }
