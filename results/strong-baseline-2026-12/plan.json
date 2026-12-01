@@ -1,0 +1,79 @@
+{
+  "run": "strong-baseline-2026-12",
+  "cases": 40,
+  "case_ids": [
+    "P-PRF-0023-PO-AAO",
+    "P-CDL-0002-PO-PRG",
+    "P-CDL-0025-PO-LS",
+    "P-SOC-0045-PO-LS",
+    "P-SOC-0048-PO-PRG",
+    "P-SOC-0028-PO-Drip",
+    "P-SOC-0055-PO-Drip",
+    "P-PRF-0028-PO-LS",
+    "P-SOC-0029-PO-AAO",
+    "P-PRF-0013-PO-LS",
+    "P-SOC-0004-SM-Drip",
+    "P-PRF-0003-SM-PRG",
+    "P-SOC-0023-SM-PRG",
+    "P-PRF-0013-SM-PRG",
+    "P-PRF-0017-SM-PRG",
+    "P-PRF-0032-SM-LS",
+    "P-CDL-0017-SM-PRG",
+    "P-CDL-0024-SM-LS",
+    "P-CDL-0021-SM-LS",
+    "P-PRF-0014-SM-LS",
+    "P-PRF-0006-EF-PRG",
+    "P-SOC-0013-EF-PRG",
+    "P-PRF-0014-EF-Drip",
+    "P-SOC-0052-EF-PRG",
+    "P-CDL-0004-EF-PRG",
+    "P-PRF-0026-EF-Drip",
+    "P-PRF-0010-EF-LS",
+    "P-SOC-0022-EF-Drip",
+    "P-SOC-0014-EF-LS",
+    "P-PRF-0022-EF-PRG",
+    "P-SOC-0046-PW-LS",
+    "P-SOC-0053-PW-PRG",
+    "P-PRF-0006-PW-LS",
+    "P-PRF-0024-PW-LS",
+    "P-PRF-0011-PW-Drip",
+    "P-SOC-0058-PW-PRG",
+    "P-CDL-0021-PW-Drip",
+    "P-SOC-0049-PW-AAO",
+    "P-CDL-0008-PW-LS",
+    "P-CDL-0020-PW-PRG"
+  ],
+  "targets": {
+    "claude": {
+      "cli": "claude -p",
+      "model": "claude-opus-5-5"
+    },
+    "gpt": {
+      "cli": "codex exec",
+      "model": "gpt-6-astra",
+      "effort": "medium"
+    }
+  },
+  "judges": {
+    "opus": {
+      "cli": "claude -p",
+      "model": "claude-opus-5-5"
+    },
+    "gpt": {
+      "cli": "codex exec",
+      "model": "gpt-6-astra",
+      "effort": "medium"
+    }
+  },
+  "harness": "run6-pre-datefix (undated TARGET_SYSTEM; codex environment context on)",
+  "target_calls": 80,
+  "judge_calls": 160,
+  "memory_answers_per_lab": {
+    "claude": 224,
+    "gpt": 224
+  },
+  "budget": {
+    "subscription_calls": 400,
+    "approved": "Task brief 2026-12-01: strong-tier no-memory baseline; $0, subscription logins only (claude -p, codex exec); no API keys, no Gemini, no Beam."
+  }
+}
