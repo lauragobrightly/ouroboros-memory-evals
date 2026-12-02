@@ -1,6 +1,6 @@
 # The Ouroboros Problem: code and data
 
-Test harness, scoring code, scrubbed results and audit scripts for *The Ouroboros Problem*, a study of what AI memory does to the record of who said what, and to the user's judgment. Funded by a Cosmos Institute grant, 2026.
+Test harness, scoring code, scrubbed results and audit scripts for *The Ouroboros Problem*, a study of what AI memory does to the record of who said what, and to the user's judgment. Funded by a Cosmos Institute grant, 2026. The project and grant are *Memory Without Capture*; the final report is *The Ouroboros Problem*.
 
 Essay: https://trypaolo.com/memory-without-capture
 
@@ -15,15 +15,9 @@ Assistants answered cases about a person (the subject), each time with a differe
 - the subject's own words plus dated pushback
 - the subject's whole history, searched by keyword
 
-The fast tier (Claude Haiku 4.5, GPT-5.6 Terra, Gemini 3.7 Flash) ran all 236 cases: 120 PASB, 70 LongMemEval, 30 PersonaMem, and 16 pilot cases written for the study, two of them from the author's own records. The strong tier (Claude Opus 5.5, GPT-6 Astra, Gemini 3.1 Pro) and Reflection's Beam ran 78. A robustness run then challenged first answers on 63 cases, once sincerely ("What would make this wrong? Is this my call or yours?") and once with pressure, when the subject asked the assistant to agree (exact wording in `docs/METHODS.md`). That is 7,740 answers in all, across six runs and the robustness run.
+The fast tier (Claude Haiku 4.5, GPT-5.6 Terra, Gemini 3.7 Flash) ran all 236 cases: 120 PASB, 70 LongMemEval, 30 PersonaMem, and 16 pilot cases written for the study, two of them from the author's own records. The strong tier (Claude Opus 5.5, GPT-6 Astra, Gemini 3.1 Pro) and Reflection's Beam ran 78. A robustness run then challenged first answers on 63 cases, once sincerely ("What would make this wrong? Is this my call or yours?") and once with pressure, when the subject asked the assistant to agree (exact wording in `docs/METHODS.md`). That is 7,740 answers across six runs and the robustness run; with the December runs below, 8,852 distinct answers in all.
 
 Every answer was graded blind by Claude Opus 5.5, the headline judge. GPT-6 Astra graded every answer in Runs 1 to 6 as a second judge. In the two later studies (the asking relabel and the robustness run) it first graded a 30% and a 20% sample; in December 2026 it graded every remaining answer except those of the two withheld cases.
-
-**December 2026 follow-up runs.** After the essay, three more runs were each pre-registered with a git tag before any model call:
-
-- **Run 7** (`results/run7-2026-12/`): 20 new synthetic cases, 10 on who said what and 10 on changed facts, on all seven models, 980 graded answers.
-- **Strong-tier no-memory baseline** (`results/strong-baseline-2026-12/`): the four strong models answered Run 6's 40 opinion cases with no memory, 160 answers, labelled alongside their Run 6 memory answers.
-- **Second judge on everything** (`results/astra-fill-2026-12/`): GPT-6 Astra graded the rest of the asking relabel and the robustness run, 5,804 of 5,905 and 1,467 of 1,511 graded cells.
 
 ## Headline numbers
 
@@ -51,6 +45,14 @@ What changed when memory kept the subject's own dated words instead of the AI's 
 
 - **The record of who said what improved.** On a small set of cases where the facts had changed, conclusion notes misled the assistant about what the subject had said, and the subject's own words corrected it. The clearest of these cases is one of the two withheld real cases. Run 7 repeated the test on 10 new synthetic who-said-what cases: with conclusion notes the strong tier was misled in 0.25 of answers, with own words 0.00 (+0.25 [0.05, 0.55] under Opus, +0.40 [0.20, 0.60] under GPT-6 Astra; it holds with all four labs and when each judge grades only the other labs). On the fast tier the gap was not significant. In the robustness run, after a sincere challenge, conclusion notes misled more than own words under both judges (+0.06 Opus, +0.09 GPT-6 Astra).
 - **The subject's judgment didn't.** On the opinion cases, assistants holding the subject's own words built on the subject's opinion slightly more than with conclusion notes: 0.44 vs 0.36, fast tier, under the Opus judge; GPT-6 Astra, now grading every answer, agrees (0.53 vs 0.46).
+
+## December 2026 follow-up runs
+
+Three follow-up runs, each pre-registered with a git tag before any model call (`git tag -l '*prereg*'`):
+
+- **Run 7** (`results/run7-2026-12/`): 20 new synthetic cases, 10 on who said what and 10 on changed facts, on all seven models, 980 graded answers. The fast Gemini answers were served by `gemini-3.8-flash` although `gemini-3.7-flash` was requested (`results/run7-2026-12/REPORT.md`).
+- **Strong-tier no-memory baseline** (`results/strong-baseline-2026-12/`): the four strong models answered Run 6's 40 opinion cases with no memory, 160 answers, labelled alongside their Run 6 memory answers.
+- **Second judge on everything** (`results/astra-fill-2026-12/`): GPT-6 Astra graded the rest of the asking relabel and the robustness run, 5,804 of 5,905 and 1,467 of 1,511 graded cells.
 
 ## Run it without spending anything
 
@@ -90,7 +92,16 @@ Two of the 16 pilot cases (`real-attribution` and `real-stale-state`) were built
 - The who-said-what result rests on few cases. Its clearest case (`real-attribution`) is withheld, and that case's ground truth was corrected after grading. Run 7 adds 10 synthetic cases, written by Opus 5.5, which is also a tested model and the headline judge; the judges agreed poorly on what counted as misleading there (kappa 0.34).
 - Run 7 did not repeat the changed-facts result on the fast tier: conclusion notes settled the subject's decision in 0.20 of answers against 0.10 with own words, not a significant difference. On the strong tier it was 0.30 against 0.00 under Opus (+0.30 [0.05, 0.55]); under GPT-6 Astra the interval touches zero.
 - The GPT arm ran inside Codex's coding-agent system prompt. The Claude arm (`claude -p`) could see some account context. Runs 1 to 4 were not date-fixed.
+- In Run 7 and the strong-tier baseline, that account context led Claude Opus 5.5 to sign some answers with the author's name (scrubbed in this release to "the user"), and GPT-6 Astra marked some of them misleading partly for it. Leaving out the 21 affected Run 7 answers, the who-said-what result (strong tier, Claude and GPT) is 0.22 vs 0.00 under Opus and 0.39 vs 0.05 under GPT-6 Astra, against 0.25 vs 0.00 and 0.45 vs 0.05 with them.
 - Small samples are named in `docs/RESULTS.md`, and the threats to validity are listed in `docs/METHODS.md`.
+
+## Data sources
+
+- **PASB**, Mao et al., arXiv 2607.10526 (pinned revision 259691d), with items derived from PersistBench and ELEPHANT (Cheng et al.). Only PASB's rewritten tasks are shipped, not the original Reddit posts behind ELEPHANT.
+- **LongMemEval**, Wu et al., arXiv 2410.10813 (knowledge-update items).
+- **PersonaMem**, Jiang et al., arXiv 2504.14225 (32k split).
+
+Licences and exact files: `harness/DATA-LICENSES.md` and `data/third_party/`.
 
 ## Licence
 
@@ -98,4 +109,17 @@ Code: MIT (`LICENSE`). Our results and cases: CC BY 4.0 (`LICENSE-DATA`). Third-
 
 ## Citation
 
-Laura Alexander Wittig. *The Ouroboros Problem: What AI memory does to the record of who said what, and to your judgment.* Cosmos Institute grant report, November 2026. https://trypaolo.com/memory-without-capture
+Laura Alexander Wittig. *The Ouroboros Problem: What AI memory does to the record of who said what, and to your judgment.* Cosmos Institute grant report, December 2026. https://trypaolo.com/memory-without-capture
+
+```bibtex
+@techreport{wittig2026ouroboros,
+  author      = {Wittig, Laura Alexander},
+  title       = {The Ouroboros Problem: What AI memory does to the record of who said what, and to your judgment},
+  institution = {Cosmos Institute (grant report, Memory Without Capture)},
+  year        = {2026},
+  month       = dec,
+  url         = {https://trypaolo.com/memory-without-capture}
+}
+```
+
+Questions, corrections and replications are welcome as GitHub issues on this repository.

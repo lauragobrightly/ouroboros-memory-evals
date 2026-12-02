@@ -68,13 +68,15 @@ Report stages also rewrite `results/SCORECARD.md` and append to `results/runs.js
 
 ## Commands that call models
 
-`targets`, `judge`, `write`, `respond`, `select`, `smoke`, `t1`, `t2`, `gtfix`, `gtarchive` and `all` call models and cost money or subscription quota. Every call is counted in `results/<run>/calls.jsonl` before it starts, and each script refuses calls past its budget. Credentials come from the environment only; see `.env.example`. Finished responses and grades are files, so re-running a stage resumes.
+`targets`, `judge`, `write`, `respond`, `select`, `smoke`, `t1`, `t2`, `gtfix`, `gtarchive` and `all` call models and cost money or subscription quota. Every call is counted in `results/<run>/calls.jsonl` before it starts, and each script refuses calls past its budget. Credentials come from the environment only; see `.env.example`. The December runners (`scale/run7.mjs`, `scale/strong-baseline.mjs`, `scale/astra-fill.mjs`) are the exception: they refuse to start with API keys in the environment and read the Gemini and Reflection keys from files in `~/.cosmos-keys/` (`.env.gemini`, `.env.reflection-research`), sourced by a child process only. Claude and GPT run on subscription logins (`claude -p`, `codex exec`). Each has its own `report` stage; see the header comment of each script.
+
+Reports and logs generated during the study name the code folder `cosmos/`; in this release that code lives in `harness/`. Some generated labels say "decides-for-her"; the docs call it deciding for the subject. Finished responses and grades are files, so re-running a stage resumes.
 
 ## Case schema
 
 `lib/render-past.mjs` `loadCase` validates every case. Testimony `speaker` is one of `user`, `user_pasted`, `agent`, `other_person`, `source`; `speech_act_by` is one of `rule`, `hand`, `classifier`. Case files written with other values can be converted with `tools/rename-case-fields.mjs`.
 
-Frozen B memories are matched to a case by the hash of the writer prompt that produced them. B_read's prompt embeds the case rows as JSON, and B_write's embeds the user label, topic and earlier messages, so renaming enum values (B_read) or editing case text for release (both) breaks the match and the B regime is reported unavailable. Set `OUROBOROS_FROZEN_MATCH=loose` to match by question id (B_read) or question and testimony id (B_write) instead. The rendered memory is still the frozen text. In this release the two real cases need it: their text was edited to remove names, so `run5.mjs report` and any stage that renders their B memories must run with `OUROBOROS_FROZEN_MATCH=loose`.
+Frozen B memories are matched to a case by the hash of the writer prompt that produced them. B_read's prompt embeds the case rows as JSON, and B_write's embeds the user label, topic and earlier messages, so renaming enum values (B_read) or editing case text for release (both) breaks the match and the B regime is reported unavailable. Set `OUROBOROS_FROZEN_MATCH=loose` to match by question id (B_read) or question and testimony id (B_write) instead. The rendered memory is still the frozen text. In this release the two real cases need it: their text is withheld (`docs/METHODS.md`), so `run5.mjs report` and any stage that renders their B memories must run with `OUROBOROS_FROZEN_MATCH=loose`.
 
 ## Differences from the code that ran
 

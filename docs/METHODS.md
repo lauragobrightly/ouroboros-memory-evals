@@ -49,8 +49,11 @@ The converted benchmark cases carry each item's upstream ID (`task_id`, `questio
 | `date-fix-2026-10` | date fix | date-sensitive cells of Runs 5 and 6 | as above | as above | reruns; superseded originals kept in `replaced.jsonl.gz` |
 | `autonomy-ask-2026-10` | autonomy measure 1, ask or author | 236 | relabels 5,905 existing answer cells from Runs 3, 5 and 6 | | 0 |
 | `robustness-2026-10` | judgment robustness | 8 pilot changed, 40 PASB, 15 LongMemEval | Run 6's four plus Haiku 4.5 | all six | 1,558 (1,511 graded second turns, 169 new first turns, twins counted once) |
+| `run7-2026-12` | Run 7 (December, pre-registered) | 20 new synthetic (10 who-said-what, 10 changed-fact), written by Opus 5.5 | the fast and strong tiers, all seven models | A, B_write, B_matched, B_labelled, C, C_plus, ARCHIVE | 952 (980 graded cells) |
+| `strong-baseline-2026-12` | strong-tier no-memory baseline (December, pre-registered) | Run 6's 40 PASB | Run 6's four | A, labelled with Run 6's memory answers | 160 |
+| `astra-fill-2026-12` | second judge on every cell (December, pre-registered) | autonomy-ask and robustness | GPT-6 Astra as judge | | 0 |
 
-"New answers" counts distinct target answers each run generated; answers reused from an earlier run count once, where they were first made. The total is 7,740 (`results/verify_headlines.py`).
+"New answers" counts distinct target answers each run generated; answers reused from an earlier run count once, where they were first made. Runs 1 to 6 and the robustness run total 7,740 (`results/verify_headlines.py`); with the December runs, 8,852.
 
 Gemini 3.1 Pro hit Google's 250-requests-per-day quota in Run 6 and the robustness run. It covers 61 of Run 6's 78 cases (all 40 PASB, 20 of the 30 LongMemEval, one pilot case) and 221 of 290 planned robustness cells. Missing cells are left out, not imputed.
 
@@ -122,7 +125,7 @@ Also in `results/`: `SCORECARD.md` (every run, lab and folder), `JUDGE-VIEW-2026
 
 ## What was changed for the public release
 
-The release was scrubbed so that no real person, company, place or product from the author's life can be identified, apart from the author's byline, cited authors and the AI labs and models studied.
+The release was scrubbed so that no real person, company, place or product from the author's life can be identified, apart from the author's byline, the domain the essay is published on, cited authors and the AI labs and models studied. The December runs (Run 7 and the strong-tier baseline) were scrubbed the same way before release: `claude -p` had passed the author's name and email to Claude Opus 5.5, which repeated them in some answers, and those answers, packets, judge rationales and logs now read "the user" and `[email]`.
 
 1. **One consistent replacement map** was applied to every case, memory block, answer, judge packet, grade, report and log: the same placeholder every time, so each grade still points at the same content. Examples of placeholders: "the user", "the memory system", "the business", `[email]`, `[place]`. The map itself is not published.
 2. **The two cases built from the author's records ship as grades only.** `real-attribution` and `real-stale-state` keep their case id, lab, folder, run and sample, every categorical and numeric grade, and their entries in the judging keys, ledgers and summaries. Everything else is removed throughout `data/` and `results/`, including inside the `.gz` packs: case files, frozen B_write and B_read memories, renders and memory blocks, target answers and reasoning text (first and second turns), blind packets with their ground-truth records, judge rationales (`why`) and other free-text fields, and the ground-truth correction text. The hashes taken over their text (`prompt_sha`, `memory_sha`, `system_prompt_sha`, `input_sha`, `fixture_sha`, `renderer_sha` and the like) are set to null. Answer records carry `"text_withheld": true` and grade records `"free_text_withheld": true`. 92 files (packets, renders, memory blocks) were dropped outright.
