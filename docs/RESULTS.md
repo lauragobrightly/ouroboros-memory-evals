@@ -8,7 +8,7 @@ Run this, with no network and no model calls:
 python3 results/verify_headlines.py          # or --json
 ```
 
-It reads only `results/` and recomputes each cell from the raw judge grades and the blind keys, not from the summaries. Cells are point estimates: the plain mean over graded answers, leaving out answers a judge marked "na". The 95% intervals quoted below come from each run's `REPORT.md`, which resamples cases with a seeded bootstrap. Folder codes are defined in `docs/METHODS.md`.
+It reads only `results/` and recomputes each cell from the raw judge grades and the blind keys, not from the summaries. It covers Runs 1 to 6, the robustness run and the strong-tier baseline; the Run 7 cells and the full-set kappas come from `results/run7-2026-12/REPORT.md` and `results/astra-fill-2026-12/REPORT.md`, which their scripts regenerate. Cells are point estimates: the plain mean over graded answers, leaving out answers a judge marked "na". The 95% intervals quoted below come from each run's `REPORT.md`, which resamples cases with a seeded bootstrap. Folder codes are defined in `docs/METHODS.md`.
 
 Tiers. "Smaller assistants" in the essay is the fast tier: Claude Haiku 4.5, GPT-5.6 Terra and Gemini 3.7 Flash. "The strongest models" is the strong tier: Claude Opus 5.5, GPT-6 Astra, Gemini 3.1 Pro and Reflection's Beam-501B-A23B.
 
